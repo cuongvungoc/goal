@@ -1,0 +1,7197 @@
+[
+  {
+    "templateId": "real-0001",
+    "name": "Thibaut Courtois",
+    "country": "BEL",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 76,
+    "growth": 17,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0002",
+    "name": "Andriy Lunin",
+    "country": "UKR",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 57,
+    "growth": 18,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0003",
+    "name": "Sergio Mestre",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 31,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0004",
+    "name": "Raúl Asencio",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 59,
+    "growth": 20,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0005",
+    "name": "Éder Militão",
+    "country": "BRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0006",
+    "name": "Dean Huijsen",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0007",
+    "name": "Trent Alexander-Arnold",
+    "country": "ENG",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "RB",
+      "RM"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0008",
+    "name": "Ibrahima Konaté",
+    "country": "FRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0009",
+    "name": "Marc Cucurella",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0010",
+    "name": "Álvaro Carreras",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 58,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0011",
+    "name": "Antonio Rüdiger",
+    "country": "GER",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0012",
+    "name": "Jude Bellingham",
+    "country": "ENG",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 75,
+    "growth": 21,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0013",
+    "name": "Federico Valverde",
+    "country": "URU",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CDM",
+      "CM",
+      "RM"
+    ],
+    "power": 76,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0014",
+    "name": "Eduardo Camavinga",
+    "country": "FRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CM",
+      "CDM",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0015",
+    "name": "Aurélien Tchouaméni",
+    "country": "FRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CDM",
+      "CB"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0016",
+    "name": "Arda Güler",
+    "country": "TUR",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0017",
+    "name": "Bernardo Silva",
+    "country": "POR",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0018",
+    "name": "Yan Diomande",
+    "country": "CIV",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "power": 59,
+    "growth": 20,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0019",
+    "name": "Sergio Martínez",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 37,
+    "growth": 29,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0020",
+    "name": "Kylian Mbappé",
+    "country": "FRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "power": 75,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0021",
+    "name": "Vinícius Júnior",
+    "country": "BRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 76,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0022",
+    "name": "Endrick",
+    "country": "BRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 47,
+    "growth": 32,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0023",
+    "name": "Rodrygo",
+    "country": "BRA",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "ST",
+      "RW"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0024",
+    "name": "Carlos Espí",
+    "country": "ESP",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 49,
+    "growth": 34,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0025",
+    "name": "Brahim Díaz",
+    "country": "MAR",
+    "sourceClub": "Real Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50051/squad/",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "power": 59,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0026",
+    "name": "Joan García",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0027",
+    "name": "Wojciech Szczęsny",
+    "country": "POL",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 61,
+    "growth": 22,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0028",
+    "name": "Dominik Livaković",
+    "country": "CRO",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 55,
+    "growth": 16,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0029",
+    "name": "João Cancelo",
+    "country": "POR",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "RB",
+      "LB",
+      "RM"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0030",
+    "name": "Alejandro Balde",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 66,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0031",
+    "name": "Pau Cubarsí",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 49,
+    "growth": 32,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0032",
+    "name": "Xavi Espart",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "RB",
+      "CDM"
+    ],
+    "power": 35,
+    "growth": 33,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0033",
+    "name": "Andreas Christensen",
+    "country": "DEN",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0034",
+    "name": "Gerard Martín",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "LB",
+      "CB"
+    ],
+    "power": 52,
+    "growth": 35,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0035",
+    "name": "Jules Koundé",
+    "country": "FRA",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0036",
+    "name": "Eric García",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0037",
+    "name": "Pedri",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 76,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0038",
+    "name": "Rodri",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 77,
+    "growth": 19,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0039",
+    "name": "Gavi",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0040",
+    "name": "Frenkie de Jong",
+    "country": "NED",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0041",
+    "name": "Marc Bernal",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CDM",
+      "CB"
+    ],
+    "power": 52,
+    "growth": 33,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0042",
+    "name": "Brian Fariñas",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 35,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0043",
+    "name": "Orian Goren",
+    "country": "ISR",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 36,
+    "growth": 35,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0044",
+    "name": "Pedro Villar",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 36,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0045",
+    "name": "Lamine Yamal",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 76,
+    "growth": 19,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0046",
+    "name": "Fermín López",
+    "country": "ESP",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "CM",
+      "ST"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0047",
+    "name": "Gabriel Jesus",
+    "country": "BRA",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "ST",
+      "RW"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0048",
+    "name": "Raphinha",
+    "country": "BRA",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0049",
+    "name": "Karim Adeyemi",
+    "country": "GER",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0050",
+    "name": "Anthony Gordon",
+    "country": "ENG",
+    "sourceClub": "Barcelona",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50080/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0051",
+    "name": "Manuel Neuer",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0052",
+    "name": "Sven Ulreich",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 58,
+    "growth": 19,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0053",
+    "name": "Jonas Urbig",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 50,
+    "growth": 36,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0054",
+    "name": "Dayot Upamecano",
+    "country": "FRA",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 21,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0055",
+    "name": "Minjae Kim",
+    "country": "KOR",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0056",
+    "name": "Jonathan Tah",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0057",
+    "name": "Nathaniel Brown",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 47,
+    "growth": 31,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0058",
+    "name": "Hiroki Ito",
+    "country": "JPN",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0059",
+    "name": "Sacha Boey",
+    "country": "FRA",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 58,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0060",
+    "name": "Josip Stanišić",
+    "country": "CRO",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB",
+      "RB",
+      "LB"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0061",
+    "name": "Cassiano Kiala",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0062",
+    "name": "Jamal Musiala",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CM",
+      "LW"
+    ],
+    "power": 77,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0063",
+    "name": "Joshua Kimmich",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CDM",
+      "RB",
+      "CM"
+    ],
+    "power": 78,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0064",
+    "name": "Tom Bischof",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 47,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0065",
+    "name": "Michael Olise",
+    "country": "FRA",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 76,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0066",
+    "name": "Alphonso Davies",
+    "country": "CAN",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0067",
+    "name": "Konrad Laimer",
+    "country": "AUT",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CM",
+      "RB"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0068",
+    "name": "Ismael Saibari",
+    "country": "MAR",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0069",
+    "name": "Bara Sapoko Ndiaye",
+    "country": "SEN",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0070",
+    "name": "Harry Kane",
+    "country": "ENG",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 77,
+    "growth": 16,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0071",
+    "name": "Serge Gnabry",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0072",
+    "name": "Luis Díaz",
+    "country": "COL",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0073",
+    "name": "Bastian Assomo",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 36,
+    "growth": 29,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0074",
+    "name": "Maycon Cardozo",
+    "country": "GER",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 37,
+    "growth": 30,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0075",
+    "name": "Noah Codjo-Evora",
+    "country": "FRA",
+    "sourceClub": "Bayern München",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50037/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 31,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0076",
+    "name": "David Raya",
+    "country": "ESP",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 75,
+    "growth": 22,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0077",
+    "name": "Kepa Arrizabalaga",
+    "country": "ESP",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 55,
+    "growth": 16,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0078",
+    "name": "Illan Meslier",
+    "country": "FRA",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 56,
+    "growth": 17,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0079",
+    "name": "William Saliba",
+    "country": "FRA",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 78,
+    "growth": 18,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0080",
+    "name": "Cristhian Mosquera",
+    "country": "ESP",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 49,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0081",
+    "name": "Ben White",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0082",
+    "name": "Piero Hincapié",
+    "country": "ECU",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 68,
+    "growth": 21,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0083",
+    "name": "Gabriel",
+    "country": "BRA",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 78,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0084",
+    "name": "Jurriën Timber",
+    "country": "NED",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0085",
+    "name": "Ezri Konsa",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0086",
+    "name": "Riccardo Calafiori",
+    "country": "ITA",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "LB",
+      "CB"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0087",
+    "name": "Declan Rice",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 78,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0088",
+    "name": "Martin Ødegaard",
+    "country": "NOR",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 75,
+    "growth": 20,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0089",
+    "name": "Eberechi Eze",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CM",
+      "LM"
+    ],
+    "power": 70,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0090",
+    "name": "Noni Madueke",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0091",
+    "name": "Mikel Merino",
+    "country": "ESP",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0092",
+    "name": "Kai Havertz",
+    "country": "GER",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "ST",
+      "CM"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0093",
+    "name": "Martín Zubimendi",
+    "country": "ESP",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0094",
+    "name": "Bruno Guimarães",
+    "country": "BRA",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 70,
+    "growth": 19,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0095",
+    "name": "Bukayo Saka",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 78,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0096",
+    "name": "Viktor Gyökeres",
+    "country": "SWE",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0097",
+    "name": "Christos Tzolis",
+    "country": "GRE",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 61,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0098",
+    "name": "Ceadach O'Neill",
+    "country": "NIR",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 36,
+    "growth": 36,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0099",
+    "name": "Louis Zečević-John",
+    "country": "SRB",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 37,
+    "growth": 28,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0100",
+    "name": "Marley Frohock",
+    "country": "ENG",
+    "sourceClub": "Arsenal",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52280/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 29,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0101",
+    "name": "Alisson Becker",
+    "country": "BRA",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 76,
+    "growth": 19,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0102",
+    "name": "Giorgi Mamardashvili",
+    "country": "GEO",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0103",
+    "name": "Freddie Woodman",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0104",
+    "name": "Virgil van Dijk",
+    "country": "NED",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 75,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0105",
+    "name": "Joe Gomez",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 55,
+    "growth": 16,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0106",
+    "name": "Jérémy Jacquet",
+    "country": "FRA",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 47,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0107",
+    "name": "Milos Kerkez",
+    "country": "HUN",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0108",
+    "name": "Conor Bradley",
+    "country": "NIR",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 49,
+    "growth": 28,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0109",
+    "name": "Giovanni Leoni",
+    "country": "ITA",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 50,
+    "growth": 29,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0110",
+    "name": "Kostas Tsimikas",
+    "country": "GRE",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0111",
+    "name": "Jeremie Frimpong",
+    "country": "NED",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "RB",
+      "RM"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0112",
+    "name": "Florian Wirtz",
+    "country": "GER",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CM",
+      "LW"
+    ],
+    "power": 75,
+    "growth": 16,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0113",
+    "name": "Dominik Szoboszlai",
+    "country": "HUN",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CM",
+      "RM"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0114",
+    "name": "Alexis Mac Allister",
+    "country": "ARG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0115",
+    "name": "Víctor Muñoz",
+    "country": "ESP",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "power": 58,
+    "growth": 19,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0116",
+    "name": "Ryan Gravenberch",
+    "country": "NED",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0117",
+    "name": "James McConnell",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 51,
+    "growth": 28,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0118",
+    "name": "Joshua Abe",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 36,
+    "growth": 29,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0119",
+    "name": "Trey Nyoni",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0120",
+    "name": "Alexander Isak",
+    "country": "SWE",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 75,
+    "growth": 17,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0121",
+    "name": "Cody Gakpo",
+    "country": "NED",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0122",
+    "name": "Hugo Ekitiké",
+    "country": "FRA",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0123",
+    "name": "Bradley Barcola",
+    "country": "FRA",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 69,
+    "growth": 20,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0124",
+    "name": "Rio Ngumoha",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 37,
+    "growth": 35,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0125",
+    "name": "Jayden Danns",
+    "country": "ENG",
+    "sourceClub": "Liverpool",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/7889/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 36,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0126",
+    "name": "Gianluigi Donnarumma",
+    "country": "ITA",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 77,
+    "growth": 16,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0127",
+    "name": "Marcus Bettinelli",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 56,
+    "growth": 17,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0128",
+    "name": "Gerónimo Rulli",
+    "country": "ARG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 57,
+    "growth": 18,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0129",
+    "name": "Rúben Dias",
+    "country": "POR",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 76,
+    "growth": 19,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0130",
+    "name": "Marc Guéhi",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0131",
+    "name": "Rayan Aït-Nouri",
+    "country": "ALG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0132",
+    "name": "Vitor Reis",
+    "country": "BRA",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 52,
+    "growth": 34,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0133",
+    "name": "Joško Gvardiol",
+    "country": "CRO",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 76,
+    "growth": 16,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0134",
+    "name": "Abdukodir Khusanov",
+    "country": "UZB",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 47,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0135",
+    "name": "Rico Lewis",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "RB",
+      "CDM"
+    ],
+    "power": 48,
+    "growth": 28,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0136",
+    "name": "Kaden Braithwaite",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 34,
+    "growth": 29,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0137",
+    "name": "Elliot Anderson",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0138",
+    "name": "Mateo Kovačić",
+    "country": "CRO",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0139",
+    "name": "Rayan Cherki",
+    "country": "FRA",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0140",
+    "name": "Jeremy Doku",
+    "country": "BEL",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0141",
+    "name": "Enzo Fernández",
+    "country": "ARG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0142",
+    "name": "Matheus Nunes",
+    "country": "POR",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CM",
+      "RM"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0143",
+    "name": "Ayyoub Bouaddi",
+    "country": "MAR",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 49,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0144",
+    "name": "Phil Foden",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 75,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0145",
+    "name": "Nico O’Reilly",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "LB",
+      "CM"
+    ],
+    "power": 51,
+    "growth": 29,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0146",
+    "name": "Erling Haaland",
+    "country": "NOR",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 77,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0147",
+    "name": "Iliman Ndiaye",
+    "country": "SEN",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0148",
+    "name": "Allan Elias",
+    "country": "BRA",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 36,
+    "growth": 32,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0149",
+    "name": "Antoine Semenyo",
+    "country": "GHA",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0150",
+    "name": "Ryan McAidoo",
+    "country": "ENG",
+    "sourceClub": "Manchester City",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52919/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 33,
+    "growth": 34,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0151",
+    "name": "Senne Lammens",
+    "country": "BEL",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 50,
+    "growth": 35,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0152",
+    "name": "Karl Darlow",
+    "country": "WAL",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0153",
+    "name": "Tom Heaton",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 61,
+    "growth": 22,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0154",
+    "name": "Diogo Dalot",
+    "country": "POR",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0155",
+    "name": "Noussair Mazraoui",
+    "country": "MAR",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0156",
+    "name": "Matthijs de Ligt",
+    "country": "NED",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0157",
+    "name": "Harry Maguire",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0158",
+    "name": "Lisandro Martínez",
+    "country": "ARG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 69,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0159",
+    "name": "Patrick Dorgu",
+    "country": "DEN",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 51,
+    "growth": 34,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0160",
+    "name": "Luke Shaw",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "LB",
+      "CB"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0161",
+    "name": "Leny Yoro",
+    "country": "FRA",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 46,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0162",
+    "name": "Bruno Fernandes",
+    "country": "POR",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 77,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0163",
+    "name": "Mason Mount",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0164",
+    "name": "Andrey Santos",
+    "country": "BRA",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 49,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0165",
+    "name": "Youri Tielemans",
+    "country": "BEL",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0166",
+    "name": "Carlos Baleba",
+    "country": "CMR",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 51,
+    "growth": 32,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0167",
+    "name": "Manuel Ugarte",
+    "country": "URU",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 68,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0168",
+    "name": "Ayden Heaven",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 46,
+    "growth": 34,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0169",
+    "name": "Kobbie Mainoo",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 47,
+    "growth": 35,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0170",
+    "name": "Marcus Rashford",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 66,
+    "growth": 18,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0171",
+    "name": "Matheus Cunha",
+    "country": "BRA",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "ST",
+      "CM"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0172",
+    "name": "Joshua Zirkzee",
+    "country": "NED",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0173",
+    "name": "Amad Diallo",
+    "country": "CIV",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "RW",
+      "RM"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0174",
+    "name": "Bryan Mbeumo",
+    "country": "CMR",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0175",
+    "name": "Tynan Thompson",
+    "country": "ENG",
+    "sourceClub": "Manchester United",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52682/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 33,
+    "growth": 32,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0176",
+    "name": "Alessandro Longoni",
+    "country": "ITA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 34,
+    "growth": 33,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0177",
+    "name": "Lucas Chevalier",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0178",
+    "name": "Matvei Safonov",
+    "country": "RUS",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0179",
+    "name": "Achraf Hakimi",
+    "country": "MAR",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "RB",
+      "RM"
+    ],
+    "power": 78,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0180",
+    "name": "Lucas Beraldo",
+    "country": "BRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 51,
+    "growth": 28,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0181",
+    "name": "Marquinhos",
+    "country": "BRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0182",
+    "name": "Illia Zabarnyi",
+    "country": "UKR",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0183",
+    "name": "Lucas Digne",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0184",
+    "name": "Lucas Hernández",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LB",
+      "CB"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0185",
+    "name": "Nuno Mendes",
+    "country": "POR",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 76,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0186",
+    "name": "Willian Pacho",
+    "country": "ECU",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0187",
+    "name": "David Boly",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 35,
+    "growth": 35,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0188",
+    "name": "Vitinha",
+    "country": "POR",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 75,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0189",
+    "name": "Fabián Ruiz",
+    "country": "ESP",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0190",
+    "name": "Maghnes Akliouche",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0191",
+    "name": "Senny Mayulu",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 48,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0192",
+    "name": "Dro Fernández",
+    "country": "ESP",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 35,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0193",
+    "name": "Warren Zaïre-Emery",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 50,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0194",
+    "name": "João Neves",
+    "country": "POR",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 77,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0195",
+    "name": "Ousmane Dembélé",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "ST",
+      "RW"
+    ],
+    "power": 78,
+    "growth": 22,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0196",
+    "name": "Khvicha Kvaratskhelia",
+    "country": "GEO",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 75,
+    "growth": 16,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0197",
+    "name": "Ferran Torres",
+    "country": "ESP",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0198",
+    "name": "Désiré Doué",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LW",
+      "CM"
+    ],
+    "power": 48,
+    "growth": 28,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0199",
+    "name": "Mika Godts",
+    "country": "BEL",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 49,
+    "growth": 29,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0200",
+    "name": "Quentin Ndjantou",
+    "country": "FRA",
+    "sourceClub": "Paris Saint-Germain",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52747/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 30,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0201",
+    "name": "Jan Oblak",
+    "country": "SVN",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 76,
+    "growth": 21,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0202",
+    "name": "Juan Musso",
+    "country": "ARG",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 61,
+    "growth": 22,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0203",
+    "name": "Salvador Esquivel",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 33,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0204",
+    "name": "Dávid Hancko",
+    "country": "SVK",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0205",
+    "name": "Marc Pubill",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 48,
+    "growth": 35,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0206",
+    "name": "Cristian Romero",
+    "country": "ARG",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0207",
+    "name": "Alejandro Grimaldo",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0208",
+    "name": "Robin Le Normand",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0209",
+    "name": "Dani Martínez",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 37,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0210",
+    "name": "Arnau Solà",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 33,
+    "growth": 31,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0211",
+    "name": "Romeo Hueso",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 32,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0212",
+    "name": "Obed Vargas",
+    "country": "MEX",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 48,
+    "growth": 33,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0213",
+    "name": "Rodrigo Mendoza",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 49,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0214",
+    "name": "Johnny Cardoso",
+    "country": "USA",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 50,
+    "growth": 35,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0215",
+    "name": "Koke",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0216",
+    "name": "Kang-in Lee",
+    "country": "KOR",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0217",
+    "name": "Pablo Barrios",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 46,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0218",
+    "name": "Álex Baena",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "CM",
+      "LM"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0219",
+    "name": "Marcos Llorente",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "RM",
+      "RB"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0220",
+    "name": "Alexander Sørloth",
+    "country": "NOR",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0221",
+    "name": "Ademola Lookman",
+    "country": "NGA",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0222",
+    "name": "Jonathan David",
+    "country": "CAN",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 68,
+    "growth": 21,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0223",
+    "name": "Arnau Ortiz",
+    "country": "ESP",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 36,
+    "growth": 35,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0224",
+    "name": "Julián Alvarez",
+    "country": "ARG",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "ST",
+      "CM"
+    ],
+    "power": 75,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0225",
+    "name": "Giuliano Simeone",
+    "country": "ARG",
+    "sourceClub": "Atlético Madrid",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50124/squad/",
+    "positions": [
+      "RW",
+      "RM"
+    ],
+    "power": 47,
+    "growth": 28,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0226",
+    "name": "Gregor Kobel",
+    "country": "SUI",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 77,
+    "growth": 18,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0227",
+    "name": "Patrick Drewes",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 58,
+    "growth": 19,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0228",
+    "name": "Silas Ostrzinski",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 31,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0229",
+    "name": "Waldemar Anton",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 21,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0230",
+    "name": "Nico Schlotterbeck",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0231",
+    "name": "Ramy Bensebaini",
+    "country": "ALG",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0232",
+    "name": "Joane Gadou",
+    "country": "FRA",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 35,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0233",
+    "name": "Daniel Svensson",
+    "country": "SWE",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0234",
+    "name": "Julian Ryerson",
+    "country": "NOR",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0235",
+    "name": "Kauã Prates",
+    "country": "BRA",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 33,
+    "growth": 29,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0236",
+    "name": "Filippo Mane",
+    "country": "ITA",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0237",
+    "name": "Jobe Bellingham",
+    "country": "ENG",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 52,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0238",
+    "name": "Felix Nmecha",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 69,
+    "growth": 16,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0239",
+    "name": "Carney Chukwuemeka",
+    "country": "AUT",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 47,
+    "growth": 33,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0240",
+    "name": "Ethan Nwaneri",
+    "country": "ENG",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 48,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0241",
+    "name": "Marcel Sabitzer",
+    "country": "AUT",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0242",
+    "name": "Joey Veerman",
+    "country": "NED",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0243",
+    "name": "Enzo Dos Santos",
+    "country": "LUX",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 36,
+    "growth": 28,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0244",
+    "name": "Mussa Kaba",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 37,
+    "growth": 29,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0245",
+    "name": "Serhou Guirassy",
+    "country": "GUI",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 76,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0246",
+    "name": "Maximilian Beier",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "power": 47,
+    "growth": 31,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0247",
+    "name": "Konstantinos Karetsas",
+    "country": "GRE",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 48,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0248",
+    "name": "Fábio Silva",
+    "country": "POR",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 49,
+    "growth": 33,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0249",
+    "name": "Samuele Inácio",
+    "country": "ITA",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "ST",
+      "CM"
+    ],
+    "power": 37,
+    "growth": 34,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0250",
+    "name": "Mathis Albert",
+    "country": "GER",
+    "sourceClub": "Borussia Dortmund",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52758/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 33,
+    "growth": 35,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0251",
+    "name": "Josep Martínez",
+    "country": "ESP",
+    "sourceClub": "Inter",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0252",
+    "name": "Raffaele Di Gennaro",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 35,
+    "growth": 28,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0253",
+    "name": "Ivan Provedel",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0254",
+    "name": "John Stones",
+    "country": "ENG",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0255",
+    "name": "Manuel Akanji",
+    "country": "SUI",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0256",
+    "name": "Benjamin Pavard",
+    "country": "FRA",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0257",
+    "name": "Carlos Augusto",
+    "country": "BRA",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 68,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0258",
+    "name": "Yann Bisseck",
+    "country": "GER",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0259",
+    "name": "Federico Dimarco",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 78,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0260",
+    "name": "Mattia Marello",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 33,
+    "growth": 36,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0261",
+    "name": "Alessandro Bastoni",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 76,
+    "growth": 18,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0262",
+    "name": "Nicolò Barella",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 77,
+    "growth": 19,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0263",
+    "name": "Piotr Zieliński",
+    "country": "POL",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0264",
+    "name": "Petar Sučić",
+    "country": "CRO",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 51,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0265",
+    "name": "Andy Diouf",
+    "country": "FRA",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 52,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0266",
+    "name": "Hakan Çalhanoğlu",
+    "country": "TUR",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 77,
+    "growth": 16,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0267",
+    "name": "Curtis Jones",
+    "country": "ENG",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0268",
+    "name": "Henrikh Mkhitaryan",
+    "country": "ARM",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0269",
+    "name": "Aleksandar Stanković",
+    "country": "SRB",
+    "sourceClub": "Inter",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 49,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0270",
+    "name": "Lautaro Martínez",
+    "country": "ARG",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 77,
+    "growth": 20,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0271",
+    "name": "Marcus Thuram",
+    "country": "FRA",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0272",
+    "name": "Luis Henrique",
+    "country": "BRA",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 68,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0273",
+    "name": "Ange-Yoan Bonny",
+    "country": "CIV",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 46,
+    "growth": 31,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0274",
+    "name": "Matteo Lavelli",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 37,
+    "growth": 32,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0275",
+    "name": "Pio Esposito",
+    "country": "ITA",
+    "sourceClub": "Inter",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50138/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 48,
+    "growth": 33,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0276",
+    "name": "Alex Meret",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0277",
+    "name": "Nikita Contini",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 35,
+    "growth": 35,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0278",
+    "name": "Vanja Milinković-Savić",
+    "country": "SRB",
+    "sourceClub": "Napoli",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0279",
+    "name": "Benoît Badiashile",
+    "country": "FRA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0280",
+    "name": "Amir Rrahmani",
+    "country": "KOS",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0281",
+    "name": "Rafa Marín",
+    "country": "ESP",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 47,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0282",
+    "name": "Mathías Olivera",
+    "country": "URU",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0283",
+    "name": "Giovanni Di Lorenzo",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0284",
+    "name": "Sam Beukema",
+    "country": "NED",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0285",
+    "name": "Leonardo Spinazzola",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0286",
+    "name": "Claudio Lieto",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0287",
+    "name": "Billy Gilmour",
+    "country": "SCO",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0288",
+    "name": "Scott McTominay",
+    "country": "SCO",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0289",
+    "name": "Kevin De Bruyne",
+    "country": "BEL",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 76,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0290",
+    "name": "Stanislav Lobotka",
+    "country": "SVK",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0291",
+    "name": "Frank Anguissa",
+    "country": "CMR",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 67,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0292",
+    "name": "Andrea Chiummariello",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 35,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0293",
+    "name": "David Neres",
+    "country": "BRA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0294",
+    "name": "Rasmus Højlund",
+    "country": "DEN",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0295",
+    "name": "Lorenzo Lucca",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0296",
+    "name": "Matteo Politano",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0297",
+    "name": "Giovane",
+    "country": "BRA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "ST",
+      "RW"
+    ],
+    "power": 49,
+    "growth": 28,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0298",
+    "name": "Antonio Vergara",
+    "country": "ITA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 50,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0299",
+    "name": "Alisson Santos",
+    "country": "BRA",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 51,
+    "growth": 30,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0300",
+    "name": "Noa Lang",
+    "country": "NED",
+    "sourceClub": "Napoli",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50136/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0301",
+    "name": "Pierluigi Gollini",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0302",
+    "name": "Mile Svilar",
+    "country": "SRB",
+    "sourceClub": "Roma",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0303",
+    "name": "Giorgio De Marzi",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 34,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0304",
+    "name": "Devyne Rensch",
+    "country": "NED",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "power": 49,
+    "growth": 35,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0305",
+    "name": "Konstantinos Koulierakis",
+    "country": "GRE",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 50,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0306",
+    "name": "Evan N'Dicka",
+    "country": "CIV",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0307",
+    "name": "Nahuel Molina",
+    "country": "ARG",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "RB",
+      "RM"
+    ],
+    "power": 68,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0308",
+    "name": "Mario Hermoso",
+    "country": "ESP",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 69,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0309",
+    "name": "Gianluca Mancini",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0310",
+    "name": "Leonardo Balerdi",
+    "country": "ARG",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 18,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0311",
+    "name": "Wesley França",
+    "country": "BRA",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "RB",
+      "RM"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0312",
+    "name": "Emanuele Lulli",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 35,
+    "growth": 34,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0313",
+    "name": "Daniele Ghilardi",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 51,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0314",
+    "name": "Bryan Cristante",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0315",
+    "name": "Lorenzo Pellegrini",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0316",
+    "name": "Marten de Roon",
+    "country": "NED",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0317",
+    "name": "Manu Koné",
+    "country": "FRA",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0318",
+    "name": "Niccolò Pisilli",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 49,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0319",
+    "name": "Alessandro Di Nunzio",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0320",
+    "name": "Paulo Dybala",
+    "country": "ARG",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "ST",
+      "CM"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0321",
+    "name": "Santiago Castro",
+    "country": "ARG",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 52,
+    "growth": 34,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0322",
+    "name": "Donyell Malen",
+    "country": "NED",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0323",
+    "name": "Matías Soulé",
+    "country": "ARG",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0324",
+    "name": "Antonio Arena",
+    "country": "ITA",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 37,
+    "growth": 28,
+    "archetype": "poacher"
+  },
+  {
+    "templateId": "real-0325",
+    "name": "Rodrigo Mora",
+    "country": "POR",
+    "sourceClub": "Roma",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "positions": [
+      "CM",
+      "ST"
+    ],
+    "power": 49,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0326",
+    "name": "Diogo Costa",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 77,
+    "growth": 20,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0327",
+    "name": "Cláudio Ramos",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 60,
+    "growth": 21,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0328",
+    "name": "João Costa",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 32,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0329",
+    "name": "Jakub Kiwior",
+    "country": "POL",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0330",
+    "name": "Jan Bednarek",
+    "country": "POL",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 17,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0331",
+    "name": "Zaidu Sanusi",
+    "country": "NGA",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0332",
+    "name": "Nehuén Pérez",
+    "country": "ARG",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0333",
+    "name": "Alberto Costa",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 50,
+    "growth": 28,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0334",
+    "name": "Souza",
+    "country": "BRA",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 37,
+    "growth": 29,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0335",
+    "name": "Francisco Moura",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0336",
+    "name": "Martim Fernandes",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 46,
+    "growth": 31,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0337",
+    "name": "Victor Froholdt",
+    "country": "DEN",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 47,
+    "growth": 32,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0338",
+    "name": "Pablo Rosario",
+    "country": "DOM",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0339",
+    "name": "Inbeom Hwang",
+    "country": "KOR",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 70,
+    "growth": 19,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0340",
+    "name": "Alan Varela",
+    "country": "ARG",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0341",
+    "name": "Seko Fofana",
+    "country": "CIV",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0342",
+    "name": "Tiago Silva",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 35,
+    "growth": 28,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0343",
+    "name": "Bernardo Lima",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM",
+      "LM"
+    ],
+    "power": 36,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0344",
+    "name": "João Teixeira",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0345",
+    "name": "William Gomes",
+    "country": "BRA",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 48,
+    "growth": 31,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0346",
+    "name": "Samu",
+    "country": "ESP",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 49,
+    "growth": 32,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0347",
+    "name": "Gabriel Veiga",
+    "country": "ESP",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0348",
+    "name": "Pepê",
+    "country": "BRA",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0349",
+    "name": "Borja Sainz",
+    "country": "ESP",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0350",
+    "name": "André Silva",
+    "country": "POR",
+    "sourceClub": "Porto",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50064/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 36,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0351",
+    "name": "Rui Silva",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0352",
+    "name": "Kaique Pereira",
+    "country": "BRA",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 35,
+    "growth": 29,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0353",
+    "name": "Diego Callai",
+    "country": "ITA",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 30,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0354",
+    "name": "Sergi Altimira",
+    "country": "ESP",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0355",
+    "name": "Zeno Debast",
+    "country": "BEL",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 51,
+    "growth": 32,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0356",
+    "name": "Giorgos Vagiannidis",
+    "country": "GRE",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0357",
+    "name": "Moncef Zekri",
+    "country": "BEL",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 35,
+    "growth": 34,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0358",
+    "name": "Iván Fresneda",
+    "country": "ESP",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 47,
+    "growth": 35,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0359",
+    "name": "Gonçalo Inácio",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0360",
+    "name": "Ibrahima Ba",
+    "country": "SEN",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 33,
+    "growth": 28,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0361",
+    "name": "Eduardo Quaresma",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 50,
+    "growth": 29,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0362",
+    "name": "Silas Andersen",
+    "country": "DEN",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 51,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0363",
+    "name": "Rodrigo Zalazar",
+    "country": "URU",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0364",
+    "name": "Maximiliano Araújo",
+    "country": "URU",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "LM",
+      "LB"
+    ],
+    "power": 70,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0365",
+    "name": "Pedro Lima",
+    "country": "BRA",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 33,
+    "growth": 33,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0366",
+    "name": "Issa Doumbia",
+    "country": "ITA",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 48,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0367",
+    "name": "Samuel Justo",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CM",
+      "RM"
+    ],
+    "power": 35,
+    "growth": 35,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0368",
+    "name": "João Simões",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 50,
+    "growth": 36,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0369",
+    "name": "Micael Sanhá",
+    "country": "GNB",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 37,
+    "growth": 28,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0370",
+    "name": "Fotis Ioannidis",
+    "country": "GRE",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0371",
+    "name": "Geny Catamo",
+    "country": "MOZ",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "RW",
+      "RM"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0372",
+    "name": "Nuno Santos",
+    "country": "POR",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "LM",
+      "LW"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0373",
+    "name": "Nestory Irankunda",
+    "country": "AUS",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 48,
+    "growth": 32,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0374",
+    "name": "Jesse Derry",
+    "country": "ENG",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 37,
+    "growth": 33,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0375",
+    "name": "Luis Guilherme",
+    "country": "BRA",
+    "sourceClub": "Sporting CP",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50149/squad/",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "power": 50,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0376",
+    "name": "Nick Olij",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0377",
+    "name": "Matěj Kovář",
+    "country": "CZE",
+    "sourceClub": "PSV",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 22,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0378",
+    "name": "Tijn Smolenaars",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 28,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0379",
+    "name": "Lutsharel Geertruida",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0380",
+    "name": "Yarek Gasiorowski",
+    "country": "ESP",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 48,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0381",
+    "name": "Armando Obispo",
+    "country": "CUW",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0382",
+    "name": "Ryan Flamingo",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CB",
+      "CDM"
+    ],
+    "power": 50,
+    "growth": 32,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0383",
+    "name": "Sergiño Dest",
+    "country": "USA",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0384",
+    "name": "Mauro Júnior",
+    "country": "BRA",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "LB",
+      "CM"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0385",
+    "name": "Filip Kostić",
+    "country": "SRB",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "LM",
+      "LB"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0386",
+    "name": "Kiliann Sildillia",
+    "country": "FRA",
+    "sourceClub": "PSV",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0387",
+    "name": "Paul Wanner",
+    "country": "AUT",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 48,
+    "growth": 28,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0388",
+    "name": "Guus Til",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0389",
+    "name": "Sven Mijnans",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0390",
+    "name": "Kodai Sano",
+    "country": "JPN",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 51,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0391",
+    "name": "Ayoni Santos",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 34,
+    "growth": 32,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0392",
+    "name": "Noah Fernandez",
+    "country": "BEL",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 35,
+    "growth": 33,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0393",
+    "name": "Amir Bouhamdi",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 36,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0394",
+    "name": "Shuryjano Cornecion",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 35,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0395",
+    "name": "Ivan Perišić",
+    "country": "CRO",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "LW",
+      "LM"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0396",
+    "name": "Ruben van Bommel",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 50,
+    "growth": 28,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0397",
+    "name": "Ricardo Pepi",
+    "country": "USA",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 51,
+    "growth": 29,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0398",
+    "name": "Sami Ouaissa",
+    "country": "NED",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 52,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0399",
+    "name": "Esmir Bajraktarević",
+    "country": "BIH",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 46,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0400",
+    "name": "Mikkel Bro Hansen",
+    "country": "DEN",
+    "sourceClub": "PSV",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50062/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 33,
+    "growth": 32,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0401",
+    "name": "Ørjan Nyland",
+    "country": "NOR",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0402",
+    "name": "Maarten Vandevoordt",
+    "country": "BEL",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 49,
+    "growth": 34,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0403",
+    "name": "Franz Hantschmann",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 35,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0404",
+    "name": "Abdoul Kone",
+    "country": "FRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 51,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0405",
+    "name": "Willi Orbán",
+    "country": "HUN",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0406",
+    "name": "Lukas Klostermann",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0407",
+    "name": "David Raum",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0408",
+    "name": "Castello Lukeba",
+    "country": "FRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 48,
+    "growth": 31,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0409",
+    "name": "Max Finkgräfe",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 49,
+    "growth": 32,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0410",
+    "name": "Benjamin Henrichs",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0411",
+    "name": "Hannes Müller",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 34,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0412",
+    "name": "Maxime Estève",
+    "country": "FRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 52,
+    "growth": 35,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0413",
+    "name": "Ezechiel Banzuzi",
+    "country": "NED",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 46,
+    "growth": 36,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0414",
+    "name": "Nicolas Seiwald",
+    "country": "AUT",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0415",
+    "name": "Christoph Baumgartner",
+    "country": "AUT",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM",
+      "ST"
+    ],
+    "power": 66,
+    "growth": 18,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0416",
+    "name": "Ridle Baku",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "RM",
+      "RB"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0417",
+    "name": "Rocco Reitz",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 50,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0418",
+    "name": "Neil El Aynaoui",
+    "country": "MAR",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0419",
+    "name": "Christopher Nkunku",
+    "country": "FRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM",
+      "ST"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0420",
+    "name": "Andrija Maksimović",
+    "country": "SRB",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 46,
+    "growth": 34,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0421",
+    "name": "Antonio Nusa",
+    "country": "NOR",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0422",
+    "name": "Brajan Gruda",
+    "country": "GER",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0423",
+    "name": "Johan Bakayoko",
+    "country": "BEL",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0424",
+    "name": "Tidiam Gomis",
+    "country": "FRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 50,
+    "growth": 29,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0425",
+    "name": "Rômulo Cardoso",
+    "country": "BRA",
+    "sourceClub": "RB Leipzig",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/2603790/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0426",
+    "name": "Zion Suzuki",
+    "country": "JPN",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0427",
+    "name": "Marco Bizot",
+    "country": "NED",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0428",
+    "name": "James Wright",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 33,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0429",
+    "name": "Matty Cash",
+    "country": "POL",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0430",
+    "name": "Victor Lindelöf",
+    "country": "SWE",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0431",
+    "name": "Taylor Harwood-Bellis",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 50,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0432",
+    "name": "Tyrone Mings",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 68,
+    "growth": 21,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0433",
+    "name": "Pau Torres",
+    "country": "ESP",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0434",
+    "name": "Ian Maatsen",
+    "country": "NED",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 46,
+    "growth": 30,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0435",
+    "name": "Lamare Bogarde",
+    "country": "NED",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CDM",
+      "CB"
+    ],
+    "power": 47,
+    "growth": 31,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0436",
+    "name": "Aaron Wan-Bissaka",
+    "country": "COD",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0437",
+    "name": "Ross Barkley",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0438",
+    "name": "John McGinn",
+    "country": "SCO",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM",
+      "RM"
+    ],
+    "power": 69,
+    "growth": 20,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0439",
+    "name": "Boubacar Kamara",
+    "country": "FRA",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CDM",
+      "CB"
+    ],
+    "power": 70,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0440",
+    "name": "Leon Goretzka",
+    "country": "GER",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0441",
+    "name": "João Gomes",
+    "country": "BRA",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 67,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0442",
+    "name": "Johan Manzambi",
+    "country": "SUI",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 47,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0443",
+    "name": "Lennon Moss",
+    "country": "WAL",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 36,
+    "growth": 30,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0444",
+    "name": "George Hemmings",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 31,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0445",
+    "name": "Emiliano Buendía",
+    "country": "ARG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0446",
+    "name": "Nicolas Jackson",
+    "country": "SEN",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0447",
+    "name": "Alejandro Garnacho",
+    "country": "ARG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 68,
+    "growth": 22,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0448",
+    "name": "Tammy Abraham",
+    "country": "ENG",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 69,
+    "growth": 16,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0449",
+    "name": "Ibrahim Mbaye",
+    "country": "SEN",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "power": 47,
+    "growth": 36,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0450",
+    "name": "Alysson",
+    "country": "BRA",
+    "sourceClub": "Aston Villa",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52683/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 48,
+    "growth": 28,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0451",
+    "name": "Uğurcan Çakır",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 67,
+    "growth": 19,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0452",
+    "name": "Günay Güvenç",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0453",
+    "name": "Jankat Yılmaz",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 36,
+    "growth": 31,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0454",
+    "name": "El Chadaille Bitshiabu",
+    "country": "FRA",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 52,
+    "growth": 32,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0455",
+    "name": "Ismail Jakobs",
+    "country": "SEN",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0456",
+    "name": "Davinson Sánchez",
+    "country": "COL",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0457",
+    "name": "Roland Sallai",
+    "country": "HUN",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "RM",
+      "RB"
+    ],
+    "power": 68,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0458",
+    "name": "Eren Elmalı",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "LB"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0459",
+    "name": "Abdülkerim Bardakcı",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0460",
+    "name": "Wilfried Singo",
+    "country": "CIV",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0461",
+    "name": "Dağhan Kahraman",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0462",
+    "name": "Gabriel Sara",
+    "country": "BRA",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0463",
+    "name": "Lesley Ugochukwu",
+    "country": "FRA",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 47,
+    "growth": 32,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0464",
+    "name": "İlkay Gündoğan",
+    "country": "GER",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0465",
+    "name": "Lucas Torreira",
+    "country": "URU",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0466",
+    "name": "Renato Nhaga",
+    "country": "GNB",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 50,
+    "growth": 35,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0467",
+    "name": "Aleksei Batrakov",
+    "country": "RUS",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 51,
+    "growth": 36,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0468",
+    "name": "Mario Lemina",
+    "country": "GAB",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 69,
+    "growth": 22,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0469",
+    "name": "Oğulcan Yançel",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "CM"
+    ],
+    "power": 37,
+    "growth": 29,
+    "archetype": "carrier"
+  },
+  {
+    "templateId": "real-0470",
+    "name": "Victor Osimhen",
+    "country": "NGA",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 77,
+    "growth": 17,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0471",
+    "name": "Leroy Sané",
+    "country": "GER",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "power": 67,
+    "growth": 18,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0472",
+    "name": "Yunus Akgün",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "RW"
+    ],
+    "power": 68,
+    "growth": 19,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0473",
+    "name": "Deniz Gül",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 50,
+    "growth": 33,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0474",
+    "name": "Rafael Leão",
+    "country": "POR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "power": 70,
+    "growth": 21,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0475",
+    "name": "Barış Alper Yılmaz",
+    "country": "TUR",
+    "sourceClub": "Galatasaray",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/50067/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 66,
+    "growth": 22,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0476",
+    "name": "Tarık Çetin",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 34,
+    "growth": 36,
+    "archetype": "command"
+  },
+  {
+    "templateId": "real-0477",
+    "name": "Ederson",
+    "country": "BRA",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 68,
+    "growth": 17,
+    "archetype": "reflex"
+  },
+  {
+    "templateId": "real-0478",
+    "name": "Mert Günok",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "GK",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "GK"
+    ],
+    "power": 69,
+    "growth": 18,
+    "archetype": "secure"
+  },
+  {
+    "templateId": "real-0479",
+    "name": "Yiğit Efe Demir",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 37,
+    "growth": 30,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0480",
+    "name": "Nathan Aké",
+    "country": "NED",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "power": 66,
+    "growth": 20,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0481",
+    "name": "Mert Müldür",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "power": 67,
+    "growth": 21,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0482",
+    "name": "Kojo Peprah Oppong",
+    "country": "GHA",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 52,
+    "growth": 33,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0483",
+    "name": "Nélson Semedo",
+    "country": "POR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 69,
+    "growth": 16,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0484",
+    "name": "Milan Škriniar",
+    "country": "SVK",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 70,
+    "growth": 17,
+    "archetype": "reader"
+  },
+  {
+    "templateId": "real-0485",
+    "name": "Ognjen Mimović",
+    "country": "SRB",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RB"
+    ],
+    "power": 48,
+    "growth": 36,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0486",
+    "name": "Çağan Sarıdikmen",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "DEF",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CB"
+    ],
+    "power": 34,
+    "growth": 28,
+    "archetype": "stopper"
+  },
+  {
+    "templateId": "real-0487",
+    "name": "Archie Brown",
+    "country": "ENG",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 68,
+    "growth": 20,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0488",
+    "name": "İsmail Yüksek",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 69,
+    "growth": 21,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0489",
+    "name": "Mattéo Guendouzi",
+    "country": "FRA",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CM",
+      "CDM"
+    ],
+    "power": 70,
+    "growth": 22,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0490",
+    "name": "İrfan Can Kahveci",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RM",
+      "CM"
+    ],
+    "power": 66,
+    "growth": 16,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0491",
+    "name": "Levent Mercan",
+    "country": "GER",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "LB",
+      "LM"
+    ],
+    "power": 67,
+    "growth": 17,
+    "archetype": "builder"
+  },
+  {
+    "templateId": "real-0492",
+    "name": "Bartuğ Elmaz",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CDM"
+    ],
+    "power": 48,
+    "growth": 34,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0493",
+    "name": "Oğuz Aydın",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 69,
+    "growth": 19,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0494",
+    "name": "N'Golo Kanté",
+    "country": "FRA",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "MID",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "CDM",
+      "CM"
+    ],
+    "power": 70,
+    "growth": 20,
+    "archetype": "anchor"
+  },
+  {
+    "templateId": "real-0495",
+    "name": "Kerem Aktürkoğlu",
+    "country": "TUR",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "LW"
+    ],
+    "power": 66,
+    "growth": 21,
+    "archetype": "runner"
+  },
+  {
+    "templateId": "real-0496",
+    "name": "Romelu Lukaku",
+    "country": "BEL",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 67,
+    "growth": 22,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0497",
+    "name": "Marco Asensio",
+    "country": "ESP",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "power": 68,
+    "growth": 16,
+    "archetype": "creator"
+  },
+  {
+    "templateId": "real-0498",
+    "name": "Mason Greenwood",
+    "country": "ENG",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "power": 69,
+    "growth": 17,
+    "archetype": "dribbler"
+  },
+  {
+    "templateId": "real-0499",
+    "name": "Vedat Muriqi",
+    "country": "KOS",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "ST"
+    ],
+    "power": 70,
+    "growth": 18,
+    "archetype": "target"
+  },
+  {
+    "templateId": "real-0500",
+    "name": "Dorgeles Nene",
+    "country": "MLI",
+    "sourceClub": "Fenerbahçe",
+    "sourceGroup": "FWD",
+    "sourceUrl": "https://www.uefa.com/uefachampionsleague/clubs/52692/squad/",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "power": 66,
+    "growth": 19,
+    "archetype": "dribbler"
+  }
+]

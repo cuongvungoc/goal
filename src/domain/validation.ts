@@ -1,7 +1,8 @@
 import { ATTRS, type Career, type MatchSession, type Team } from './types';
-import { CONFIG, FORMATIONS, VERSIONS, LABELS } from '../content/config';
-import { TEMPLATE_BY_ID } from '../content/players';
+import { CONFIG, FORMATIONS, LABELS } from '../content/config';
+import { TEMPLATE_BY_ID, TEMPLATES, POSITION_GROUP } from '../content/players';
 import { validateLineup } from './team';
+import { supportsMatchSnapshot } from './match-version';
 function ensure(ok:unknown,message:string):asserts ok {if(!ok)throw new Error(`Dữ liệu không hợp lệ: ${message}`);}
 const integer=(n:number,min=0,max=Number.MAX_SAFE_INTEGER)=>Number.isSafeInteger(n)&&n>=min&&n<=max;
 function unique(values:unknown[]):boolean{return new Set(values).size===values.length;}
@@ -15,7 +16,7 @@ export function validateTeam(t:Team,match=false):void {
 }
 export function validateMatch(s:MatchSession):void {
  ensure(s&&typeof s.matchId==='string'&&['campaign','league','friendly'].includes(s.type),'matchId / loại trận');
- ensure(Object.entries(VERSIONS).every(([k,v])=>s.versions[k as keyof typeof VERSIONS]===v),'phiên bản trận không tương thích');
+ ensure(supportsMatchSnapshot(s),'phiên bản trận không tương thích');
  ensure(integer(s.seed,0,4294967295)&&integer(s.rngState,1,4294967295),'RNG');ensure(integer(s.tick,0,90),'tick');
  ensure(['STARTED','HALFTIME','COMPLETED','SETTLED'].includes(s.state),'vòng đời trận');
  ensure(s.state==='STARTED'?s.tick<90&&(s.tick!==45||!!s.halfPlans):s.state==='HALFTIME'?s.tick===45:s.tick===90,'phase / tick');
@@ -44,6 +45,8 @@ export function validateCareer(c:Career):void {
 }
 export function validateContent():void {
  for(const p of Object.values(TEMPLATE_BY_ID)){ensure(integer(p.buyPrice,1)&&integer(p.unlockLevel,1,20),'giá / mở khóa');ensure(p.positions.length>0&&unique(p.positions),'vị trí');for(const a of ATTRS)ensure(integer(p.baseAttrs[a],1,p.caps[a])&&integer(p.caps[a],1,100),'base / cap');}
- ensure(Object.keys(TEMPLATE_BY_ID).length===60,'60 mẫu');for(const w of Object.values(CONFIG.weights))ensure(Math.abs(Object.values(w).reduce((s,n)=>s+n,0)-1)<1e-9,'tổng trọng số');
+ ensure(TEMPLATES.length===500&&unique(TEMPLATES.map(p=>p.templateId))&&unique(TEMPLATES.map(p=>p.name.normalize('NFKC').toLocaleLowerCase('vi'))),'500 danh tính khác nhau');
+ for(const p of TEMPLATES){ensure(p.positions.every(pos=>Object.hasOwn(POSITION_GROUP,pos))&&p.group===POSITION_GROUP[p.positions[0]],'nhóm theo vị trí tự nhiên');ensure(p.group==='GK'?p.positions.length===1&&!p.positions.some(pos=>pos!=='GK'):!p.positions.includes('GK'),'vị trí GK');ensure(p.provenance?.sourceUrl.startsWith('https://www.uefa.com/')&&p.provenance.country.length===3,'nguồn danh tính');}
+ for(const w of Object.values(CONFIG.weights))ensure(Math.abs(Object.values(w).reduce((s,n)=>s+n,0)-1)<1e-9,'tổng trọng số');
  for(const slots of Object.values(FORMATIONS))ensure(slots.length===11&&slots.filter(p=>p==='GK').length===1,'sơ đồ');
 }

@@ -1,5 +1,5 @@
 import type { Attack, Attr, Defense, Formation, Mentality, Position } from '../domain/types';
-export const VERSIONS = { engine: '1.0.1', balance: '1.0.0', content: '1.0.1', prng: 'xorshift32' };
+export const VERSIONS = { engine: '1.0.1', balance: '1.0.0', content: '2.0.0', prng: 'xorshift32' };
 export const CONFIG = {
  initialMoney: 40000, minRoster: 16, maxRoster: 22, ticks: 90, halftime: 45, bench: 5, maxSubs: 3,
  trainingFee: 300, trainingTurns: 3, facilityCosts: [0,5000,12000], tp: [3,4,5],

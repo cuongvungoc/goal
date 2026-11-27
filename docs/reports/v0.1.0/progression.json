@@ -1,0 +1,3072 @@
+{
+  "versions": {
+    "engine": "1.0.1",
+    "balance": "1.0.0",
+    "content": "1.0.1",
+    "prng": "xorshift32"
+  },
+  "policy": "public counter + free rest + incremental role upgrades + budgeted training",
+  "seeds": "0x12340000 + game * 7919",
+  "reachedAllCampaignAndUnlockedFinalTierAt": 160,
+  "final": {
+    "game": 160,
+    "money": 32040,
+    "level": 20,
+    "campaignWins": 20,
+    "seasonRound": 14,
+    "seasonTier": 1,
+    "unlockedTier": 2,
+    "facility": 2,
+    "kind": "league",
+    "score": [
+      1,
+      1
+    ],
+    "rating": {
+      "attack": 38.132640000000045,
+      "defense": 41.61300000000005
+    }
+  },
+  "trace": [
+    {
+      "game": 1,
+      "money": 34700,
+      "level": 1,
+      "campaignWins": 0,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 1,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 32.019700000000036,
+        "defense": 29.46860000000003
+      }
+    },
+    {
+      "game": 2,
+      "money": 22700,
+      "level": 1,
+      "campaignWins": 0,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.019700000000036,
+        "defense": 29.46860000000003
+      }
+    },
+    {
+      "game": 3,
+      "money": 22700,
+      "level": 2,
+      "campaignWins": 0,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.019700000000036,
+        "defense": 29.46860000000003
+      }
+    },
+    {
+      "game": 4,
+      "money": 23000,
+      "level": 2,
+      "campaignWins": 0,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 32.019700000000036,
+        "defense": 29.46860000000003
+      }
+    },
+    {
+      "game": 5,
+      "money": 23300,
+      "level": 2,
+      "campaignWins": 0,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 32.339897000000036,
+        "defense": 29.763286000000033
+      }
+    },
+    {
+      "game": 6,
+      "money": 26000,
+      "level": 3,
+      "campaignWins": 1,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 32.339897000000036,
+        "defense": 29.763286000000033
+      }
+    },
+    {
+      "game": 7,
+      "money": 28100,
+      "level": 4,
+      "campaignWins": 2,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        3,
+        1
+      ],
+      "rating": {
+        "attack": 32.048800000000035,
+        "defense": 29.53165000000003
+      }
+    },
+    {
+      "game": 8,
+      "money": 30200,
+      "level": 5,
+      "campaignWins": 3,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 32.077900000000035,
+        "defense": 29.594700000000028
+      }
+    },
+    {
+      "game": 9,
+      "money": 29600,
+      "level": 5,
+      "campaignWins": 3,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 29.95432750000003
+      }
+    },
+    {
+      "game": 10,
+      "money": 31700,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 30.05719600000003
+      }
+    },
+    {
+      "game": 11,
+      "money": 31100,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.107000000000035,
+        "defense": 29.83720000000003
+      }
+    },
+    {
+      "game": 12,
+      "money": 30500,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 32.107000000000035,
+        "defense": 29.91480000000003
+      }
+    },
+    {
+      "game": 13,
+      "money": 30200,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 32.107000000000035,
+        "defense": 30.016650000000034
+      }
+    },
+    {
+      "game": 14,
+      "money": 29900,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 30.39519250000003
+      }
+    },
+    {
+      "game": 15,
+      "money": 29300,
+      "level": 6,
+      "campaignWins": 4,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 30.463771500000032
+      }
+    },
+    {
+      "game": 16,
+      "money": 31400,
+      "level": 7,
+      "campaignWins": 5,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 30.542147500000034
+      }
+    },
+    {
+      "game": 17,
+      "money": 33500,
+      "level": 7,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 32.107000000000035,
+        "defense": 30.36100000000003
+      }
+    },
+    {
+      "game": 18,
+      "money": 33200,
+      "level": 8,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 30.74298600000003
+      }
+    },
+    {
+      "game": 19,
+      "money": 32900,
+      "level": 8,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.116630000000036
+      }
+    },
+    {
+      "game": 20,
+      "money": 32300,
+      "level": 8,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.205676000000036
+      }
+    },
+    {
+      "game": 21,
+      "money": 32000,
+      "level": 8,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.30956300000003
+      }
+    },
+    {
+      "game": 22,
+      "money": 31700,
+      "level": 8,
+      "campaignWins": 6,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.398609000000036
+      }
+    },
+    {
+      "game": 23,
+      "money": 33800,
+      "level": 9,
+      "campaignWins": 7,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.477761000000037
+      }
+    },
+    {
+      "game": 24,
+      "money": 33200,
+      "level": 9,
+      "campaignWins": 7,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 31.24753150000003
+      }
+    },
+    {
+      "game": 25,
+      "money": 32900,
+      "level": 9,
+      "campaignWins": 7,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 32.428070000000034,
+        "defense": 31.32590750000003
+      }
+    },
+    {
+      "game": 26,
+      "money": 32300,
+      "level": 9,
+      "campaignWins": 7,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.715217000000035
+      }
+    },
+    {
+      "game": 27,
+      "money": 34400,
+      "level": 9,
+      "campaignWins": 8,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 32.74914000000004,
+        "defense": 31.794369000000035
+      }
+    },
+    {
+      "game": 28,
+      "money": 33800,
+      "level": 9,
+      "campaignWins": 8,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 31.80909999999999,
+        "defense": 30.95861499999999
+      }
+    },
+    {
+      "game": 29,
+      "money": 35900,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        3,
+        2
+      ],
+      "rating": {
+        "attack": 32.107000000000035,
+        "defense": 31.326150000000034
+      }
+    },
+    {
+      "game": 30,
+      "money": 10040,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.06005029999999,
+        "defense": 33.391915049999994
+      }
+    },
+    {
+      "game": 31,
+      "money": 10340,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.704638500000044
+      }
+    },
+    {
+      "game": 32,
+      "money": 10340,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.704638500000044
+      }
+    },
+    {
+      "game": 33,
+      "money": 10640,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        2
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.704638500000044
+      }
+    },
+    {
+      "game": 34,
+      "money": 10640,
+      "level": 10,
+      "campaignWins": 9,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.06005029999999,
+        "defense": 33.391915049999994
+      }
+    },
+    {
+      "game": 35,
+      "money": 13340,
+      "level": 10,
+      "campaignWins": 10,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 34.031868000000046
+      }
+    },
+    {
+      "game": 36,
+      "money": 13340,
+      "level": 11,
+      "campaignWins": 10,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 34.04525400000004,
+        "defense": 33.37740900000004
+      }
+    },
+    {
+      "game": 37,
+      "money": 16040,
+      "level": 11,
+      "campaignWins": 11,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 34.04525400000004,
+        "defense": 33.37740900000004
+      }
+    },
+    {
+      "game": 38,
+      "money": 16340,
+      "level": 11,
+      "campaignWins": 11,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 33.71147700000004,
+        "defense": 33.05017950000004
+      }
+    },
+    {
+      "game": 39,
+      "money": 19040,
+      "level": 11,
+      "campaignWins": 12,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 33.71147700000004,
+        "defense": 33.05017950000004
+      }
+    },
+    {
+      "game": 40,
+      "money": 21740,
+      "level": 12,
+      "campaignWins": 13,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 34.031868000000046
+      }
+    },
+    {
+      "game": 41,
+      "money": 21740,
+      "level": 12,
+      "campaignWins": 13,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        3
+      ],
+      "rating": {
+        "attack": 33.72937019999999,
+        "defense": 33.0677217
+      }
+    },
+    {
+      "game": 42,
+      "money": 24440,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.704638500000044
+      }
+    },
+    {
+      "game": 43,
+      "money": 24440,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 33.398690099999996,
+        "defense": 32.74352835
+      }
+    },
+    {
+      "game": 44,
+      "money": 24440,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 33.398690099999996,
+        "defense": 32.74352835
+      }
+    },
+    {
+      "game": 45,
+      "money": 24440,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 33.71147700000004,
+        "defense": 33.05017950000004
+      }
+    },
+    {
+      "game": 46,
+      "money": 24740,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 33.72937019999999,
+        "defense": 33.0677217
+      }
+    },
+    {
+      "game": 47,
+      "money": 24740,
+      "level": 12,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 33.72937019999999,
+        "defense": 33.0677217
+      }
+    },
+    {
+      "game": 48,
+      "money": 25040,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.04525400000004,
+        "defense": 33.37740900000004
+      }
+    },
+    {
+      "game": 49,
+      "money": 24440,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.04525400000004,
+        "defense": 33.45656100000003
+      }
+    },
+    {
+      "game": 50,
+      "money": 24440,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 33.72937019999999,
+        "defense": 33.146139299999994
+      }
+    },
+    {
+      "game": 51,
+      "money": 24740,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.78456650000003
+      }
+    },
+    {
+      "game": 52,
+      "money": 24740,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.78456650000003
+      }
+    },
+    {
+      "game": 53,
+      "money": 25040,
+      "level": 13,
+      "campaignWins": 14,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 34.06005029999999,
+        "defense": 33.47110144999999
+      }
+    },
+    {
+      "game": 54,
+      "money": 27140,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 33.864494500000035
+      }
+    },
+    {
+      "game": 55,
+      "money": 26540,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        4
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 33.955974
+      }
+    },
+    {
+      "game": 56,
+      "money": 25940,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 34.03592919999999
+      }
+    },
+    {
+      "game": 57,
+      "money": 25340,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        3
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 34.1158844
+      }
+    },
+    {
+      "game": 58,
+      "money": 25040,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 34.516092000000036
+      }
+    },
+    {
+      "game": 59,
+      "money": 24440,
+      "level": 13,
+      "campaignWins": 15,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 34.27579479999999
+      }
+    },
+    {
+      "game": 60,
+      "money": 27140,
+      "level": 14,
+      "campaignWins": 16,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 34.59679600000003
+      }
+    },
+    {
+      "game": 61,
+      "money": 29240,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 34.344062500000035
+      }
+    },
+    {
+      "game": 62,
+      "money": 28940,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.37903100000004,
+        "defense": 34.42399050000004
+      }
+    },
+    {
+      "game": 63,
+      "money": 28340,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 34.51566039999999
+      }
+    },
+    {
+      "game": 64,
+      "money": 28040,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 34.91961200000004
+      }
+    },
+    {
+      "game": 65,
+      "money": 27740,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.712808000000045,
+        "defense": 35.00031600000004
+      }
+    },
+    {
+      "game": 66,
+      "money": 27140,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 34.390730399999995,
+        "defense": 34.755525999999996
+      }
+    },
+    {
+      "game": 67,
+      "money": 26540,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.4207136,
+        "defense": 34.85547
+      }
+    },
+    {
+      "game": 68,
+      "money": 26240,
+      "level": 14,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 34.77333600000004,
+        "defense": 35.28278000000004
+      }
+    },
+    {
+      "game": 69,
+      "money": 25640,
+      "level": 15,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 34.48068,
+        "defense": 35.055358
+      }
+    },
+    {
+      "game": 70,
+      "money": 25040,
+      "level": 15,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.51066319999999,
+        "defense": 35.15530199999999
+      }
+    },
+    {
+      "game": 71,
+      "money": 24440,
+      "level": 15,
+      "campaignWins": 17,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 34.86412800000004,
+        "defense": 35.585420000000035
+      }
+    },
+    {
+      "game": 72,
+      "money": 27140,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 34.86412800000004,
+        "defense": 35.62072800000004
+      }
+    },
+    {
+      "game": 73,
+      "money": 26540,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.57062959999999,
+        "defense": 35.38017599999999
+      }
+    },
+    {
+      "game": 74,
+      "money": 25940,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 34.630596,
+        "defense": 35.50010879999999
+      }
+    },
+    {
+      "game": 75,
+      "money": 25340,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.01544800000004,
+        "defense": 35.908236000000045
+      }
+    },
+    {
+      "game": 76,
+      "money": 24740,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 34.75052879999999,
+        "defense": 35.69499959999999
+      }
+    },
+    {
+      "game": 77,
+      "money": 24740,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.07597600000004,
+        "defense": 36.06460000000004
+      }
+    },
+    {
+      "game": 78,
+      "money": 24740,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.07597600000004,
+        "defense": 36.099908000000035
+      }
+    },
+    {
+      "game": 79,
+      "money": 25040,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 35.07597600000004,
+        "defense": 36.13521600000004
+      }
+    },
+    {
+      "game": 80,
+      "money": 24440,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 34.795503599999996,
+        "defense": 35.869901600000006
+      }
+    },
+    {
+      "game": 81,
+      "money": 24440,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.12137200000004,
+        "defense": 36.25122800000004
+      }
+    },
+    {
+      "game": 82,
+      "money": 24740,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.12137200000004,
+        "defense": 36.28653600000004
+      }
+    },
+    {
+      "game": 83,
+      "money": 25040,
+      "level": 15,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 35.12137200000004,
+        "defense": 36.331932000000045
+      }
+    },
+    {
+      "game": 84,
+      "money": 24440,
+      "level": 16,
+      "campaignWins": 18,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.19703200000004,
+        "defense": 36.387416000000044
+      }
+    },
+    {
+      "game": 85,
+      "money": 27140,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 35.19703200000004,
+        "defense": 36.43281200000004
+      }
+    },
+    {
+      "game": 86,
+      "money": 26540,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 34.93353150000004,
+        "defense": 36.137447000000044
+      }
+    },
+    {
+      "game": 87,
+      "money": 25940,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        4
+      ],
+      "rating": {
+        "attack": 34.68364319999999,
+        "defense": 35.86649005
+      }
+    },
+    {
+      "game": 88,
+      "money": 25340,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        4
+      ],
+      "rating": {
+        "attack": 34.72818555,
+        "defense": 35.94567644999999
+      }
+    },
+    {
+      "game": 89,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.48454000000004,
+        "defense": 36.72536400000004
+      }
+    },
+    {
+      "game": 90,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.48454000000004,
+        "defense": 36.76067200000004
+      }
+    },
+    {
+      "game": 91,
+      "money": 25040,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 35.155302,
+        "defense": 36.4645684
+      }
+    },
+    {
+      "game": 92,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.52993600000004,
+        "defense": 36.85146400000005
+      }
+    },
+    {
+      "game": 93,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.52993600000004,
+        "defense": 36.88677200000005
+      }
+    },
+    {
+      "game": 94,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 35.2002768,
+        "defense": 36.5894984
+      }
+    },
+    {
+      "game": 95,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.2002768,
+        "defense": 36.6244788
+      }
+    },
+    {
+      "game": 96,
+      "money": 24740,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.2002768,
+        "defense": 36.669453600000004
+      }
+    },
+    {
+      "game": 97,
+      "money": 25040,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.52993600000004,
+        "defense": 37.05826800000005
+      }
+    },
+    {
+      "game": 98,
+      "money": 24440,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.245251599999996,
+        "defense": 36.80437799999999
+      }
+    },
+    {
+      "game": 99,
+      "money": 24440,
+      "level": 16,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 35.57533200000004,
+        "defense": 37.194456000000045
+      }
+    },
+    {
+      "game": 100,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        5
+      ],
+      "rating": {
+        "attack": 35.290226399999995,
+        "defense": 36.8493528
+      }
+    },
+    {
+      "game": 101,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.380176,
+        "defense": 36.8493528
+      }
+    },
+    {
+      "game": 102,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 35.74178400000004,
+        "defense": 37.214632000000044
+      }
+    },
+    {
+      "game": 103,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 35.410159199999995,
+        "defense": 36.90432199999999
+      }
+    },
+    {
+      "game": 104,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.74178400000004,
+        "defense": 37.285248000000045
+      }
+    },
+    {
+      "game": 105,
+      "money": 25040,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.74178400000004,
+        "defense": 37.33064400000004
+      }
+    },
+    {
+      "game": 106,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        3
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.054237999999984
+      }
+    },
+    {
+      "game": 107,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        4
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.09921279999999
+      }
+    },
+    {
+      "game": 108,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.14418759999998
+      }
+    },
+    {
+      "game": 109,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        3
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.17916799999999
+      }
+    },
+    {
+      "game": 110,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.26911759999999
+      }
+    },
+    {
+      "game": 111,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.30409799999999
+      }
+    },
+    {
+      "game": 112,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        1,
+        2
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.33907839999999
+      }
+    },
+    {
+      "game": 113,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.5001088,
+        "defense": 37.38405319999998
+      }
+    },
+    {
+      "game": 114,
+      "money": 25040,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.83257600000004,
+        "defense": 37.804780000000044
+      }
+    },
+    {
+      "game": 115,
+      "money": 24440,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 35.93850000000005,
+        "defense": 37.890528000000046
+      }
+    },
+    {
+      "game": 116,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 35.93850000000005,
+        "defense": 37.935924000000036
+      }
+    },
+    {
+      "game": 117,
+      "money": 24740,
+      "level": 17,
+      "campaignWins": 19,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 35.60504999999999,
+        "defense": 37.6189216
+      }
+    },
+    {
+      "game": 118,
+      "money": 27440,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 0,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "campaign",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 36.16080000000001,
+        "defense": 38.2517824
+      }
+    },
+    {
+      "game": 119,
+      "money": 27540,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 1,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.02929200000004,
+        "defense": 38.05193600000004
+      }
+    },
+    {
+      "game": 120,
+      "money": 27240,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 2,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 36.18061200000004,
+        "defense": 38.13768400000005
+      }
+    },
+    {
+      "game": 121,
+      "money": 27340,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 3,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.27140400000005,
+        "defense": 38.17299200000004
+      }
+    },
+    {
+      "game": 122,
+      "money": 27440,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 4,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 36.34706400000004,
+        "defense": 38.238564000000046
+      }
+    },
+    {
+      "game": 123,
+      "money": 27540,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 5,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.422724000000045,
+        "defense": 38.294048000000046
+      }
+    },
+    {
+      "game": 124,
+      "money": 27640,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 6,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.513516000000045,
+        "defense": 38.38484000000005
+      }
+    },
+    {
+      "game": 125,
+      "money": 27340,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 7,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 36.54378000000005,
+        "defense": 38.48572000000005
+      }
+    },
+    {
+      "game": 126,
+      "money": 27440,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 8,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 36.57404400000004,
+        "defense": 38.59668800000005
+      }
+    },
+    {
+      "game": 127,
+      "money": 27540,
+      "level": 18,
+      "campaignWins": 20,
+      "seasonRound": 9,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.61944000000004,
+        "defense": 38.72278800000005
+      }
+    },
+    {
+      "game": 128,
+      "money": 27640,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 10,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.67996800000004,
+        "defense": 38.84384400000004
+      }
+    },
+    {
+      "game": 129,
+      "money": 27740,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 11,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        4,
+        1
+      ],
+      "rating": {
+        "attack": 36.72536400000004,
+        "defense": 38.91446000000005
+      }
+    },
+    {
+      "game": 130,
+      "money": 27840,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 12,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        3,
+        0
+      ],
+      "rating": {
+        "attack": 36.755628000000044,
+        "defense": 39.02542800000005
+      }
+    },
+    {
+      "game": 131,
+      "money": 27540,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 13,
+      "seasonTier": 0,
+      "unlockedTier": 0,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 36.80102400000005,
+        "defense": 39.13135200000004
+      }
+    },
+    {
+      "game": 132,
+      "money": 31940,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 14,
+      "seasonTier": 0,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 36.83128800000004,
+        "defense": 39.24232000000005
+      }
+    },
+    {
+      "game": 133,
+      "money": 31640,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 1,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 36.87668400000004,
+        "defense": 39.323024000000046
+      }
+    },
+    {
+      "game": 134,
+      "money": 31340,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 2,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 36.92208000000005,
+        "defense": 39.403728000000044
+      }
+    },
+    {
+      "game": 135,
+      "money": 31440,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 3,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 36.95234400000004,
+        "defense": 39.55000400000005
+      }
+    },
+    {
+      "game": 136,
+      "money": 30840,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 4,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 36.99774000000004,
+        "defense": 39.63070800000005
+      }
+    },
+    {
+      "game": 137,
+      "money": 30940,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 5,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 37.04313600000005,
+        "defense": 39.70132400000005
+      }
+    },
+    {
+      "game": 138,
+      "money": 30340,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 6,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 37.073400000000056,
+        "defense": 39.81229200000005
+      }
+    },
+    {
+      "game": 139,
+      "money": 29740,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 7,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 37.11879600000005,
+        "defense": 39.88290800000005
+      }
+    },
+    {
+      "game": 140,
+      "money": 29440,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 8,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 37.14906000000005,
+        "defense": 39.99387600000005
+      }
+    },
+    {
+      "game": 141,
+      "money": 29140,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 9,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 37.19445600000005,
+        "defense": 40.064492000000044
+      }
+    },
+    {
+      "game": 142,
+      "money": 29240,
+      "level": 19,
+      "campaignWins": 20,
+      "seasonRound": 10,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 37.22472000000005,
+        "defense": 40.17546000000005
+      }
+    },
+    {
+      "game": 143,
+      "money": 28940,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 11,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 37.270116000000044,
+        "defense": 40.24607600000005
+      }
+    },
+    {
+      "game": 144,
+      "money": 29040,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 12,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 37.30038000000004,
+        "defense": 40.357044000000045
+      }
+    },
+    {
+      "game": 145,
+      "money": 28740,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 13,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 37.34577600000004,
+        "defense": 40.42766000000004
+      }
+    },
+    {
+      "game": 146,
+      "money": 29140,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 14,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        1
+      ],
+      "rating": {
+        "attack": 37.37604000000005,
+        "defense": 40.538628000000045
+      }
+    },
+    {
+      "game": 147,
+      "money": 29240,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 1,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        1
+      ],
+      "rating": {
+        "attack": 37.42143600000004,
+        "defense": 40.60924400000004
+      }
+    },
+    {
+      "game": 148,
+      "money": 28940,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 2,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 37.466832000000046,
+        "defense": 40.70003600000004
+      }
+    },
+    {
+      "game": 149,
+      "money": 28340,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 3,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        2
+      ],
+      "rating": {
+        "attack": 37.49709600000005,
+        "defense": 40.80091600000005
+      }
+    },
+    {
+      "game": 150,
+      "money": 28440,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 4,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 37.54249200000004,
+        "defense": 40.891708000000044
+      }
+    },
+    {
+      "game": 151,
+      "money": 28540,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 5,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        3,
+        2
+      ],
+      "rating": {
+        "attack": 37.57275600000004,
+        "defense": 40.99258800000005
+      }
+    },
+    {
+      "game": 152,
+      "money": 28640,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 6,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        2,
+        0
+      ],
+      "rating": {
+        "attack": 37.618152000000045,
+        "defense": 41.08338000000005
+      }
+    },
+    {
+      "game": 153,
+      "money": 28340,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 7,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 37.64841600000005,
+        "defense": 41.13886400000005
+      }
+    },
+    {
+      "game": 154,
+      "money": 28040,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 8,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 37.69381200000004,
+        "defense": 41.22965600000005
+      }
+    },
+    {
+      "game": 155,
+      "money": 27740,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 9,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 37.76947200000004,
+        "defense": 41.28514000000004
+      }
+    },
+    {
+      "game": 156,
+      "money": 27840,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 10,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 37.845132000000035,
+        "defense": 41.350712000000044
+      }
+    },
+    {
+      "game": 157,
+      "money": 27940,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 11,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        0
+      ],
+      "rating": {
+        "attack": 37.92079200000004,
+        "defense": 41.406196000000044
+      }
+    },
+    {
+      "game": 158,
+      "money": 27640,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 12,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 37.981320000000046,
+        "defense": 41.49194400000005
+      }
+    },
+    {
+      "game": 159,
+      "money": 27340,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 13,
+      "seasonTier": 1,
+      "unlockedTier": 1,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        0,
+        0
+      ],
+      "rating": {
+        "attack": 38.07211200000004,
+        "defense": 41.52725200000004
+      }
+    },
+    {
+      "game": 160,
+      "money": 32040,
+      "level": 20,
+      "campaignWins": 20,
+      "seasonRound": 14,
+      "seasonTier": 1,
+      "unlockedTier": 2,
+      "facility": 2,
+      "kind": "league",
+      "score": [
+        1,
+        1
+      ],
+      "rating": {
+        "attack": 38.132640000000045,
+        "defense": 41.61300000000005
+      }
+    }
+  ]
+}

@@ -8,7 +8,7 @@ export type Attack = 'possession'|'wings'|'direct';
 export type Defense = 'press'|'deep'|'wide';
 export type Mentality = 'cautious'|'balanced'|'aggressive';
 export interface Tactics { attack: Attack; defense: Defense; mentality: Mentality }
-export interface PlayerTemplate { templateId: string; name: string; group: Group; positions: Position[]; baseAttrs: Attributes; caps: Attributes; unlockLevel: number; buyPrice: number; style: string }
+export interface PlayerTemplate { templateId: string; name: string; group: Group; positions: Position[]; baseAttrs: Attributes; caps: Attributes; unlockLevel: number; buyPrice: number; style: string; provenance?: {country:string;sourceClub:string;sourceGroup:Group;sourceUrl:string;observedAt:string} }
 export interface Player { playerId: string; templateId: string; attrs: Attributes; stamina: number; trainingPoints: number }
 export interface Team { clubId: string; name: string; roster: Player[]; formation: Formation; lineup: string[]; bench: string[]; tactics: Tactics; mastery: Record<Attack|Defense, number> }
 export interface Stats { chances: number; buildup: number; shots: number; onTarget: number; saves: number; goals: number }

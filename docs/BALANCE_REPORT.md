@@ -1,10 +1,10 @@
 # Báo cáo cân bằng và career thực chạy
 
-Engine **1.0.1**, balance **1.0.0**, content **1.0.1**, PRNG xorshift32. Không chỉnh hệ số cân bằng sau khi đo; giữ nguyên công thức DOCX. Thay đổi engine/content 1.0.1: xếp đội tối ưu bằng Hungarian, chuẩn hóa thuộc tính quan trọng tier khởi đầu 28–42.
+Engine **1.0.1**, balance **1.0.0**, content **2.0.0**, PRNG xorshift32. Không chỉnh hệ số cân bằng sau khi đo; giữ nguyên công thức DOCX. Content 2.0.0 dùng danh mục 500 cầu thủ thật và hồ sơ chỉ số do game thiết kế. Engine giữ xếp đội Hungarian và công thức hiện có; OVR chỉ để hiển thị.
 
 ## Cấu hình và seed
 
-Lệnh `npm run balance`: **10.000 seed/kịch bản**, seed 1–10000, hai lượt đổi bên cùng seed, **20.000 trận/kịch bản**, 7 kịch bản = **140.000 trận**. Thời gian lần chạy: 426.1 giây. Snapshot hai đội và toàn bộ version ở [balance.json](reports/balance.json); công thức/config tại [config.ts](../src/content/config.ts).
+Lệnh `npm run balance`: **10.000 seed/kịch bản**, seed 1–10000, hai lượt đổi bên cùng seed, **20.000 trận/kịch bản**, 7 kịch bản = **140.000 trận**. Thời gian lần chạy: 448.2 giây. Snapshot hai đội và toàn bộ version ở [balance.json](reports/balance.json); công thức/config tại [config.ts](../src/content/config.ts).
 
 Mỗi đội benchmark bắt đầu từ template có cap đủ cao, đặt chỉ số bằng 42 trong cap, stamina 100, mastery 1, sơ đồ 4-4-2 và xếp đúng vai trò. Không có buff sân nhà. Mỗi trận dùng đúng engine/AI giờ nghỉ như game; không có career training trước trận. Nhóm stronger tăng 10 điểm quan trọng, không vượt cap. Hai nhóm header giữ cùng tiền đạo giỏi đánh đầu, đổi chiến thuật và phòng ngự đối phương để counter của cả hai vẫn trung tính. Tired có stamina 35.
 
@@ -39,11 +39,11 @@ Lệnh `npm run career`, 5 chính sách, seed `100000 + game * 7919`, cùng engi
 
 | Chính sách | Tiền trận 30 | Màn thắng / 20 ở 30 | Tiền trận 100 | Màn thắng / 20 ở 100 |
 |---|---:|---:|---:|---:|
-| save-only | 70.000 | 7 | 112.300 | 13 |
-| training | 26.300 | 7 | 11.900 | 15 |
-| recruiting | 14.600 | 7 | 13.320 | 13 |
-| balanced | 10.600 | 7 | 700 | 15 |
-| planned | 18.680 | 7 | 5.480 | 16 |
+| save-only | 79.000 | 10 | 123.400 | 17 |
+| training | 35.600 | 10 | 19.700 | 18 |
+| recruiting | 23.780 | 7 | 20.140 | 16 |
+| balanced | 12.380 | 7 | 980 | 14 |
+| planned | 12.660 | 7 | 660 | 14 |
 
 Không có bế tắc command hay số dư âm trong 500 trận career này. Hết tiền vẫn có nghỉ/giao hữu/trận có thưởng miễn phí; unit/E2E kiểm tra riêng không phát tài nguyên từ nghỉ hoặc giao hữu. Không phải mọi chính sách hoàn thành bản đồ trong 100 trận. Traces đầy đủ: [career.json](reports/career.json).
 
@@ -51,10 +51,10 @@ Không có bế tắc command hay số dư âm trong 500 trận career này. H�
 
 Lệnh `npm run progression`, seed `0x12340000 + game * 7919`. Chính sách dùng đúng thông tin công khai: nghỉ miễn phí, khắc chế biết trước, mua khi tăng điểm vai trò, tập theo ngân sách; không đọc RNG tương lai, không sửa tiền/attrs ngoài command.
 
-Đã thắng đủ 20 màn và mở mức giải 3 ở trận **160**. Kết thúc còn **32.040 tiền**, cấp quản lý 20. [Trace](reports/progression.json) lưu từng trận/mùa. Một seed series chứng minh một hành trình có thể thực hiện, không chứng minh mọi người chơi đều đạt hoặc thời lượng 10–20 phút/phiên.
+Đã thắng đủ 20 màn và mở mức giải 3 ở trận **203**. Kết thúc còn **29.960 tiền**, cấp quản lý 20. [Trace](reports/progression.json) lưu từng trận/mùa. Một seed series chứng minh một hành trình có thể thực hiện, không chứng minh mọi người chơi đều đạt hoặc thời lượng 10–20 phút/phiên.
 
 ## Giới hạn và bước tiếp
 
-Chưa playtest người dùng 15/30 phút; chưa đo độ hấp dẫn hoặc thời lượng grind trên nhiều policy/seed series. Chưa kiểm tra Safari/Firefox. Chưa có service worker/cache để cam kết mở trang offline. Dev tools Vitest 3 còn advisory phụ thuộc trên Node 18; runtime audit sạch. Vì vậy giữ nhãn phát triển 0.1, chưa tự công nhận phát hành 1.0. Các chức năng và kiểm tra cụ thể xem [IMPLEMENTATION_STATUS](IMPLEMENTATION_STATUS.md).
+Chưa playtest người dùng 15/30 phút; chưa đo độ hấp dẫn hoặc thời lượng grind trên nhiều policy/seed series. Chưa kiểm tra Safari/Firefox. Chưa có service worker/cache để cam kết mở trang offline. Dev tools Vitest 3 còn advisory phụ thuộc trên Node 18; runtime audit sạch. Vì vậy giữ nhãn phát triển 0.2, chưa tự công nhận phát hành 1.0. Các chức năng và kiểm tra cụ thể xem [IMPLEMENTATION_STATUS](IMPLEMENTATION_STATUS.md).
 
-File balance-initial/preassignment là bằng chứng lịch sử engine 1.0.0, không dùng thay kết quả hiện tại. Không chỉnh hệ số để ép đạt một seed cụ thể.
+File balance-initial/preassignment và thư mục reports/v0.1.0 là bằng chứng lịch sử, không dùng thay kết quả hiện tại. Không chỉnh hệ số để ép đạt một seed cụ thể.

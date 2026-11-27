@@ -2,7 +2,7 @@
   "versions": {
     "engine": "1.0.1",
     "balance": "1.0.0",
-    "content": "1.0.1",
+    "content": "2.0.0",
     "prng": "xorshift32"
   },
   "gates": {
@@ -13,5 +13,5 @@
     "headerTrend": true,
     "fatigueTrend": true
   },
-  "progressionReached": 160
+  "progressionReached": 203
 }

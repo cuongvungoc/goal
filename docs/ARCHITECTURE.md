@@ -6,9 +6,9 @@ React / Canvas → GameService → execute(command) → domain + engine
                   SaveDatabase ← validated Career JSON
 ```
 
-- `src/domain`: kiểu JSON, tính hiệu dụng/điểm vai trò, lịch vòng tròn, gán đội tối ưu Hungarian, kinh tế, training, validator. Không React, DOM, storage, thời gian thực.
+- `src/domain`: kiểu JSON, tính hiệu dụng/điểm vai trò và OVR thuần để hiển thị, lịch vòng tròn, gán đội tối ưu Hungarian, kinh tế, training, validator. Không React, DOM, storage, thời gian thực.
 - `src/engine`: xorshift32, tick, cơ hội, sự kiện, AI giờ nghỉ. Chỉ nhận JSON/version/seed; số bàn cộng từ GOAL. Thứ tự rút khóa bằng test. `createMatch` giữ initial snapshot, `advance` trả bản sao mới; `tick` chỉ sửa session mà caller sở hữu để chạy bulk hiệu quả.
-- `src/content`: cấu hình và hệ số có version, 60 mẫu tên giả, 20 thử thách và 7 NPC mỗi mức giải. Nội dung không phụ thuộc cấp người chơi để tăng chỉ số đối thủ.
+- `src/content`: cấu hình và hệ số có version, 500 danh tính thật cùng metadata nguồn, 60 mẫu cũ đóng băng cho save đã có, 20 thử thách và 7 NPC mỗi mức giải. Nội dung không phụ thuộc cấp người chơi để tăng chỉ số đối thủ.
 - `src/application`: `execute` clone trước khi làm command; lỗi không sửa input. `settle` chạy cả 3 trận NPC trước khi lưu. GameService giữ mọi phép biến đổi ngoài transaction và khóa ghi theo revision.
 - `src/storage`: envelope/schema/checksum/import, IndexedDB. Một career là một aggregate, ghi một record cùng toàn bộ match, ví, tiến trình, fixtures và settlement. Store lease đọc cùng transaction với save. Không chờ Promise giữa các request.
 - `src/ui`: component chỉ gửi command; không sửa ví hoặc kết quả. Canvas nội suy tình huống theo event đã có; dùng `performance.now` **chỉ cho vẽ**. Không PRNG trong renderer, không ảnh hưởng kết quả. Không có backend hoặc API ngoài.
@@ -27,3 +27,5 @@ COMPLETED được auto-settle khi load nếu tab có quyền ghi. Ghi thất b�
 Đổi hệ số phải tăng balance version và lưu báo cáo so sánh. Đổi thứ tự RNG hoặc thuật toán phải tăng engine version. Không tự mô phỏng trận đang dở bằng phiên bản không tương thích. Mục Đọc replay JSON cho xem nhật ký engine cũ độc lập, không mô phỏng hoặc áp thưởng. Nhập career/trận đang dở chỉ nhận phiên bản đang hỗ trợ.
 
 Công cụ Web Worker chưa cần thiết với 1 trận; bulk chạy bằng Node ngoài UI. Không có service worker/cache, nên không cam kết mở trang mới khi mất mạng.
+
+OVR không là đầu vào mô phỏng và không thêm vào schema save. `overall.ts` đọc attrs hiện tại; `overall-config.ts` có trọng số riêng cho giao diện. `match-version.ts` thống nhất cổng hỗ trợ content hiện tại và snapshot content 1.0.1 với template cũ. Xem [CONTENT_GUIDE](CONTENT_GUIDE.md) về ID/nội dung/compatibility.

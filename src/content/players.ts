@@ -1,22 +1,48 @@
-import { ATTRS, type Attributes, type Group, type Player, type PlayerTemplate, type Position } from '../domain/types';
-const names = {
- GK:['An Khang','Bảo Sơn','Huy Lâm','Đức Ngạn','Minh Triều','Tuấn Phong','Vũ Bách','Quang Hải Đăng'],
- DEF:['Lê Thanh Tùng','Trần Vĩnh','Phạm Hữu Lộc','Ngô Nam Sơn','Đỗ Tấn Minh','Võ Gia Hưng','Phan Trường An','Hà Việt Khôi','Lý Cao Dương','Bùi Đông Quân','Lương Nhật Vũ','Tạ Bình Nguyên','Chu Kiến Hào','Mai Tùng Bách','Hoàng Đức Lâm','Dương Trọng Nghĩa','Tô Xuân Việt','Đinh Hữu Bằng','Cao Bảo Long','Vương Hạo Nhiên'],
- MID:['Nguyễn Khải','Trịnh Hoài Nam','Lâm Nhật Anh','Võ Nguyên Vũ','Đặng Trung Hiếu','Lê Huy Hoàng','Đỗ Quốc Bảo','Phạm Thiên Ân','Ngô Minh Khoa','Hà Tuấn Kiệt','Bùi Hải Nam','Trần Phú Quý','Mai Anh Quân','Lý Khánh Duy','Phan Đức Huy','Tạ Minh Nhật','Vũ Hồng Phúc','Cao Gia Bảo','Chu Thanh Phong','Hoàng Trí Dũng'],
- FWD:['Lê Kiên','Trần Duy Phong','Phạm Chí Cường','Võ Bảo Khánh','Đỗ Đình Vũ','Hà Quang Vinh','Lâm Đại Dương','Ngô Thiên Long','Bùi Đức Tài','Phan Minh Tú','Cao Trọng Tín','Vũ Anh Hùng'],
+import catalog from './player-catalog.json';
+import { LEGACY_TEMPLATES } from './legacy-players';
+import { ATTRS, type Attr, type Attributes, type Group, type Player, type PlayerTemplate, type Position } from '../domain/types';
+
+export const PLAYER_DATA_VERSION = '2.0.0';
+export const RATING_VERSION = '1.0.0';
+export const CATALOG_DATE = '2026-11-27';
+export const POSITION_GROUP: Record<Position,Group> = {GK:'GK',LB:'DEF',CB:'DEF',RB:'DEF',CDM:'MID',CM:'MID',LM:'MID',RM:'MID',LW:'FWD',RW:'FWD',ST:'FWD'};
+const keyAttrs: Record<Position,Attr[]> = {
+ GK:['reflexes','handling','aerial','positioning'],CB:['tackling','marking','positioning','strength','heading','passing'],
+ LB:['tackling','marking','positioning','pace','passing'],RB:['tackling','marking','positioning','pace','passing'],
+ CDM:['tackling','marking','positioning','strength','passing'],CM:['passing','dribbling','positioning','tackling','marking'],
+ LM:['passing','dribbling','positioning','pace'],RM:['passing','dribbling','positioning','pace'],
+ LW:['finishing','dribbling','positioning','pace','passing'],RW:['finishing','dribbling','positioning','pace','passing'],
+ ST:['finishing','dribbling','positioning','pace','heading','strength'],
 };
-const positionSets: Record<Group,Position[][]> = { GK:[['GK']],DEF:[['LB','LM','CB'],['CB','CDM'],['CB','RB'],['RB','RM','CB'],['CB','LB']], MID:[['LM','LW','CM'],['CM','CDM'],['CM','RM'],['RM','RW','CM'],['CDM','CB','CM']],FWD:[['ST','LW'],['ST','RW'],['LW','ST','LM'],['RW','ST','RM']] };
-const keys: Record<Group,string[]> = { GK:['reflexes','handling','aerial','positioning'], DEF:['tackling','marking','positioning','strength','pace','passing'],MID:['passing','dribbling','positioning','tackling','marking','pace'], FWD:['finishing','dribbling','positioning','pace','heading','strength'] };
-export const TEMPLATES: PlayerTemplate[] = (Object.keys(names) as Group[]).flatMap(group => names[group].map((name,i) => {
- const early=group==='GK'?3:group==='FWD'?6:8;const middle=group==='GK'?3:group==='FWD'?3:6;const tier=i<early?0:i<early+middle?1:2;
- const base = 32 + tier * 12;
- const baseAttrs = Object.fromEntries(ATTRS.map((a,j) => [a,Math.max(12,base + ((i*7+j*3)%13)-6-(keys[group].includes(a)?0:15))])) as Attributes;
- // Alternating forwards specialize in heading or movement; all generation is static, without RNG.
- if(group==='FWD') { baseAttrs.heading += i%2===0?8:-5; baseAttrs.finishing += i%2===0?-3:6; }
- if(tier===0)for(const a of ATTRS)if(keys[group].includes(a))baseAttrs[a]=Math.max(28,Math.min(42,baseAttrs[a]));
- const caps = Object.fromEntries(ATTRS.map((a,j) => [a,Math.min(96,baseAttrs[a]+23+((i*3+j*5)%14))])) as Attributes;
- return { templateId:`${group.toLowerCase()}-${i+1}`,name,group,positions:positionSets[group][i%positionSets[group].length],baseAttrs,caps,unlockLevel:tier===0?1:tier===1?3:5,buyPrice:group==='GK'?10000+tier*24000+i*800:8000+tier*25000+(i%6)*1700,style:group==='FWD'?(i%2===0?'Không chiến mạnh':'Di chuyển và dứt điểm'):group==='GK'?(i%2?'Bắt bóng chắc':'Phản xạ nhanh'):group==='DEF'?(i%2?'Kèm người':'Chuyền từ tuyến dưới'):(i%2?'Kiến tạo':'Cân bằng công thủ') };
-}));
-export const TEMPLATE_BY_ID = Object.fromEntries(TEMPLATES.map(p=>[p.templateId,p]));
-export const STARTERS = ['gk-1','gk-2','def-1','def-2','def-3','def-4','def-5','mid-1','mid-2','mid-3','mid-4','mid-5','fwd-1','fwd-2','fwd-3','fwd-4'];
-export function instance(templateId:string,playerId:string): Player { const p=TEMPLATE_BY_ID[templateId]; if(!p) throw new Error('Mẫu cầu thủ không tồn tại'); return { playerId,templateId,attrs:{...p.baseAttrs},stamina:100,trainingPoints:0 }; }
+// Static gameplay profiles, not statistics or ratings supplied by UEFA/EA.
+const profiles: Record<string,{label:string;offsets:Partial<Record<Attr,number>>}> = {
+ reflex:{label:'Phản xạ nhanh',offsets:{reflexes:7,aerial:-3}},secure:{label:'Bắt bóng chắc',offsets:{handling:7,reflexes:-2}},command:{label:'Làm chủ không chiến',offsets:{aerial:8,positioning:3,handling:-3}},
+ stopper:{label:'Tranh chấp mạnh',offsets:{tackling:6,strength:7,pace:-5,passing:-5}},reader:{label:'Đọc tình huống',offsets:{marking:6,positioning:6,pace:-3}},builder:{label:'Chuyền từ tuyến dưới',offsets:{passing:8,positioning:3,strength:-4}},
+ runner:{label:'Tốc độ và di chuyển',offsets:{pace:8,positioning:4,heading:-5}},anchor:{label:'Thu hồi bóng',offsets:{tackling:8,marking:7,strength:5,dribbling:-5}},
+ creator:{label:'Kiến tạo',offsets:{passing:8,positioning:5,tackling:-5,marking:-5}},carrier:{label:'Dẫn bóng xuyên tuyến',offsets:{dribbling:8,pace:5,marking:-4}},
+ dribbler:{label:'Đột phá kỹ thuật',offsets:{dribbling:9,pace:4,heading:-6}},poacher:{label:'Chọn chỗ dứt điểm',offsets:{finishing:8,positioning:6,heading:-5,passing:-4}},target:{label:'Không chiến và làm tường',offsets:{heading:10,strength:8,pace:-7,finishing:-3}},
+};
+function hash(text:string):number {let n=2166136261;for(const char of text)n=Math.imul(n^char.charCodeAt(0),16777619);return n>>>0;}
+export const TEMPLATES: PlayerTemplate[] = catalog.map(row=>{
+ const positions=row.positions as Position[],natural=positions[0],group=POSITION_GROUP[natural],profile=profiles[row.archetype];
+ const baseAttrs=Object.fromEntries(ATTRS.map(a=>{
+  const important=keyAttrs[natural].includes(a),goalkeeping=['reflexes','handling','aerial'].includes(a);
+  const penalty=important?0:group==='GK'||goalkeeping?24:14;
+  const value=row.power-penalty+(hash(`${row.templateId}:${a}`)%9)-4+(profile.offsets[a]??0);
+  return [a,Math.max(12,Math.min(row.power<40&&important?42:92,value))];
+ })) as Attributes;
+ const caps=Object.fromEntries(ATTRS.map(a=>[a,Math.min(98,Math.max(56,baseAttrs[a]+row.growth+hash(`${row.templateId}:cap:${a}`)%6))])) as Attributes;
+ const tier=row.power<44?0:row.power<56?1:row.power<73?2:3;
+ return {templateId:row.templateId,name:row.name,group,positions,baseAttrs,caps,unlockLevel:[1,3,5,8][tier],
+  buyPrice:[8000,30000,54000,82000][tier]+(row.power-[33,46,55,75][tier])*400+hash(row.templateId)%6*500,
+  style:profile.label,provenance:{country:row.country,sourceClub:row.sourceClub,sourceGroup:row.sourceGroup as Group,sourceUrl:row.sourceUrl,observedAt:CATALOG_DATE},
+ };
+});
+// Existing IDs are immutable: old saves keep their trained attrs, caps, prices and positions.
+// Only TEMPLATES (500 real identities) is eligible for new market refreshes.
+export const TEMPLATE_BY_ID: Record<string,PlayerTemplate> = Object.fromEntries([...LEGACY_TEMPLATES,...TEMPLATES].map(p=>[p.templateId,p]));
+export const STARTERS = [3,353,235,236,61,32,232,42,44,367,343,19,75,274,374,150].map(n=>`real-${String(n).padStart(4,'0')}`);
+export function instance(templateId:string,playerId:string):Player {
+ const p=TEMPLATE_BY_ID[templateId];if(!p)throw new Error('Mẫu cầu thủ không tồn tại');
+ return {playerId,templateId,attrs:{...p.baseAttrs},stamina:100,trainingPoints:0};
+}

@@ -3,6 +3,7 @@ import { clamp, clone, effective, role, teamRatings, validateLineup, weighted } 
 import type { HalfPlan, MatchEvent, MatchSession, Player, Position, Stats, Team } from '../domain/types';
 import { TEMPLATE_BY_ID } from '../content/players';
 import { next, normalizeSeed } from './rng';
+import { supportsMatchSnapshot } from '../domain/match-version';
 const stats = ():Stats => ({chances:0,buildup:0,shots:0,onTarget:0,saves:0,goals:0});
 export function createMatch(matchId:string,type:MatchSession['type'],teams:[Team,Team],seed:number,nodeId?:number):MatchSession {
  teams.forEach(validateLineup);
@@ -44,7 +45,7 @@ function chance(s:MatchSession,i:number):void {
  if(draw(s)>=p.goal){s.stats[j].saves++;emit(s,'SAVE',i,actors,shotType);return;}
  s.score[i]++;s.stats[i].goals++;emit(s,'GOAL',i,actors,shotType);
 }
-function checkVersion(s:MatchSession):void { if(Object.entries(VERSIONS).some(([key,v])=>s.versions[key as keyof typeof VERSIONS]!==v))throw new Error('Engine/content không tương thích; chỉ có thể đọc nhật ký trận cũ'); }
+function checkVersion(s:MatchSession):void { if(!supportsMatchSnapshot(s))throw new Error('Engine/content không tương thích; chỉ có thể đọc nhật ký trận cũ'); }
 /** Mutates only the owned JSON session; no rendering, storage or external entropy. */
 export function tick(s:MatchSession):void {
  checkVersion(s);if(s.state!=='STARTED')return;s.tick++;

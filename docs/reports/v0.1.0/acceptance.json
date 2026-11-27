@@ -1,0 +1,17 @@
+{
+  "versions": {
+    "engine": "1.0.1",
+    "balance": "1.0.0",
+    "content": "1.0.1",
+    "prng": "xorshift32"
+  },
+  "gates": {
+    "equalGoals": true,
+    "equalSideGap": true,
+    "strongerTrend": true,
+    "counterTrend": true,
+    "headerTrend": true,
+    "fatigueTrend": true
+  },
+  "progressionReached": 160
+}

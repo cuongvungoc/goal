@@ -2,7 +2,7 @@
   "versions": {
     "engine": "1.0.1",
     "balance": "1.0.0",
-    "content": "1.0.1",
+    "content": "2.0.0",
     "prng": "xorshift32"
   },
   "count": 10000,
@@ -46,7 +46,7 @@
       ],
       "focalWinAsHome": 0.3498,
       "focalWinAsAway": 0.3538,
-      "seconds": 65.82785281395913,
+      "seconds": 61.07920127093792,
       "snapshot": [
         {
           "clubId": "A",
@@ -54,7 +54,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -74,7 +74,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -94,7 +94,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -114,7 +114,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -134,7 +134,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -154,7 +154,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -174,7 +174,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -194,7 +194,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -214,7 +214,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -234,7 +234,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -254,7 +254,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -274,7 +274,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -294,7 +294,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -314,7 +314,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -334,7 +334,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -354,7 +354,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -414,7 +414,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -434,7 +434,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -454,7 +454,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -474,7 +474,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -494,7 +494,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -514,7 +514,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -534,7 +534,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -554,7 +554,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -574,7 +574,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -594,7 +594,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -614,7 +614,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -634,7 +634,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -654,7 +654,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -674,7 +674,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -694,7 +694,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -714,7 +714,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -807,7 +807,7 @@
       ],
       "focalWinAsHome": 0.5235,
       "focalWinAsAway": 0.5235,
-      "seconds": 60.22183405804634,
+      "seconds": 61.03505286300182,
       "snapshot": [
         {
           "clubId": "A",
@@ -815,7 +815,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -835,7 +835,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -855,7 +855,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -875,7 +875,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -895,7 +895,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -915,7 +915,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -935,7 +935,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -955,7 +955,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -975,7 +975,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -995,7 +995,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1015,7 +1015,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1035,7 +1035,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1055,7 +1055,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1075,7 +1075,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1095,7 +1095,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1115,7 +1115,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 52,
                 "passing": 52,
@@ -1175,7 +1175,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1195,7 +1195,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1215,7 +1215,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1235,7 +1235,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1255,7 +1255,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1275,7 +1275,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1295,7 +1295,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1315,7 +1315,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1335,7 +1335,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1355,7 +1355,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1375,7 +1375,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1395,7 +1395,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1415,7 +1415,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1435,7 +1435,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1455,7 +1455,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1475,7 +1475,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1568,7 +1568,7 @@
       ],
       "focalWinAsHome": 0.3487,
       "focalWinAsAway": 0.3487,
-      "seconds": 60.43150395905972,
+      "seconds": 67.17945219790936,
       "snapshot": [
         {
           "clubId": "A",
@@ -1576,7 +1576,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1596,7 +1596,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1616,7 +1616,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1636,7 +1636,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1656,7 +1656,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1676,7 +1676,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1696,7 +1696,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1716,7 +1716,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1736,7 +1736,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1756,7 +1756,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1776,7 +1776,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1796,7 +1796,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1816,7 +1816,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1836,7 +1836,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1856,7 +1856,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1876,7 +1876,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1936,7 +1936,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1956,7 +1956,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1976,7 +1976,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -1996,7 +1996,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2016,7 +2016,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2036,7 +2036,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2056,7 +2056,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2076,7 +2076,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2096,7 +2096,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2116,7 +2116,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2136,7 +2136,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2156,7 +2156,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2176,7 +2176,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2196,7 +2196,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2216,7 +2216,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2236,7 +2236,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2329,7 +2329,7 @@
       ],
       "focalWinAsHome": 0.3032,
       "focalWinAsAway": 0.3032,
-      "seconds": 58.32763473403454,
+      "seconds": 59.703857630968095,
       "snapshot": [
         {
           "clubId": "A",
@@ -2337,7 +2337,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2357,7 +2357,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2377,7 +2377,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2397,7 +2397,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2417,7 +2417,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2437,7 +2437,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2457,7 +2457,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2477,7 +2477,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2497,7 +2497,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2517,7 +2517,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2537,7 +2537,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2557,7 +2557,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2577,7 +2577,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2597,7 +2597,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2617,7 +2617,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2637,7 +2637,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2697,7 +2697,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2717,7 +2717,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2737,7 +2737,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2757,7 +2757,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2777,7 +2777,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2797,7 +2797,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2817,7 +2817,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2837,7 +2837,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2857,7 +2857,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2877,7 +2877,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2897,7 +2897,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2917,7 +2917,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2937,7 +2937,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2957,7 +2957,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2977,7 +2977,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -2997,7 +2997,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3090,7 +3090,7 @@
       ],
       "focalWinAsHome": 0.3787,
       "focalWinAsAway": 0.3776,
-      "seconds": 61.44702928400039,
+      "seconds": 64.1823778989315,
       "snapshot": [
         {
           "clubId": "A",
@@ -3098,7 +3098,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3118,7 +3118,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3138,7 +3138,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3158,7 +3158,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3178,7 +3178,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3198,7 +3198,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3218,7 +3218,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3238,7 +3238,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3258,7 +3258,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3278,7 +3278,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3298,7 +3298,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3318,7 +3318,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3338,7 +3338,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 32,
                 "passing": 42,
@@ -3358,7 +3358,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 32,
                 "passing": 42,
@@ -3378,7 +3378,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3398,7 +3398,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3458,7 +3458,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3478,7 +3478,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3498,7 +3498,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3518,7 +3518,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3538,7 +3538,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3558,7 +3558,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3578,7 +3578,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3598,7 +3598,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3618,7 +3618,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3638,7 +3638,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3658,7 +3658,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3678,7 +3678,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3698,7 +3698,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3718,7 +3718,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3738,7 +3738,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3758,7 +3758,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3851,7 +3851,7 @@
       ],
       "focalWinAsHome": 0.3424,
       "focalWinAsAway": 0.3434,
-      "seconds": 58.46137486600876,
+      "seconds": 70.46074321603776,
       "snapshot": [
         {
           "clubId": "A",
@@ -3859,7 +3859,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3879,7 +3879,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3899,7 +3899,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3919,7 +3919,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3939,7 +3939,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3959,7 +3959,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3979,7 +3979,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -3999,7 +3999,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4019,7 +4019,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4039,7 +4039,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4059,7 +4059,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4079,7 +4079,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4099,7 +4099,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 32,
                 "passing": 42,
@@ -4119,7 +4119,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 32,
                 "passing": 42,
@@ -4139,7 +4139,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4159,7 +4159,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4219,7 +4219,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4239,7 +4239,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4259,7 +4259,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4279,7 +4279,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4299,7 +4299,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4319,7 +4319,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4339,7 +4339,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4359,7 +4359,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4379,7 +4379,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4399,7 +4399,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4419,7 +4419,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4439,7 +4439,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4459,7 +4459,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4479,7 +4479,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4499,7 +4499,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4519,7 +4519,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4612,7 +4612,7 @@
       ],
       "focalWinAsHome": 0.2057,
       "focalWinAsAway": 0.2057,
-      "seconds": 61.257894307971,
+      "seconds": 64.52203866302968,
       "snapshot": [
         {
           "clubId": "A",
@@ -4620,7 +4620,7 @@
           "roster": [
             {
               "playerId": "A:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4640,7 +4640,7 @@
             },
             {
               "playerId": "A:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4660,7 +4660,7 @@
             },
             {
               "playerId": "A:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4680,7 +4680,7 @@
             },
             {
               "playerId": "A:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4700,7 +4700,7 @@
             },
             {
               "playerId": "A:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4720,7 +4720,7 @@
             },
             {
               "playerId": "A:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4740,7 +4740,7 @@
             },
             {
               "playerId": "A:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4760,7 +4760,7 @@
             },
             {
               "playerId": "A:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4780,7 +4780,7 @@
             },
             {
               "playerId": "A:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4800,7 +4800,7 @@
             },
             {
               "playerId": "A:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4820,7 +4820,7 @@
             },
             {
               "playerId": "A:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4840,7 +4840,7 @@
             },
             {
               "playerId": "A:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4860,7 +4860,7 @@
             },
             {
               "playerId": "A:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4880,7 +4880,7 @@
             },
             {
               "playerId": "A:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4900,7 +4900,7 @@
             },
             {
               "playerId": "A:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4920,7 +4920,7 @@
             },
             {
               "playerId": "A:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -4980,7 +4980,7 @@
           "roster": [
             {
               "playerId": "B:p0",
-              "templateId": "gk-7",
+              "templateId": "real-0001",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5000,7 +5000,7 @@
             },
             {
               "playerId": "B:p1",
-              "templateId": "gk-8",
+              "templateId": "real-0101",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5020,7 +5020,7 @@
             },
             {
               "playerId": "B:p2",
-              "templateId": "def-16",
+              "templateId": "real-0066",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5040,7 +5040,7 @@
             },
             {
               "playerId": "B:p3",
-              "templateId": "def-17",
+              "templateId": "real-0079",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5060,7 +5060,7 @@
             },
             {
               "playerId": "B:p4",
-              "templateId": "def-18",
+              "templateId": "real-0104",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5080,7 +5080,7 @@
             },
             {
               "playerId": "B:p5",
-              "templateId": "def-19",
+              "templateId": "real-0179",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5100,7 +5100,7 @@
             },
             {
               "playerId": "B:p6",
-              "templateId": "def-20",
+              "templateId": "real-0261",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5120,7 +5120,7 @@
             },
             {
               "playerId": "B:p7",
-              "templateId": "mid-16",
+              "templateId": "real-0364",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5140,7 +5140,7 @@
             },
             {
               "playerId": "B:p8",
-              "templateId": "mid-17",
+              "templateId": "real-0037",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5160,7 +5160,7 @@
             },
             {
               "playerId": "B:p9",
-              "templateId": "mid-18",
+              "templateId": "real-0262",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5180,7 +5180,7 @@
             },
             {
               "playerId": "B:p10",
-              "templateId": "mid-19",
+              "templateId": "real-0416",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5200,7 +5200,7 @@
             },
             {
               "playerId": "B:p11",
-              "templateId": "mid-20",
+              "templateId": "real-0038",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5220,7 +5220,7 @@
             },
             {
               "playerId": "B:p12",
-              "templateId": "fwd-9",
+              "templateId": "real-0070",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5240,7 +5240,7 @@
             },
             {
               "playerId": "B:p13",
-              "templateId": "fwd-10",
+              "templateId": "real-0146",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5260,7 +5260,7 @@
             },
             {
               "playerId": "B:p14",
-              "templateId": "fwd-11",
+              "templateId": "real-0021",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5280,7 +5280,7 @@
             },
             {
               "playerId": "B:p15",
-              "templateId": "fwd-12",
+              "templateId": "real-0095",
               "attrs": {
                 "finishing": 42,
                 "passing": 42,
@@ -5337,5 +5337,5 @@
       ]
     }
   ],
-  "elapsedSeconds": 426.0923942170143
+  "elapsedSeconds": 448.21531627595425
 }

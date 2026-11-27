@@ -1,0 +1,50 @@
+{
+  "contentVersion": "2.0.0",
+  "ratingVersion": "1.0.0",
+  "count": 500,
+  "groups": {
+    "GK": 60,
+    "DEF": 165,
+    "MID": 153,
+    "FWD": 122
+  },
+  "positions": {
+    "CB": 96,
+    "CDM": 40,
+    "CM": 106,
+    "GK": 60,
+    "LB": 37,
+    "LM": 3,
+    "LW": 37,
+    "RB": 32,
+    "RM": 4,
+    "RW": 35,
+    "ST": 50
+  },
+  "tiers": [
+    {
+      "unlockLevel": 1,
+      "count": 80,
+      "minOVR": 31,
+      "maxOVR": 41
+    },
+    {
+      "unlockLevel": 3,
+      "count": 104,
+      "minOVR": 44,
+      "maxOVR": 58
+    },
+    {
+      "unlockLevel": 5,
+      "count": 270,
+      "minOVR": 55,
+      "maxOVR": 76
+    },
+    {
+      "unlockLevel": 8,
+      "count": 46,
+      "minOVR": 73,
+      "maxOVR": 82
+    }
+  ]
+}

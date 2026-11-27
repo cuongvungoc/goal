@@ -34,3 +34,9 @@ Không chỉnh JSON để vượt validator khi save bị lỗi. Dùng bản xu�
 Chế độ **Đọc replay JSON** tách khỏi import: đọc schema 1 và checksum/log hợp lệ, hiển thị cả engine cũ theo văn bản. Không cần template cũ để hiển thị actorId; không ghi career hoặc settlement.
 
 Khi BEGIN trận league, seed cho cả bốn fixture của vòng được ghi cùng snapshot trước tick đầu. Trận NPC lấy seed đã lưu; công thức suy ra từ seed vòng và fixtureIndex được giữ như fallback tương thích field tùy chọn.
+
+## Nội dung 2.0.0 / bản ứng dụng 0.2.0
+
+Schema vẫn là 1; không thêm field OVR vào save. OVR suy ra từ attrs hiện tại và config có version. Giữ 60 template ID cũ bất biến để career, market và trận đang dở của bản 0.1 vẫn có cap/vị trí/giá cũ. Không viết lại record khi đọc. Snapshot content 1.0.1 chỉ được chạy với engine/balance/PRNG đã hỗ trợ và roster ID cũ; snapshot mới mang content 2.0.0. Phiên bản không biết bị từ chối. Không có migration schema giả hoặc xóa save.
+
+Pool thị trường mới chỉ gồm 500 template thật; đợt cũ có thể tiếp tục đến mốc làm mới bình thường. Mùa đang chơi giữ NPC cũ; mùa mới tạo NPC mới. Fixture test tương thích được tạo từ commit đầu `afad88b`, kiểm tra hash giờ nghỉ/kết thúc/quyết toán và rollback import.

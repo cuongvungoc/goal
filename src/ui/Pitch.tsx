@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { effectiveOverall } from '../domain/overall';
 import { FORMATIONS } from '../content/config';
 import { TEMPLATE_BY_ID } from '../content/players';
 import type { MatchSession, Position, Team } from '../domain/types';
@@ -8,7 +9,7 @@ export function coordinates(positions:Position[]):[number,number][] {
 }
 export function FormationPitch({team,selected,onSlot,disabled=false}:{team:Team;selected?:string;onSlot:(slot:number)=>void;disabled?:boolean}) {
  const pos=FORMATIONS[team.formation],coords=coordinates(pos);
- return <div className="formation-pitch" aria-label="Sân đội hình"><div className="center-line"/><div className="center-circle"/><div className="penalty left"/><div className="penalty right"/>{coords.map(([x,y],i)=>{const p=team.roster.find(p=>p.playerId===team.lineup[i])!,template=TEMPLATE_BY_ID[p.templateId];const wrong=!template.positions.includes(pos[i]);return <button key={i} disabled={disabled} className={`player-dot ${wrong?'wrong':''} ${selected===p.playerId?'selected':''}`} style={{left:`${x*100}%`,top:`${y*100}%`}} onClick={()=>onSlot(i)} aria-label={`Gán vị trí ${i+1} ${pos[i]}: ${template.name}`}><span>{pos[i]}</span><b>{template.name.split(' ').slice(-2).join(' ')}</b><small>{Math.round(p.stamina)}% {wrong?'⚠ Sai vị trí':''}</small></button>;})}</div>;
+ return <div className="formation-pitch" aria-label="Sân đội hình"><div className="center-line"/><div className="center-circle"/><div className="penalty left"/><div className="penalty right"/>{coords.map(([x,y],i)=>{const p=team.roster.find(p=>p.playerId===team.lineup[i])!,template=TEMPLATE_BY_ID[p.templateId];const wrong=!template.positions.includes(pos[i]);return <button key={i} disabled={disabled} className={`player-dot ${wrong?'wrong':''} ${selected===p.playerId?'selected':''}`} style={{left:`${x*100}%`,top:`${y*100}%`}} onClick={()=>onSlot(i)} aria-label={`Gán vị trí ${i+1} ${pos[i]}: ${template.name}`}><span>{pos[i]}</span><b>{template.name.split(' ').slice(-2).join(' ')}</b><small>OVR {effectiveOverall(p,pos[i])} · {Math.round(p.stamina)}% {wrong?'⚠ Sai vị trí':''}</small></button>;})}</div>;
 }
 export function MatchPitch({session,reduced}:{session:MatchSession;reduced:boolean}) {
  const canvas=useRef<HTMLCanvasElement>(null);

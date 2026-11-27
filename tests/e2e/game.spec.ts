@@ -37,3 +37,40 @@ test('chơi trọn 14 vòng trên browser rồi bắt đầu mùa mới',async({
  const ended=await snapshot(page);expect(ended.season.round).toBe(14);expect(ended.season.fixtures.filter((f:{score?:number[]})=>f.score)).toHaveLength(56);expect(ended.settlements).toHaveLength(14);expect(ended.seasonHistory).toHaveLength(1);
  await nav(page,'Giải quốc nội');await page.screenshot({path:'docs/reports/browser-league.png',fullPage:true});await page.getByRole('button',{name:'Bắt đầu mùa mới',exact:true}).click();const next=await snapshot(page);expect(next.season.round).toBe(0);expect(next.money).toBe(ended.money);expect(next.seasonHistory).toHaveLength(1);
 });
+
+test('OVR đội hình, hiệu dụng, danh mục 500 và so sánh tuyển dụng',async({page})=>{
+ await create(page);await nav(page,'Đội hình');
+ await expect(page.getByRole('columnheader',{name:'OVR',exact:true})).toBeVisible();
+ await expect(page.getByRole('columnheader',{name:'Hiệu dụng',exact:true})).toBeVisible();
+ await page.getByLabel('Sắp xếp đội hình',{exact:true}).selectOption('ovr');
+ const ratings=await page.locator('tbody tr td:nth-child(4)').allTextContents();
+ expect(ratings.map(Number)).toEqual(ratings.map(Number).sort((a,b)=>b-a));
+ await page.getByRole('button',{name:'Chi tiết',exact:true}).first().click();
+ await expect(page.getByRole('dialog')).toContainText('OVR hiệu dụng');
+ await expect(page.getByRole('dialog')).toContainText('Chỉ số do game thiết kế');
+ await page.keyboard.press('Escape');
+ await page.screenshot({path:'docs/reports/browser-squad-ovr.png',fullPage:true});
+ await nav(page,'Tuyển dụng');await page.getByLabel('Sắp xếp tuyển dụng').selectOption('ovr');
+ const market=page.locator('.recruit-card .ovr-badge'),values=(await market.allTextContents()).map(t=>Number(t.replace('OVR ','')));
+ expect(values).toHaveLength(6);expect(values).toEqual([...values].sort((a,b)=>b-a));
+ await page.getByText('Tra cứu danh mục 500 cầu thủ',{exact:true}).click();
+ await expect(page.locator('.catalog [role="status"]')).toContainText('500 / 500 cầu thủ');
+ await page.getByLabel('Tìm trong danh mục').fill('Haaland');
+ await expect(page.locator('.catalog tbody tr')).toHaveCount(1);
+ await expect(page.locator('.catalog')).toContainText('Erling Haaland');
+ await expect(page.locator('.catalog')).toContainText('Cấp 8 · Chưa mở');
+ await page.getByRole('button',{name:'Hồ sơ Erling Haaland',exact:true}).click();
+ await expect(page.getByRole('dialog')).toContainText('So sánh với');
+ await expect(page.getByRole('dialog')).toContainText('CLB trên nguồn: Manchester City');
+ await page.keyboard.press('Escape');await page.getByLabel('Tìm trong danh mục').fill('vinicius');
+ await expect(page.locator('.catalog tbody tr')).toHaveCount(1);
+ await expect(page.locator('.catalog')).toContainText('Vinícius Júnior');
+ for(const [query,name] of [['odegaard','Martin Ødegaard'],['ugurcan cakir','Uğurcan Çakır'],['ngolo',"N'Golo Kanté"]]){await page.getByLabel('Tìm trong danh mục').fill(query);await expect(page.locator('.catalog tbody tr')).toHaveCount(1);await expect(page.locator('.catalog')).toContainText(name);}
+ await page.getByLabel('Tìm trong danh mục').fill('');await page.getByLabel('Nhóm danh mục').selectOption('GK');
+ await expect(page.locator('.catalog [role="status"]')).toContainText('60 / 500 cầu thủ');
+ await page.getByRole('button',{name:'Trang sau',exact:true}).click();
+ await expect(page.locator('.catalog [role="status"]')).toContainText('Trang 2/3');
+ await page.screenshot({path:'docs/reports/browser-catalog-ovr.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
+});
