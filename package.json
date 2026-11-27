@@ -1,0 +1,37 @@
+{
+  "name": "cau-truong-ruc-lua",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.19"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:e2e": "playwright test",
+    "balance": "tsx tools/balance.ts",
+    "career": "tsx tools/career.ts",
+    "validate": "tsx tools/validate.ts",
+    "progression": "tsx tools/progression.ts",
+    "report": "tsx tools/report.ts"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "22.10.2",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "fake-indexeddb": "6.2.4",
+    "tsx": "4.20.6",
+    "typescript": "5.7.3",
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  }
+}

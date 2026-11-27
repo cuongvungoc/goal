@@ -1,0 +1,379 @@
+01 Định hướng sản phẩm
+Thiết kế game quản lý bóng đá
+Tài liệu thiết kế gameplay và kỹ thuật để xây dựng một webgame lấy cảm hứng từ GOAL Cầu Trường Rực Lửa. Tên làm việc của dự án là Football Club Manager. Tên này chỉ dùng trong quá trình phát triển.
+Quyết định thiết kế: xây dựng bản chơi đơn với đội NPC, giao diện tiếng Việt, tuyển dụng và huấn luyện cầu thủ, lựa chọn chiến thuật và xem trận 2D. Người chơi điều khiển lịch trong game; bản đầu không phụ thuộc máy chủ hay thời gian thực.
+Trải nghiệm cần đạt
+Người chơi nhìn thấy một điểm yếu của đội bóng, tìm cách khắc phục bằng tuyển dụng hoặc huấn luyện, rồi nhận ra tác dụng trong trận tiếp theo. Một cầu thủ phù hợp vai trò và chiến thuật phải có giá trị rõ ràng, kể cả khi chỉ số tổng thấp hơn một ngôi sao khác.
+Phân biệt tư liệu và đề xuất
+Tư liệu gốc xác nhận mô hình tạo cơ hội rồi giải quyết pha bóng, ảnh hưởng của công thủ, chiến thuật và vị trí [S1]; hướng dẫn có tuyển dụng, huấn luyện, tiềm năng và phụ bản [S2]. Không có mã nguồn hoặc công thức đầy đủ của game gốc trong phạm vi tài liệu này.
+Toàn bộ công thức, dữ liệu, giá tiền, giao diện, lịch thi đấu và kiến trúc từ mục 02 đến 19 là thiết kế mới được đề xuất. Các con số là cấu hình ban đầu để thử nghiệm, chưa phải thông số đã cân bằng hoặc số liệu của game cũ.
+Giả định triển khai
+Đối tượng trước mắt là người chơi cá nhân trên máy tính; có thể mở rộng sang điện thoại sau khi kiểm chứng thao tác.
+Mỗi phiên chơi dự kiến 10–20 phút. Trận đấu phát lại trong 60–90 giây, có tăng tốc và bỏ qua.
+Dữ liệu cầu thủ và hình ảnh do dự án tự tạo; tách bộ dữ liệu khỏi mã nguồn để thay thế dễ dàng.
+Cấu trúc tài liệu: mục 02–09 quy định luật chơi; 10–12 mô phỏng trận; 13–14 giao diện; 15–17 triển khai và lưu trữ; 18–19 nghiệm thu và kế hoạch; 20 ghi nguồn và giới hạn.
+
+02 Vòng chơi và lịch trong game
+Một vòng chơi gồm xem đối thủ, cải thiện đội, chọn đội hình, thi đấu và nhận phân tích. Tiến trình phải cho người chơi biết việc tiếp theo có ích, đồng thời cho phép tự thử nghiệm cách xây dựng đội.
+Bước | Quyết định của người chơi | Phản hồi cần hiển thị
+Chuẩn bị | Xem lối chơi và vị trí mạnh của đối thủ | Điểm mạnh đã biết và gợi ý có lý do
+Phát triển | Mua cầu thủ hoặc phân bổ huấn luyện | Chi phí và thay đổi thuộc tính trước khi xác nhận
+Xếp đội | Chọn sơ đồ và một cặp chiến thuật | Công thủ, thể lực, sai vị trí và khắc chế
+Thi đấu | Theo dõi hoặc điều chỉnh giờ nghỉ | Tình huống và chỉ số gắn với các quyết định
+Đánh giá | Xem kết quả và chọn hướng sửa | Cơ hội, sút trúng đích, bàn thắng và điểm yếu
+
+Ba đồng hồ riêng biệt
+worldDay là ngày trong game. Một trận có thưởng được quyết toán sẽ tăng worldDay một lần. seasonRound chỉ tăng sau trận giải quốc nội. matchTick là thời điểm mô phỏng bên trong một trận và không thay đổi hai đồng hồ còn lại khi xem lại.
+Khi worldDay tăng do trận có thưởng: hồi 12 thể lực cho toàn bộ cầu thủ sau khi trừ hao trong trận; cấp lại tối đa 3 lượt huấn luyện; kiểm tra kỳ làm mới thị trường. Lượt huấn luyện chưa dùng không tích lũy.
+Nghỉ hồi phục và giao hữu
+Nút Nghỉ một ngày tăng worldDay và hồi 30 thể lực, tối đa 100. Hành động này không cấp tiền, XP, lượt huấn luyện, tiến độ chiến thuật hoặc làm mới thị trường. Nhờ vậy người chơi luôn có cách hồi phục nhưng không thể bấm nghỉ để tạo tài nguyên.
+Giao hữu thử nghiệm chạy trên bản sao trạng thái đội. Không mất thể lực, không có thưởng, không tăng ngày và không tăng bất kỳ tiến trình nào. Giao hữu giúp so sánh đội hình trước khi tham gia trận chính thức.
+Thị trường làm mới sau mỗi 3 trận có thưởng đã quyết toán, dùng rewardedMatchCount thay cho worldDay. Ngày ngoài đời và đồng hồ hệ điều hành không ảnh hưởng luật chơi.
+
+03 Phạm vi phiên bản đầu tiên
+Phiên bản 1.0 phải có một hành trình chơi hoàn chỉnh từ tạo CLB đến kết thúc mùa giải và chinh phục bản đồ. Cắt bớt những hệ thống chưa giúp kiểm chứng tuyển dụng, chiến thuật hoặc mô phỏng trận.
+Hệ thống | Có trong phiên bản 1.0 | Để mở rộng sau
+Chế độ | Chơi đơn, giao hữu thử nghiệm | PvP, liên minh, giao dịch giữa người chơi
+Cầu thủ | 60 mẫu cầu thủ, đội hình 16–22 người | Lão hóa, chuyển thế hệ, học viện
+Chiến thuật | 3 sơ đồ, 3 tấn công, 3 phòng ngự | Sơ đồ tự do và nhiều vai trò đặc biệt
+Trận đấu | 90 tick, sân 2D, đổi giờ nghỉ | Điều khiển trực tiếp, vật lý bóng, 3D
+Giải đấu | 8 CLB, 14 vòng, 20 màn chiến dịch | Cúp loại trực tiếp và đấu xuyên mùa
+Kinh tế | Một loại tiền, chuyển nhượng, huấn luyện | Lương, hợp đồng, tài trợ thương mại
+Cơ sở vật chất | 2 cấp nâng sân tập | Sân vận động, vé, khu thương mại
+Lưu trữ | 3 ô lưu, xuất nhập bản sao | Tài khoản và đồng bộ đám mây
+
+Mức độ mô phỏng bóng đá
+Đây là mô phỏng quản lý ở mức cơ hội và dứt điểm. Bản 1.0 chưa có thẻ, chấn thương, việt vị, phạt góc, đá phạt hay bù giờ. Giao diện phải mô tả đúng phạm vi này, không tạo sự kiện trang trí làm người chơi tưởng những luật đó đang tác động tới kết quả.
+Bộ nội dung tối thiểu
+60 mẫu gồm 8 thủ môn, 20 hậu vệ, 20 tiền vệ và 12 tiền đạo. Đây là mẫu dùng chung; cầu thủ sở hữu là từng instance riêng.
+7 CLB NPC trong giải cùng 20 đội hình thử thách theo màn; có thể dùng chung mẫu cầu thủ với instance độc lập.
+4 khu vực chiến dịch, mỗi khu vực 5 màn; 8 nhiệm vụ hướng dẫn một lần; không có chuỗi đăng nhập hằng ngày.
+Tên, logo, chân dung, văn bản và âm thanh được quản lý bằng mã tài nguyên. Khi chưa có mỹ thuật, dùng hình học đơn giản và tên cầu thủ giả lập, không chờ bộ hình hoàn chỉnh mới kiểm tra gameplay.
+
+04 Hồ sơ và thuộc tính cầu thủ
+Mỗi mẫu cầu thủ định nghĩa vị trí tự nhiên, thuộc tính khởi tạo, trần phát triển của từng thuộc tính và cấp quản lý cần đạt để tuyển. Instance lưu các thay đổi do người chơi tạo ra. Không random lại khi mở hồ sơ hoặc tải lại game.
+Thuộc tính | Mã dữ liệu | Tác dụng chính
+Dứt điểm | finishing | Sút thường
+Chuyền bóng | passing | Tạo pha tấn công
+Rê bóng | dribbling | Vượt qua bước triển khai
+Tốc độ | pace | Hỗ trợ tấn công và dứt điểm
+Đánh đầu | heading | Dứt điểm bằng đầu
+Tranh chấp | tackling | Cản triển khai
+Kèm người | marking | Đối phó người nhận bóng
+Sức mạnh | strength | Hỗ trợ không chiến và tranh chấp
+Chọn vị trí | positioning | Tấn công và phòng ngự
+Phản xạ | reflexes | Cứu thua của thủ môn
+Bắt bóng | handling | Cứu thua của thủ môn
+Không chiến | aerial | Thủ môn đối phó bóng bổng
+
+Thuộc tính là số nguyên từ 1 đến 100. Mỗi thuộc tính có cap riêng, không dùng một con số tiềm năng chung để tăng mọi chỉ số giống nhau. Cầu thủ mới khởi tạo có các thuộc tính quan trọng trong khoảng 28–42, trần quan trọng khoảng 55–75; nội dung cuối chiến dịch có thể cao hơn.
+Thể lực stamina nằm trong 0–100 và tác động vào thuộc tính hiệu dụng. Tuổi chỉ là thông tin ở phiên bản 1.0, chưa có suy giảm. Màu hoặc hạng thẻ, nếu dùng, chỉ phục vụ phân loại; engine không cộng hệ số sức mạnh ẩn theo màu.
+Hồ sơ phải hiển thị thuộc tính hiện tại, trần, vị trí tự nhiên, điểm huấn luyện đang có và giá tuyển. Chỉ số tổng OVR là chỉ báo tổng hợp từ vai trò tự nhiên, không được đưa trực tiếp vào công thức kết quả trận.
+
+05 Đội hình và đánh giá vai trò
+Đội ban đầu có 16 cầu thủ gồm 2 thủ môn, 5 hậu vệ, 5 tiền vệ và 4 tiền đạo; sức mạnh đủ vượt màn hướng dẫn mà không cần mua thêm. Giới hạn CLB là 22 người. Danh sách thi đấu gồm 11 đá chính và 5 dự bị, không trùng instance.
+Sơ đồ | Các vị trí đá chính | Lựa chọn cần cân nhắc
+4 4 2 | GK; LB CB CB RB; LM CM CM RM; ST ST | Hai người dứt điểm, tuyến giữa cân bằng
+4 3 3 | GK; LB CB CB RB; CDM CM CM; LW ST RW | Chiều rộng và một tiền đạo trung tâm
+5 4 1 | GK; LB CB CB CB RB; LM CM CM RM; ST | Nhiều hậu vệ, ít lựa chọn ghi bàn
+
+Thuộc tính hiệu dụng
+effective = attribute * positionFactor
+            * (0.70 + 0.30 * stamina / 100)
+positionFactor là 1.00 tại vị trí tự nhiên; 0.90 tại vị trí phụ được khai báo trong mẫu; 0.75 tại vị trí ngoài danh sách. Hệ số được áp dụng đúng một lần khi tạo thuộc tính hiệu dụng. Thủ môn chỉ được xếp vào GK và GK chỉ nhận cầu thủ có GK trong danh sách vị trí. Các hệ số giữ nguyên giữa lúc dự báo và thi đấu.
+Điểm công và thủ theo vai trò
+Nhóm vị trí | Điểm công A | Điểm thủ D
+ST LW RW | 45% dứt điểm + 25% rê + 30% vị trí | 40% tranh chấp + 40% kèm + 20% vị trí
+LM RM CM CDM | 45% chuyền + 25% rê + 30% vị trí | 40% tranh chấp + 40% kèm + 20% vị trí
+LB RB CB | 40% chuyền + 30% tốc độ + 30% vị trí | 45% tranh chấp + 35% kèm + 20% vị trí
+
+A và D của đội là trung bình điểm vai trò của 10 cầu thủ ngoài sân, tính lại mỗi tick. GK tham gia riêng ở bước cứu thua. Không cộng thêm buff công thủ theo sơ đồ; thay đổi sơ đồ đã làm thay đổi những vị trí và cầu thủ được sử dụng.
+Trước trận, từ chối đội thiếu người, trùng cầu thủ hoặc không có GK hợp lệ. Hiển thị cảnh báo khi thể lực dưới 50 và khi có cầu thủ bị phạt sai vị trí; người chơi vẫn được thi đấu nếu đội hợp lệ.
+
+06 Chiến thuật và khắc chế
+Người chơi chọn một chiến thuật tấn công, một chiến thuật phòng ngự và một mức chủ động. Cả ba lựa chọn phải xem trước được ảnh hưởng. Tất cả chiến thuật mở ngay sau hướng dẫn, tránh để kết quả phụ thuộc việc chưa mở được đối sách.
+Tấn công | Đặc điểm | Tỷ lệ đánh đầu
+Kiểm soát | Ưu tiên người kiến tạo chuyền tốt | 15%
+Hai cánh | Ưu tiên kiến tạo từ LM RM LW RW LB RB | 55%
+Trực diện | Ưu tiên người dứt điểm và tốc độ | 20%
+
+Tỷ lệ trong bảng dùng để chọn đánh đầu hay sút thường sau khi triển khai thành công. Phiên bản 1.0 chưa mô phỏng sút xa thành một loại pha bóng riêng.
+Ma trận tác động vào nhịp tấn công
+Tấn công đối đầu phòng ngự | Áp sát | Lùi sâu | Khóa biên
+Kiểm soát | −0.08 | +0.08 | 0
+Hai cánh | +0.08 | 0 | −0.08
+Trực diện | 0 | −0.08 | +0.08
+
+Đọc theo hàng chiến thuật công của đội và cột chiến thuật thủ của đối thủ. Giá trị đi vào biến counter ở mục 10; không phải xác suất ghi bàn cộng trực tiếp. Áp sát cản kiểm soát nhưng có thể bị khai thác ở biên; lùi sâu cản trực diện; khóa biên mở thêm khoảng trống trung lộ.
+Mức chủ động và độ thuần thục
+Thận trọng có m = −0.06, cân bằng m = 0, dâng cao m = +0.06. Trong nhịp của mỗi đội dùng tổng m của cả hai đội: dâng cao giúp tăng nhịp của mình đồng thời mở cơ hội cho đối thủ. Thể lực đá đủ trận giảm tương ứng 18, 22 hoặc 28 điểm.
+Mỗi chiến thuật công hoặc thủ có độ thuần thục 1–5. Sau 5 trận có thưởng sử dụng chiến thuật đó, tăng một cấp, tối đa 5. Nhân điểm công với 1 + 0.01 × (cấp công − 1), điểm thủ tương tự. Tác động nhỏ giúp đổi đối sách vẫn có ích. Chiến thuật dùng nhiều tick nhất trong trận nhận tiến độ; hòa số tick thì chọn chiến thuật đầu trận.
+Mọi thay đổi chỉ được thực hiện trước trận và ở giờ nghỉ. AI cũng tuân thủ giới hạn này.
+
+07 Huấn luyện và tiến trình quản lý
+Huấn luyện tạo lựa chọn giữa sửa điểm yếu hiện tại và chuẩn bị cách chơi mới. Mỗi ngày thi đấu có tối đa 3 lượt; mỗi lượt chọn một cầu thủ và một thuộc tính. Một cầu thủ nhận tối đa một lượt giữa hai lần cấp lại lượt.
+Quy tắc tăng thuộc tính
+Một lượt tốn 300 tiền, cộng 3 điểm huấn luyện vào tài khoản TP của cầu thủ. Chọn thuộc tính sẽ tăng khi TP đủ; TP dư được giữ lại. Đổi mục tiêu không làm mất TP. Chi phí tăng một điểm thuộc tính được xác định bằng đoạn giả mã sau.
+tpCost = 3 + floor(currentAttribute / 20)
+while TP >= tpCost and attribute < attributeCap:
+    TP -= tpCost
+    attribute += 1
+    tpCost = 3 + floor(attribute / 20)
+Ví dụ, thuộc tính 39 cần 4 TP để lên 40, sau đó cần 5 TP để lên 41. TP chung có thể dùng cho thuộc tính khác; hệ thống chỉ thực hiện vòng tăng trên thuộc tính đang chọn và không tự phân phối sang thuộc tính khác khi chạm trần.
+Sân tập
+Cấp sân tập | Chi phí nâng từ cấp trước | TP mỗi lượt
+0 | Có sẵn | 3
+1 | 5.000 tiền | 4
+2 | 12.000 tiền | 5
+
+Nâng sân tập không tăng số lượt. Người chơi thấy rõ chi phí cơ hội giữa mua cầu thủ và tăng tốc phát triển dài hạn. Phiên bản đầu không có cơ chế huấn luyện thất bại hoặc mất cầu thủ.
+Cấp quản lý và mở nội dung
+Khởi đầu cấp 1 với XP bằng 0. XP cần để lên cấp tiếp theo là 100 + 40 × (cấp hiện tại − 1), được trừ khi lên cấp; cấp tối đa 20. Cấp quản lý chỉ mở danh sách tuyển và khu vực, không cộng trực tiếp vào công thủ.
+Mỗi trận giải quốc nội hoặc chiến dịch chưa thắng nhận 80 XP khi thắng, 50 khi hòa và 30 khi thua. Thắng màn lần đầu cộng thêm 100 XP. Đấu lại màn đã thắng dùng 40, 25 hoặc 15 XP. Không nhận XP từ giao hữu hoặc nghỉ hồi phục.
+Cầu thủ không có level riêng trong 1.0; tăng trưởng thể hiện trực tiếp bằng thuộc tính. Việc này giảm các lớp chỉ số chồng lên nhau và giúp dễ truy nguyên tác dụng của huấn luyện.
+
+08 Kinh tế và thị trường chuyển nhượng
+Chỉ dùng một loại tiền nội bộ, không bán bằng tiền thật trong bản 1.0. CLB nhận 40.000 tiền lúc tạo. Giá mục tiêu: cầu thủ bổ sung đầu game 8.000–18.000, nhóm giữa 20.000–45.000, cuối game 50.000–90.000. Giá cụ thể nằm trong dữ liệu và không đổi khi mở lại game.
+Nguồn hoặc khoản chi | Giá trị ban đầu | Điều kiện
+Thắng hòa thua | 1.200 / 800 / 500 | Mỗi trận có thưởng
+Vận hành trận | 200 | Trừ khi quyết toán, cùng giao dịch nhận thưởng
+Thắng màn lần đầu | +2.000 | Mỗi màn đúng một lần
+Đấu lại màn đã thắng | 50% tiền kết quả | Không lặp thưởng thắng đầu
+Huấn luyện | 300 mỗi lượt | Tối đa 3 lượt mỗi chu kỳ
+Bán cầu thủ | 60% giá tuyển cố định | Không định giá lại theo thuộc tính đã luyện
+Thưởng mùa giải | 5.000 / 3.500 / 2.000 / 1.000 | Hạng 1 / 2 / 3 / 4–8
+
+Quy tắc thị trường
+Một đợt có 6 ứng viên đáp ứng cấp quản lý, bảo đảm có ít nhất 1 GK và mỗi nhóm hậu vệ, tiền vệ, tiền đạo có ít nhất 1 người. Chọn không hoàn lại trong một đợt và loại mẫu đang sở hữu; có thể tuyển cùng mẫu sau khi đã bán ở đợt khác. Không có nút trả tiền để làm mới trong 1.0.
+Khi mua: kiểm tra chỗ trống, tiền và ứng viên còn bán; trừ tiền và tạo instance trong cùng một giao dịch. Khi bán: không để CLB xuống dưới 16 người hoặc dưới 2 GK; không được bán người thuộc trận đang diễn ra. Không cho bán mẫu khởi đầu với giá khác để tạo vòng mua bán sinh lời.
+Kiểm tra khả năng tiếp tục chơi
+Thua một trận chưa hoàn thành vẫn có 300 tiền ròng, đủ một lượt huấn luyện. Đấu lại màn đã thắng và thua có 50 tiền ròng. Người hết tiền vẫn thi đấu hoặc nghỉ hồi phục miễn phí; không thu phí trước trận, không có lương đến hạn hoặc phá sản ở bản đầu.
+Một ví dụ kiểm tra số học: bắt đầu 40.000, mua cầu thủ 12.000, nâng sân tập 5.000, thắng màn mới nhận ròng 3.000, dùng 3 lượt tập tốn 900; số dư là 25.100. Đây là kiểm tra dòng tiền mẫu, không phải kết quả mô phỏng toàn bộ kinh tế.
+
+09 Chiến dịch và mùa giải
+Bản đồ chiến dịch
+20 màn chia 4 khu vực. Màn sau mở khi thắng màn trước. Khu vực 1 mở ở cấp 1; các khu vực 2, 3, 4 yêu cầu cấp 3, 5, 7 và đã hoàn thành khu trước. Không có chi phí di chuyển trong bản đầu. Màn bị khóa phải hiện cả hai điều kiện nếu chưa đáp ứng.
+Mỗi màn có đội hình, chiến thuật, sức mạnh mục tiêu và thông tin do thám cố định. Mức sức mạnh quan trọng tăng theo khoảng 28–38, 38–48, 48–60, 60–72 của từng khu vực. Các khoảng cần chỉnh sau khi đo tiến trình huấn luyện và tuyển dụng, không dùng level người chơi để tự nâng chỉ số đối thủ.
+Màn đầu thiết kế cho tỷ lệ thắng cao bằng đối thủ yếu hơn và chiến thuật dễ hiểu. Thắng được thưởng đầu; hòa hoặc thua có thể thử lại với seed trận mới. Một trận đang diễn ra luôn giữ seed cũ khi tải lại.
+Giải quốc nội
+Một giải có CLB người chơi và 7 NPC, đá vòng tròn hai lượt trong 14 vòng. Mỗi vòng có 4 trận. Khi người chơi quyết toán trận của vòng, mô phỏng 3 trận NPC còn lại một lần và cập nhật bảng xếp hạng trong cùng giao dịch. Có tổng cộng 56 trận mỗi mùa, gồm 14 trận của người chơi và 42 trận NPC.
+Thắng được 3 điểm, hòa 1, thua 0. Xếp hạng theo điểm, hiệu số, bàn thắng, sau cùng theo clubId tăng dần để có kết quả ổn định. Lịch tạo bằng thuật toán vòng tròn, đổi sân ở lượt về. Không hai đội nào đá hai lần trong cùng vòng.
+NPC giữ cấu hình cố định trong một mùa và hồi thể lực như CLB người chơi khi worldDay tăng, kể cả ngày chiến dịch. Khi không tham gia trận đó, cầu thủ chỉ hồi phục. Sự đơn giản này được chấp nhận ở bản đầu; không giả lập toàn bộ lịch hoạt động riêng của từng NPC.
+Kết thúc và chơi tiếp
+Sau vòng 14, trao thưởng mùa đúng một lần và lưu lịch sử. Người chơi chủ động bấm Bắt đầu mùa mới; giữ tiền, cầu thủ, huấn luyện và tiến trình chiến dịch, tạo bảng điểm mới. Có 3 mức giải cố định để chọn; mở mức tiếp khi đạt top 3 ở mức trước. Không tăng sức mạnh vô hạn theo số mùa.
+
+10 Đồng hồ và nhịp của bộ mô phỏng
+Engine là hàm mô phỏng độc lập với giao diện. Đầu vào gồm snapshot hai đội, cấu hình cân bằng, seed và phiên bản engine. Engine xử lý 90 tick, mỗi tick đại diện một phút quy ước. Mỗi hiệp 45 tick; giữ thanh nhịp qua giờ nghỉ, không đổi công thức ở phút cuối.
+Thứ tự xử lý một tick
+Áp dụng thay người và chiến thuật hợp lệ tại tick 46 nếu có; trừ hao thể lực theo phút rồi tính A và D hiệu dụng của cả hai đội.
+Tính lượng nạp nhịp từ cùng một snapshot đầu tick; cập nhật hai thanh trước khi giải quyết bất kỳ cơ hội nào.
+Thanh đạt 100 thì trừ 100 và tạo cơ hội. Nếu cả hai đội cùng đạt, chọn đội xử lý trước bằng RNG; cả hai cơ hội vẫn được thực hiện.
+Giải quyết cơ hội, ghi các sự kiện, cập nhật tỷ số và thống kê. Bàn thắng không xóa nhịp đối thủ và chưa có tác động tâm lý kéo dài.
+Giả mã nạp nhịp cho đội i gặp đội j
+R = (attack[i] - defense[j])
+    / (attack[i] + defense[j] + 1)
+counter = matrix[attackTactic[i]][defenseTactic[j]]
+mindset = mentality[i] + mentality[j]
+rate = 9 * clamp(1 + 0.45*R + counter + mindset,
+                 0.65, 1.45)
+momentum[i] += rate
+if momentum[i] >= 100:
+    momentum[i] -= 100
+    resolveChance(i, j)
+attack và defense đã gồm vị trí, thể lực và độ thuần thục; không nhân lại ở bước R. Hai đội bắt đầu momentum bằng 0. Thanh này có thể đặt tên Nhịp tấn công trong UI, tránh nhầm với tinh thần trước trận.
+Mức nhạy ban đầu
+Khi công thủ xấp xỉ nhau, hai đội cân bằng và không có khắc chế, mỗi bên tạo khoảng 8 cơ hội trong 90 tick. Đây là ước lượng từ tốc độ nạp; số bàn còn phụ thuộc ba bước ở mục 11. Chỉ số tổng giúp tạo nhiều cơ hội hơn, còn chất lượng cầu thủ quyết định cách dùng cơ hội.
+Mọi tham số nằm trong BalanceConfig có version. clamp(x, min, max) giới hạn x trong đoạn đóng. Mỗi tick cầu thủ trên sân mất 1/90 mức hao thể lực cả trận, chặn dưới ở 0; người ngồi dự bị không bị trừ. Giới hạn xác suất và rate tránh cơ hội hoặc bàn thắng chắc chắn.
+
+11 Giải quyết một cơ hội tấn công
+Một cơ hội có ba bước: triển khai, sút trúng đích, vượt thủ môn. Thứ tự rút RNG: người sút, người kiến tạo, hậu vệ, thử triển khai, loại cú sút, thử trúng đích, thử bàn thắng; chỉ rút bước tiếp nếu còn cần. Chọn có trọng số duyệt slotId tăng dần, dùng một số trong [0, 1). Thuộc tính dưới đây đều đã tính hiệu dụng.
+Chọn người tham gia
+Chọn người dứt điểm theo trọng số vị trí rồi chuẩn hóa: ST 0.25, LW/RW 0.13, LM/RM 0.10, CM 0.08, CDM 0.05, LB/RB 0.04, CB 0.02, GK 0. Chọn người kiến tạo khác người dứt điểm: CM/LM/RM/LW/RW trọng số 3, CDM/LB/RB 2, ST/CB 1, GK 0; hai cánh nhân 1.5 trọng số các vị trí biên.
+Chọn hậu vệ đối ứng: cánh trái gặp RB rồi CB, cánh phải gặp LB rồi CB, trung tâm gặp CB rồi CDM rồi CM. Nếu có hai CB, bốc đều giữa các CB đang thi đấu. Các nhóm đứng sau là phương án dự phòng khi không có nhóm trước; GK đối phương luôn tham gia cứu thua.
+Các xác suất cơ bản
+creative = .55*passer.passing + .25*passer.dribbling
+           + .20*passer.positioning
+guard = .50*defender.tackling + .30*defender.marking
+        + .20*defender.positioning
+pBuild = clamp(.74 + .003*(creative-guard), .35, .93)
+// Triển khai thành công mới chọn loại dứt điểm
+shotNormal = .65*shooter.finishing
+             + .20*shooter.positioning + .15*shooter.pace
+shotHeader = .60*shooter.heading
+             + .25*shooter.strength + .15*shooter.positioning
+coverage = .60*defender.marking + .40*defender.positioning
+pOnTarget = clamp(.62 + .004*(shot-coverage), .20, .90)
+keeperNormal = .65*keeper.reflexes + .35*keeper.handling
+keeperHeader = .50*keeper.aerial
+               + .30*keeper.reflexes + .20*keeper.handling
+pGoal = clamp(.30 + .004*(shot-keeperQuality), .08, .75)
+shot và keeperQuality lấy đúng nhánh normal hoặc header. pGoal là xác suất bàn thắng với điều kiện cú sút đã trúng đích, không phải xác suất tính ngay từ lúc thanh đầy. Mỗi phép thử thành công khi nextFloat() < p; thất bại thì dừng cơ hội và ghi đúng nguyên nhân.
+Tỷ số được cộng từ GOAL thực tế. Không chọn sẵn tỷ số rồi dựng nhật ký. Một cơ hội có tối đa một bàn; bóng bật ra và pha tấn công tiếp nối chưa có trong 1.0.
+
+12 Giải thích kết quả và hành vi AI
+Ví dụ kiểm tra một tình huống
+Giả sử người kiến tạo có creative 50, hậu vệ có guard 45, tiền đạo có shotNormal 60, coverage đối phương 45, thủ môn có keeperNormal 50. Tất cả giá trị đã gồm hệ số vị trí và thể lực.
+Bước | Xác suất theo cấu hình | Nếu không đạt
+Triển khai | 75,5% | Mất bóng trước cú sút
+Sút trúng đích | 68% | Sút ra ngoài
+Ghi bàn khi đã trúng đích | 34% | Thủ môn cứu thua
+
+Xác suất ghi bàn của riêng cơ hội này xấp xỉ 17,5%. Đây là phép tính minh họa cho bộ công thức đề xuất, không phải tỷ lệ của game gốc. Với hai đội cân bằng, các giá trị nền 74%, 62%, 30% và tổng khoảng 16 cơ hội cho kỳ vọng khoảng 2,2 bàn mỗi trận; phải kiểm tra bằng mô phỏng hàng loạt trước khi chốt.
+Phân tích sau trận
+Bảng thống kê có cơ hội, triển khai thành công, số cú sút, sút trúng đích, cứu thua và bàn thắng. Số cú sút bằng số triển khai thành công; sút trúng đích bằng bàn thắng cộng cứu thua. Trợ lý chỉ nêu dữ kiện có quan sát được, chẳng hạn tạo ít cơ hội hoặc nhiều cú sút bị cản, kèm cảnh báo khi số mẫu quá ít.
+Nhật ký người chơi ghi phút, người tham gia và kết quả. Bản debug bổ sung thuộc tính hiệu dụng, xác suất và số RNG; dữ liệu debug không xuất hiện mặc định. Gợi ý không được khẳng định một trận thua chắc chắn do chiến thuật khi dữ liệu chưa đủ.
+AI cho bản đầu
+Mỗi đội NPC có danh tính lối chơi cố định. Trước trận, xếp đội hợp lệ tối đa hóa điểm vai trò và tránh thể lực thấp. Không đọc seed, số RNG tương lai hoặc lệnh chưa được người chơi xác nhận.
+Ở giờ nghỉ, AI dùng cùng thông tin công khai: nếu đang thua và cơ hội không nhiều hơn đối thủ, tăng một mức chủ động; nếu dẫn từ 2 bàn, giảm một mức. Thay tối đa 3 người có thể lực thấp nhất khi dự bị đúng vị trí tốt hơn về thuộc tính hiệu dụng. Duyệt theo slotId để xử lý hòa điểm ổn định.
+AI không được cộng chỉ số ẩn để bù khi thua. Độ khó đến từ danh sách cầu thủ, lựa chọn chiến thuật và nội dung đã công bố.
+
+13 Màn hình và thao tác chính
+Giao diện ưu tiên desktop với thanh điều hướng cố định, nền sáng vừa hoặc tối theo tùy chọn, sân xanh làm vùng nhận diện. Tên chiến thuật và lỗi dùng tiếng Việt nhất quán. Không dùng màu sắc làm dấu hiệu duy nhất cho mạnh yếu hoặc sai vị trí.
+Màn hình | Nội dung chính | Hành động quan trọng
+Tổng quan CLB | Tiền, ngày, vòng giải, mục tiêu | Tiếp tục trận hoặc chuẩn bị đối thủ
+Đội hình | Sân, danh sách, công thủ, thể lực | Kéo thả hoặc chọn rồi gán vị trí
+Hồ sơ cầu thủ | Thuộc tính hiện tại và trần, TP | Chọn mục tiêu tập và so sánh
+Tuyển dụng | 6 ứng viên, bộ lọc, giá, cấp mở | So sánh đúng vai trò và tuyển
+Huấn luyện | 3 lượt, chi phí, xem trước tăng trưởng | Chọn cầu thủ và xác nhận
+Chiến dịch | 4 khu vực, màn, thưởng đầu | Xem đối thủ và bắt đầu
+Giải quốc nội | Lịch, bảng điểm và kết quả | Chuẩn bị vòng tiếp theo
+Trận đấu | Sân 2D, tỷ số, hai thanh nhịp | Đổi tốc độ, bỏ qua, chỉnh giờ nghỉ
+Sau trận | Thống kê, nhật ký, thưởng | So sánh và quay lại quản lý
+
+Trình bày diễn biến 2D
+Engine phát sự kiện CHANCE_STARTED, BUILDUP_LOST, SHOT_OFF_TARGET, SAVE và GOAL. Renderer nội suy đường bóng và vị trí minh họa theo dữ liệu sự kiện, không chạy thêm RNG để đổi kết quả. Các chấm cầu thủ là biểu diễn tình huống, không phải mô phỏng vị trí liên tục của 22 tác tử.
+Trận có tốc độ 1×, 2×, 4× và nút Bỏ qua đến giờ nghỉ hoặc kết thúc. Bỏ qua không thay đổi seed hoặc phần thưởng. Cho tắt âm thanh và giảm chuyển động; có chế độ chỉ đọc nhật ký.
+Báo lỗi có cách xử lý
+Ví dụ: Đội hình thiếu thủ môn; Cần thêm 1.500 tiền để tuyển; Cầu thủ đã được tập trong chu kỳ này. Hiển thị lỗi cạnh hành động liên quan, giữ nguyên lựa chọn trước đó. Khi hết tiền, gợi ý thi đấu thay vì mở cửa hàng nạp.
+
+14 Hướng dẫn và hành trình mở đầu
+Mục tiêu của hướng dẫn là cho người chơi trực tiếp nhận ra quan hệ giữa vị trí, thuộc tính và chiến thuật. Từng bước ngắn, cho phép bỏ qua. Mỗi phần thưởng hướng dẫn có questId cố định và chỉ nhận một lần.
+Bước | Trải nghiệm | Điều kiện hoàn thành
+1 Tạo CLB | Đặt tên và nhận đội 16 người | CLB được lưu thành công
+2 Xem cầu thủ | So sánh hai tiền đạo khác phong cách | Mở bảng so sánh
+3 Xếp đội | Đổi người vào đúng vị trí | Đội hình đủ 11 người hợp lệ
+4 Chọn chiến thuật | Xem thay đổi khi chọn hai cánh | Chọn cặp công thủ
+5 Đá thử | Giao hữu không tiêu hao | Xem một tình huống dứt điểm
+6 Huấn luyện | Tăng một thuộc tính với TP | Dùng lượt tập miễn phí hướng dẫn
+7 Trận có thưởng | Thắng hoặc hoàn thành màn 1 | Quyết toán trận đầu
+8 Tự quản lý | Mở thị trường và mục tiêu tiếp theo | Hoàn thành chuỗi hướng dẫn
+
+Lượt tập hướng dẫn miễn phí chỉ thay phí 300 thành 0, dùng cùng luật TP và trần. Cấp tạm đủ TP để thuộc tính mục tiêu tăng một điểm; số TP cấp được ghi thành thưởng quest một lần, không sửa engine để luôn thành công. Tổng thưởng tiền hướng dẫn tối đa 1.000 và chưa tính vào ngân sách khởi đầu 40.000.
+Mười lăm phút đầu
+Sau khi hướng dẫn, người chơi có thể thay một cầu thủ, thử hai sơ đồ, hoàn thành vài màn đầu và tham gia vòng giải đầu. Đây là mục tiêu trải nghiệm cần đo khi thử với người dùng, không phải thời lượng đã được xác nhận.
+Trợ lý nêu mục tiêu cụ thể như cải thiện đánh đầu khi dùng hai cánh hoặc tăng chuyền cho người kiến tạo. Không tự đổi đội hình mà không báo, không khóa các màn hình quản lý sau hướng dẫn.
+Đích của hành trình đầu
+Người chơi hiểu được cách đọc thể lực, lựa chọn người phù hợp vai trò, nhận biết khắc chế và phân biệt nhiều cơ hội với dứt điểm tốt. Hoàn thành một mùa giải và bản đồ được ghi vào hồ sơ; sau đó vẫn có thể thử mức giải cao hơn hoặc xây đội theo lối chơi khác.
+
+15 Kiến trúc phần mềm
+Đề xuất dùng TypeScript cho cả domain, engine và giao diện; React cho màn hình quản lý, Canvas 2D cho sân. Đây là lựa chọn triển khai của dự án, không phải mô tả công nghệ của game cũ. Chọn phiên bản thư viện tại lúc khởi tạo và khóa dependency trong lockfile.
+Module | Trách nhiệm | Không được làm
+domain | Luật roster, tập, tuyển, lịch, thưởng | Truy cập DOM hoặc đồng hồ ngoài đời
+match engine | Nhịp, xác suất, RNG, thống kê | Đọc kho lưu hoặc sửa ví tiền
+application | Điều phối command và giao dịch | Viết công thức trận trong UI
+storage | IndexedDB, migration, sao lưu | Tự sinh phần thưởng
+presentation | Màn hình, Canvas, nhật ký | Quyết định kết quả từ animation
+content | Cầu thủ, đối thủ, nhiệm vụ, cấu hình | Chứa logic mua bán tùy tiện
+
+Ranh giới quan trọng
+Engine nhận dữ liệu JSON đã được chuẩn hóa và trả ra snapshot cùng event log. Dùng PRNG xorshift32 với trạng thái uint32; seed 0 đổi thành 0x6D2B79F5. Mỗi lần rút cập nhật lần lượt x ^= x << 13, x ^= x >>> 17, x ^= x << 5; chuyển uint32 và chia cho 4294967296 để có số trong [0, 1). Khóa thuật toán bằng vector kiểm thử. Math.random(), Date.now() và tốc độ render không được tham gia tính kết quả.
+Mỗi đầu vào lưu engineVersion, balanceVersion, contentVersion và định danh PRNG. Muốn tính lại một trận cũ cần đúng bộ phiên bản; xem lại event log đã lưu không cần chạy lại engine. Nếu ứng dụng không còn hỗ trợ engine cũ, vẫn cho đọc replay và không tự mô phỏng lại bằng phiên bản mới.
+Khả năng mở rộng
+Chạy mô phỏng hàng loạt và trận NPC trong Web Worker nếu cần để giao diện không bị đứng. Chưa cần microservice hoặc WebSocket. Muốn chơi offline sau lần tải đầu phải có gói tài nguyên được cache và quy tắc cập nhật; trước đó chỉ cam kết không cần backend gameplay.
+Khi thêm PvP, chuyển quyền quyết định tiền, đội, RNG và quyết toán lên server; trình duyệt chỉ gửi lệnh và hiển thị. IndexedDB và checksum ở bản chơi đơn không phải cơ chế chống gian lận.
+Cấu trúc đề xuất: src/domain, src/engine, src/application, src/storage, src/ui, src/content; công cụ cân bằng và mô phỏng nằm ở tools. Đóng gói nội dung độc lập để chỉnh số không phải sửa công thức.
+
+16 Mô hình dữ liệu và hợp đồng sự kiện
+Dùng ID ổn định cho mẫu, instance, trận, mùa và giao dịch. Không dùng tên hiển thị làm khóa. Tiền, XP và TP là số nguyên không âm; điểm mô phỏng được tính theo thứ tự cố định, chỉ làm tròn khi hiển thị.
+Entity | Trường cốt lõi
+PlayerTemplate | templateId, name, positions, baseAttrs, caps, unlockLevel, buyPrice
+PlayerInstance | playerId, templateId, attrs, stamina, trainingPoints
+ClubState | clubId, rosterIds, lineup, bench, money, managerXP, managerLevel
+CareerState | worldDay, rewardedMatchCount, trainingCycle, market, campaign, seasons
+MatchSession | matchId, type, seed, versions, state, tick, rngState, snapshots, events
+MatchResult | matchId, score, stats, finalStamina, usedTactics
+Settlement | settlementId, matchId, commandId, walletDelta, xpDelta, claimedKeys
+SaveEnvelope | schemaVersion, revision, saveId, timestamps, payload, checksum
+
+Sự kiện phục vụ trận và phát lại
+type MatchEvent = {
+  eventId: string; matchId: string; tick: number;
+  sequence: number; teamId?: string;
+  type: "CHANCE_STARTED" | "BUILDUP_LOST"
+      | "SHOT_OFF_TARGET" | "SAVE" | "GOAL"
+      | "HALFTIME" | "SUBSTITUTION" | "FULLTIME";
+  actorIds: string[];
+  shotType?: "normal" | "header";
+  scoreAfter?: [number, number];
+  // trace chỉ có ở bản debug
+};
+sequence tăng duy nhất trong trận, kể cả nhiều sự kiện cùng tick. Sự kiện chung như giờ nghỉ không cần teamId. FULLTIME tham chiếu kết quả; GOAL phải khớp score. eventId tạo từ matchId và sequence. application tính thưởng từ loại trận, kết quả và khóa nhận thưởng, không lấy tiền từ engine.
+Quy tắc dữ liệu nội dung
+Validator kiểm tra đủ 12 thuộc tính, tổng trọng số mỗi công thức bằng 1, base không vượt cap, giá hợp lệ và mọi ID được tham chiếu đều tồn tại. Mỗi sơ đồ có đúng 11 slot và một GK. Không tải được content thì giữ nguyên bản lưu, báo lỗi thay vì tạo career rỗng đè lên.
+campaign lưu firstWinClaimed theo nodeId; mùa lưu rewardClaimed theo seasonId. trainingCycle tăng theo rewardedMatchCount để ngày nghỉ không tạo thêm lượt tập.
+
+17 Vòng đời trận và lưu tiến trình
+Một trận chính thức đi qua STARTED, HALFTIME, COMPLETED và SETTLED. Giao hữu dùng phiên tạm riêng không có Settlement. Khi tạo trận chính thức, ghi snapshot đầu trận và seed trước khi chạy tick đầu, đồng thời khóa các lệnh tuyển, tập, bán và sửa đội ngoài giờ nghỉ.
+Thao tác ở giờ nghỉ
+Lưu toàn bộ trạng thái tại tick 45, gồm thanh nhịp, thể lực, tỷ số, RNG và event log. Người chơi được thay tối đa 3 người, chỉ dùng 5 dự bị đã đăng ký; người ra không quay lại. Thay người phải giữ đủ 11 người và một GK hợp lệ. Đổi sơ đồ và chiến thuật được phép, các phạt sai vị trí vẫn áp dụng.
+Lệnh Resume ghi kế hoạch thay đổi đã xác nhận rồi chạy tiếp tick 46. Tắt tab hoặc tải lại sẽ tiếp tục đúng trạng thái đã lưu. Tốc độ phát và tua không phải đầu vào engine. Ở 1.0 không thay người giữa hai lần nghỉ để giới hạn thao tác và trạng thái cần phục hồi.
+Quyết toán đúng một lần
+Chỉ application layer được áp kết quả vào career. Trong một transaction IndexedDB: kiểm tra revision và matchId chưa SETTLED; ghi kết quả, tiền, XP, thể lực, tiến trình chiến thuật, thưởng màn hoặc mùa, trận NPC liên quan, lịch và trạng thái SETTLED. Lặp command trả kết quả đã có, không cấp thưởng lần hai.
+COMPLETED nhưng chưa SETTLED thì tự thử quyết toán khi mở lại; không tạo trận mới. Nếu ghi thất bại, UI giữ kết quả và cho thử lưu lại. Nút Bắt đầu bị khóa khi còn phiên chính thức chưa hoàn tất.
+Ô lưu và phục hồi
+Có 3 ô career. Tự lưu sau lệnh thành công; giữ thêm một checkpoint gần nhất trước trận. Xuất JSON gồm phiên bản và checksum để phát hiện hỏng ngẫu nhiên. Nhập vào ô trống hoặc cho xem trước rồi thay ô được chọn, không tự ghi đè.
+Import kiểm tra schema, kích thước tối đa 10 MB, roster, ID, phạm vi tiền và dữ liệu trận; từ chối bản mới hơn chưa hỗ trợ. Migration chạy trên bản sao, chỉ thay thế khi thành công. Để nhập trận dang dở, phải còn engine và content tương thích hoặc từ chối với lý do rõ ràng.
+Mỗi saveId chỉ có một tab được ghi; tab khác đọc và yêu cầu chuyển quyền. revision và giao dịch xử lý xung đột. Bản offline cho phép người dùng khôi phục checkpoint để thử lại; không quảng bá khả năng ngăn chỉnh sửa hoặc quay lui save.
+
+18 Kiểm thử và tiêu chí nghiệm thu
+Các tiêu chí dưới đây là yêu cầu phải kiểm tra khi triển khai. Tài liệu chưa có bản game hoặc kết quả chạy kiểm thử. Phải tách kiểm tra tính đúng của luật với đánh giá độ hay và cân bằng.
+Nhóm | Điều kiện nghiệm thu
+Xác định kết quả | Cùng snapshot, seed, command và phiên bản cho cùng event log và tỷ số; tải lại ở giờ nghỉ không đổi kết quả nếu lệnh giống nhau
+Toàn vẹn trận | GOAL khớp tỷ số; bàn không vượt sút trúng đích; cú sút không vượt cơ hội; không thiếu hoặc trùng cầu thủ
+Giao dịch | Nhấn nhận thưởng 10 lần chỉ nhận một; lỗi giữa giao dịch không để tiền và roster lệch nhau
+Phục hồi | Đóng tab ở đầu trận, giờ nghỉ, fulltime và trước settlement đều tiếp tục được đúng trạng thái
+Kinh tế | Không có vòng mua bán sinh tiền; ngày nghỉ và giao hữu không tạo XP hoặc lượt tập; hết tiền vẫn có đường chơi tiếp
+Mùa giải | 14 vòng, 56 trận, mỗi cặp gặp hai lần, mỗi đội một trận mỗi vòng; bảng điểm và thưởng chỉ cập nhật một lần
+Lưu trữ | Xuất nhập giữ nguyên tiến trình; migration thất bại không đè save; lỗi quota hoặc nhiều tab có thông báo
+Giao diện | Chọn đội bằng chuột hoặc bàn phím; cảnh báo sai vị trí rõ; tốc độ phát và giảm chuyển động không đổi kết quả
+
+Đo cân bằng bằng mô phỏng
+Chạy ít nhất 10.000 seed mỗi kịch bản: hai đội bằng nhau; một đội hơn 10 điểm thuộc tính quan trọng; khắc chế thuận và nghịch; tiền đạo giỏi đánh đầu dưới hai chiến thuật; đội mệt so với đội khỏe. Đổi bên và dùng bộ seed ghép cặp, báo tỷ lệ thắng hòa thua, bàn trung bình và khoảng tin cậy 95%.
+Mục tiêu ban đầu: hai đội bằng nhau có chênh tỷ lệ thắng không quá 3 điểm phần trăm khi đổi bên; trung bình tổng bàn 1,8–3,2. Tăng năng lực quan trọng hoặc chọn khắc chế thuận phải cải thiện xu hướng qua nhiều seed, không yêu cầu thắng từng trận.
+Đo riêng bản công thức đối xứng không huấn luyện trước, rồi đo career 30 và 100 trận với các chính sách mua và tập khác nhau. Kiểm tra mức giải cuối vẫn đạt được bằng chơi thông thường. Nếu lệch, điều chỉnh config và lưu báo cáo theo version.
+
+19 Kế hoạch phát triển và bàn giao
+Triển khai theo lát cắt có thể chơi, bắt đầu bằng một trận và mở dần vòng phát triển đội. Không làm toàn bộ màn hình trước rồi mới kiểm chứng bộ mô phỏng. Thời lượng dưới đây là ước lượng công sức cho một lập trình viên có kinh nghiệm, một tuần tương đương 25–30 giờ tập trung.
+Mốc | Phạm vi bàn giao | Ước lượng
+1 Nền dữ liệu | Schema, validator, PRNG, đội mẫu, chạy engine không UI | 1–2 tuần
+2 Trận có thể xem | Nhịp, pha bóng, nhật ký, sân 2D và giờ nghỉ | 2–3 tuần
+3 Vòng quản lý | Đội hình, tuyển dụng, huấn luyện, tiền và save | 2–3 tuần
+4 Hành trình | 20 màn, 14 vòng giải, nhiệm vụ và AI | 2–3 tuần
+5 Hoàn thiện | Cân bằng, phục hồi, nhập xuất, giao diện và nội dung | 2–4 tuần
+
+Tổng dự kiến 9–15 tuần công sức, chưa gồm mỹ thuật tùy chỉnh lớn, PvP hoặc vận hành dịch vụ. Lịch thực tế phụ thuộc kết quả prototype; chỉ cập nhật ước lượng sau khi mốc 2 chơi được và đo được thời gian tạo nội dung.
+Ưu tiên công việc
+P0: đúng luật và lưu an toàn; hoàn thành một mùa; hết tiền vẫn tiếp tục; chiến thuật có tác dụng đo được; không nhân đôi thưởng.
+P1: so sánh cầu thủ, phân tích sau trận, thao tác bàn phím, âm thanh và chuyển động tùy chỉnh.
+P2: tên và hình ảnh mở rộng, thêm sơ đồ hoặc loại pha bóng sau khi dữ liệu cho thấy nhu cầu; PvP là giai đoạn riêng.
+Đầu ra phải có khi giao mã nguồn
+Mã nguồn có lockfile; hướng dẫn chạy và build; bảng schema và phiên bản save; dữ liệu nội dung có validator; công cụ chạy mô phỏng hàng loạt; kết quả kiểm thử có seed; quy trình bổ sung cầu thủ và màn mới; ví dụ xuất nhập và xử lý save hỏng.
+Điểm cần đo trước khi mở rộng
+Sau 30 phút chơi thử, người chơi có giải thích được vì sao chọn một cầu thủ và một chiến thuật không; có muốn thử đội hình khác không; có nhận ra thay đổi sau khi huấn luyện không. Nếu chưa đạt, chỉnh phản hồi, công thức và nhịp tiến trình trước khi thêm hệ thống hoặc nội dung số lượng lớn.
+
+20 Nguồn tham khảo và các giới hạn
+Ngày tổng hợp: 27 tháng 11 năm 2026. Các trang dưới đây là tư liệu của bản Trung Quốc trên hệ thống Sina. Chúng giúp xác định nguyên lý và hành trình tham khảo, không chứng minh bản Việt Nam có thông số hoặc tính năng hoàn toàn trùng nhau.
+S1 Bài giải thích của người thiết kế
+Tên bài: 主策划为您讲解《一球成名》比赛胜负关键. Sina, ngày 12 tháng 2 năm 2011. Trang mô tả bản All Star, thanh sĩ khí tạo cơ hội, vai trò công thủ, chiến thuật khắc chế và năng lực cầu thủ trong pha bóng.
+https://sports.sina.com.cn/games/onegoal/2011-02-12/1541100.shtml
+S2 Hướng dẫn người chơi mới có ảnh
+Tên bài: 《一球成名》全套新手流程（配图）. Sina, ngày 16 tháng 12 năm 2010. Trang minh họa tạo CLB, tuyển dụng, huấn luyện, tiềm năng, xếp đội, chuyển địa điểm và nhiệm vụ.
+https://sports.sina.com.cn/onegoal/xszyhelp.html
+S3 Hướng dẫn cầu thủ đầu game
+Tên bài: 一球成名前期超完整球员攻略. Sina, ngày 12 tháng 2 năm 2011. Tài liệu bổ trợ về lựa chọn cầu thủ có thuộc tính phù hợp vị trí và vai trò; không lấy bảng chỉ số của bài để làm dữ liệu cân bằng của dự án mới.
+https://sports.sina.com.cn/games/onegoal/2011-02-12/1547101.shtml
+Các quyết định đã chốt trong bản thiết kế
+Chơi đơn trước; lịch do người chơi điều khiển; một loại tiền; cầu thủ giả lập; engine sinh sự kiện rồi giao diện phát lại; 3 sơ đồ và ma trận 3 × 3; lưu cục bộ có xuất nhập; chỉ chỉnh đội trong giờ nghỉ; luật bóng đá được đơn giản hóa như mục 03.
+Phần chưa được kiểm chứng
+Các hệ số và giá là đề xuất; chưa mô phỏng hoặc thử nghiệm trên người chơi. Tài liệu không khẳng định phục dựng nguyên bản, không chứa client, server hoặc tài nguyên trích xuất từ game cũ. Mức ưu thế chiến thuật, tốc độ tăng trưởng và thời lượng career chỉ được chốt sau các kiểm tra ở mục 18.
+Khi có ảnh hoặc video bản Việt Nam, bổ sung phụ lục đối chiếu và đánh dấu từng thay đổi theo nguồn. Giữ nguyên phiên bản tài liệu này để so sánh với các quyết định thiết kế sau đó.

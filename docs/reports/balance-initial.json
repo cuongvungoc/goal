@@ -1,0 +1,5313 @@
+{
+  "versions": {
+    "engine": "1.0.0",
+    "balance": "1.0.0",
+    "content": "1.0.0",
+    "prng": "xorshift32"
+  },
+  "count": 10000,
+  "prng": "xorshift32",
+  "confidence": "Wilson binomial 95% (descriptive per-match; paired samples correlated); normal approximation for total goals",
+  "results": [
+    {
+      "scenario": "equal",
+      "description": "Hai đội bằng nhau, kiểm soát / khóa biên, không khắc chế",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.3518,
+      "draw": 0.2964,
+      "loss": 0.3518,
+      "winCI95": [
+        0.34521077999163213,
+        0.3584461415868712
+      ],
+      "drawCI95": [
+        0.2901104704701837,
+        0.30276772948516895
+      ],
+      "lossCI95": [
+        0.34521077999163213,
+        0.3584461415868712
+      ],
+      "goalsFor": 1.09075,
+      "goalsAgainst": 1.09075,
+      "totalGoals": 2.1815,
+      "totalGoalsCI95": [
+        2.1624216487971317,
+        2.2005783512028687
+      ],
+      "focalWinAsHome": 0.3498,
+      "focalWinAsAway": 0.3538,
+      "seconds": 63.558572329044345,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "stronger-10",
+      "description": "Đội A +10 mỗi thuộc tính trong trần; hai đội khỏe",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.5235,
+      "draw": 0.2862,
+      "loss": 0.1903,
+      "winCI95": [
+        0.5165741617778962,
+        0.5304168121958229
+      ],
+      "drawCI95": [
+        0.2799773467589594,
+        0.2925047708758854
+      ],
+      "lossCI95": [
+        0.18491937693918017,
+        0.19579957456461497
+      ],
+      "goalsFor": 1.36,
+      "goalsAgainst": 0.7432,
+      "totalGoals": 2.1032,
+      "totalGoalsCI95": [
+        2.084532866157313,
+        2.1218671338426875
+      ],
+      "focalWinAsHome": 0.5235,
+      "focalWinAsAway": 0.5235,
+      "seconds": 58.499083510994915,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 52,
+                "passing": 52,
+                "dribbling": 52,
+                "pace": 52,
+                "heading": 52,
+                "tackling": 52,
+                "marking": 52,
+                "strength": 52,
+                "positioning": 52,
+                "reflexes": 52,
+                "handling": 52,
+                "aerial": 52
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "counter-favorable",
+      "description": "A kiểm soát gặp B lùi sâu (+0.08); B trực diện gặp A áp sát (0)",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.3487,
+      "draw": 0.3042,
+      "loss": 0.3471,
+      "winCI95": [
+        0.3421248581433368,
+        0.3553332541024631
+      ],
+      "drawCI95": [
+        0.29786188935204794,
+        0.31061331473075193
+      ],
+      "lossCI95": [
+        0.3405322444995054,
+        0.35372648228425413
+      ],
+      "goalsFor": 1.0985,
+      "goalsAgainst": 1.0963,
+      "totalGoals": 2.1948,
+      "totalGoalsCI95": [
+        2.175713117054982,
+        2.2138868829450176
+      ],
+      "focalWinAsHome": 0.3487,
+      "focalWinAsAway": 0.3487,
+      "seconds": 59.11036432802677,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "press",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "direct",
+            "defense": "deep",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "counter-unfavorable",
+      "description": "A kiểm soát gặp B áp sát (-0.08); B trực diện gặp A áp sát (0)",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.3032,
+      "draw": 0.3149,
+      "loss": 0.3819,
+      "winCI95": [
+        0.29686799576348527,
+        0.3096075924055393
+      ],
+      "drawCI95": [
+        0.30849875771207225,
+        0.32137233664812315
+      ],
+      "lossCI95": [
+        0.3751897203146352,
+        0.38865564026850413
+      ],
+      "goalsFor": 0.9546,
+      "goalsAgainst": 1.0962,
+      "totalGoals": 2.0508,
+      "totalGoalsCI95": [
+        2.032380069743107,
+        2.069219930256893
+      ],
+      "focalWinAsHome": 0.3032,
+      "focalWinAsAway": 0.3032,
+      "seconds": 61.12907916891575,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "press",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "direct",
+            "defense": "press",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "header-wings",
+      "description": "Tiền đạo A đánh đầu 65, dứt điểm 32, dùng hai cánh; B trực diện / lùi sâu (trung tính)",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.37815,
+      "draw": 0.2968,
+      "loss": 0.32505,
+      "winCI95": [
+        0.37145328286174395,
+        0.38489351804473804
+      ],
+      "drawCI95": [
+        0.29050792572814166,
+        0.3031701205927211
+      ],
+      "lossCI95": [
+        0.31859253124512615,
+        0.33157466463988833
+      ],
+      "goalsFor": 1.18105,
+      "goalsAgainst": 1.084,
+      "totalGoals": 2.26505,
+      "totalGoalsCI95": [
+        2.2457641652138207,
+        2.2843358347861793
+      ],
+      "focalWinAsHome": 0.3787,
+      "focalWinAsAway": 0.3776,
+      "seconds": 60.67746500504017,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 32,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 65,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 60,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 32,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 65,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 60,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "wings",
+            "defense": "press",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "direct",
+            "defense": "deep",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "header-possession",
+      "description": "Cùng tiền đạo đánh đầu như header-wings, dùng kiểm soát; B đổi khóa biên giữ trung tính",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.3429,
+      "draw": 0.30435,
+      "loss": 0.35275,
+      "winCI95": [
+        0.3363520254346858,
+        0.34950831451121744
+      ],
+      "drawCI95": [
+        0.29801097646054947,
+        0.3107641700093167
+      ],
+      "lossCI95": [
+        0.34615652699625,
+        0.3594000297003398
+      ],
+      "goalsFor": 1.07015,
+      "goalsAgainst": 1.0872,
+      "totalGoals": 2.15735,
+      "totalGoalsCI95": [
+        2.138471369039091,
+        2.1762286309609093
+      ],
+      "focalWinAsHome": 0.3424,
+      "focalWinAsAway": 0.3434,
+      "seconds": 63.15607246899605,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 32,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 65,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 60,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 32,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 65,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 60,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "press",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "direct",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "tired",
+      "description": "A thể lực 35 so với B thể lực 100, mọi thuộc tính bằng nhau",
+      "seeds": [
+        1,
+        10000
+      ],
+      "pairedSides": true,
+      "matches": 20000,
+      "win": 0.2057,
+      "draw": 0.2915,
+      "loss": 0.5028,
+      "winCI95": [
+        0.20015467571093437,
+        0.21135836086500015
+      ],
+      "drawCI95": [
+        0.28524211790434645,
+        0.2978379640735073
+      ],
+      "lossCI95": [
+        0.4958705898774521,
+        0.5097283346811187
+      ],
+      "goalsFor": 0.7735,
+      "goalsAgainst": 1.3248,
+      "totalGoals": 2.0983,
+      "totalGoalsCI95": [
+        2.079595411255823,
+        2.117004588744177
+      ],
+      "focalWinAsHome": 0.2057,
+      "focalWinAsAway": 0.2057,
+      "seconds": 59.35721764802933,
+      "snapshot": [
+        {
+          "clubId": "A",
+          "name": "A",
+          "roster": [
+            {
+              "playerId": "A:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "A:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 35,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "A:p1",
+            "A:p2",
+            "A:p3",
+            "A:p6",
+            "A:p5",
+            "A:p7",
+            "A:p8",
+            "A:p9",
+            "A:p10",
+            "A:p13",
+            "A:p12"
+          ],
+          "bench": [
+            "A:p0",
+            "A:p11",
+            "A:p14",
+            "A:p15",
+            "A:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        },
+        {
+          "clubId": "B",
+          "name": "B",
+          "roster": [
+            {
+              "playerId": "B:p0",
+              "templateId": "gk-7",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p1",
+              "templateId": "gk-8",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p2",
+              "templateId": "def-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p3",
+              "templateId": "def-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p4",
+              "templateId": "def-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p5",
+              "templateId": "def-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p6",
+              "templateId": "def-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p7",
+              "templateId": "mid-16",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p8",
+              "templateId": "mid-17",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p9",
+              "templateId": "mid-18",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p10",
+              "templateId": "mid-19",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p11",
+              "templateId": "mid-20",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p12",
+              "templateId": "fwd-9",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p13",
+              "templateId": "fwd-10",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p14",
+              "templateId": "fwd-11",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            },
+            {
+              "playerId": "B:p15",
+              "templateId": "fwd-12",
+              "attrs": {
+                "finishing": 42,
+                "passing": 42,
+                "dribbling": 42,
+                "pace": 42,
+                "heading": 42,
+                "tackling": 42,
+                "marking": 42,
+                "strength": 42,
+                "positioning": 42,
+                "reflexes": 42,
+                "handling": 42,
+                "aerial": 42
+              },
+              "stamina": 100,
+              "trainingPoints": 0
+            }
+          ],
+          "formation": "4-4-2",
+          "lineup": [
+            "B:p1",
+            "B:p2",
+            "B:p3",
+            "B:p6",
+            "B:p5",
+            "B:p7",
+            "B:p8",
+            "B:p9",
+            "B:p10",
+            "B:p13",
+            "B:p12"
+          ],
+          "bench": [
+            "B:p0",
+            "B:p11",
+            "B:p14",
+            "B:p15",
+            "B:p4"
+          ],
+          "tactics": {
+            "attack": "possession",
+            "defense": "wide",
+            "mentality": "balanced"
+          },
+          "mastery": {
+            "possession": 1,
+            "wings": 1,
+            "direct": 1,
+            "press": 1,
+            "deep": 1,
+            "wide": 1
+          }
+        }
+      ]
+    }
+  ],
+  "elapsedSeconds": 425.52695070695876
+}

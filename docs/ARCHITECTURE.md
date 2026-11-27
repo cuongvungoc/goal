@@ -1,0 +1,29 @@
+# Kiến trúc
+
+```
+React / Canvas → GameService → execute(command) → domain + engine
+                      ↓                          ↓
+                  SaveDatabase ← validated Career JSON
+```
+
+- `src/domain`: kiểu JSON, tính hiệu dụng/điểm vai trò, lịch vòng tròn, gán đội tối ưu Hungarian, kinh tế, training, validator. Không React, DOM, storage, thời gian thực.
+- `src/engine`: xorshift32, tick, cơ hội, sự kiện, AI giờ nghỉ. Chỉ nhận JSON/version/seed; số bàn cộng từ GOAL. Thứ tự rút khóa bằng test. `createMatch` giữ initial snapshot, `advance` trả bản sao mới; `tick` chỉ sửa session mà caller sở hữu để chạy bulk hiệu quả.
+- `src/content`: cấu hình và hệ số có version, 60 mẫu tên giả, 20 thử thách và 7 NPC mỗi mức giải. Nội dung không phụ thuộc cấp người chơi để tăng chỉ số đối thủ.
+- `src/application`: `execute` clone trước khi làm command; lỗi không sửa input. `settle` chạy cả 3 trận NPC trước khi lưu. GameService giữ mọi phép biến đổi ngoài transaction và khóa ghi theo revision.
+- `src/storage`: envelope/schema/checksum/import, IndexedDB. Một career là một aggregate, ghi một record cùng toàn bộ match, ví, tiến trình, fixtures và settlement. Store lease đọc cùng transaction với save. Không chờ Promise giữa các request.
+- `src/ui`: component chỉ gửi command; không sửa ví hoặc kết quả. Canvas nội suy tình huống theo event đã có; dùng `performance.now` **chỉ cho vẽ**. Không PRNG trong renderer, không ảnh hưởng kết quả. Không có backend hoặc API ngoài.
+- `tools`: validator, mô phỏng 10.000 seed, career 30/100 và chính sách kiểm tra hành trình mở mức giải cuối.
+
+## Đồng hồ và nguyên tử
+
+`worldDay` tăng do nghỉ hoặc quyết toán. `rewardedMatchCount`/`trainingCycle` chỉ tăng do quyết toán trận có thưởng. `season.round` chỉ tăng sau trận league. `match.tick` từ 0 đến 90. Không dùng lịch máy chủ để phát tài nguyên.
+
+State machine: `STARTED → HALFTIME → STARTED (đã lưu halfPlans) → COMPLETED → SETTLED`. Đầu hiệp hai vẫn mang phase STARTED như một trạng thái đang chạy; tick=45 với halfPlans phân biệt với đầu hiệp một. Tại tick 46 hao thể lực theo kế hoạch mới.
+
+COMPLETED được auto-settle khi load nếu tab có quyền ghi. Ghi thất bại giữ record cũ và hiển thị lỗi; fulltime còn trong save cho lần thử sau. Repeat settlement không cộng thưởng, XP hoặc trận NPC. Đóng browser chỉ có thể mất command chưa commit; tick/seed đã commit giữ nguyên.
+
+## Mở rộng
+
+Đổi hệ số phải tăng balance version và lưu báo cáo so sánh. Đổi thứ tự RNG hoặc thuật toán phải tăng engine version. Không tự mô phỏng trận đang dở bằng phiên bản không tương thích. Mục Đọc replay JSON cho xem nhật ký engine cũ độc lập, không mô phỏng hoặc áp thưởng. Nhập career/trận đang dở chỉ nhận phiên bản đang hỗ trợ.
+
+Công cụ Web Worker chưa cần thiết với 1 trận; bulk chạy bằng Node ngoài UI. Không có service worker/cache, nên không cam kết mở trang mới khi mất mạng.
