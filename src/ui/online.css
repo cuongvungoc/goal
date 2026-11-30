@@ -1,0 +1,332 @@
+.online-entry {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface);
+}
+.online-account-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+.online-intro {
+  padding: 16px;
+  min-width: 0;
+}
+.online-intro h1 {
+  font-size: clamp(30px, 3vw, 45px);
+  margin-bottom: 20px;
+}
+.online-intro .campus-art {
+  width: 100%;
+  border-radius: 20px;
+  margin: 22px 0;
+}
+.online-intro small {
+  display: block;
+  color: var(--text-muted);
+}
+.account-panel {
+  max-width: 540px;
+}
+.account-panel h2 {
+  margin-top: 18px;
+}
+.account-panel input {
+  max-width: 100%;
+}
+.account-panel button.primary {
+  width: 100%;
+  margin-top: 8px;
+}
+.account-panel .segmented button {
+  flex: 1;
+}
+.account-panel .action-row button {
+  font-size: 12px;
+}
+.local-mail {
+  border-top: 1px dashed var(--line);
+  margin-top: 24px;
+  padding-top: 18px;
+  font-size: 13px;
+}
+.local-mail a {
+  overflow-wrap: anywhere;
+}
+.local-mail p {
+  margin: 8px 0;
+}
+.online-pvp-cta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+}
+.online-pvp-cta > div {
+  flex: 1;
+}
+.online-pvp-cta p {
+  margin: 0;
+}
+.online-pvp-cta h2 {
+  margin-bottom: 8px;
+}
+.online-pvp-cta > .icon {
+  width: 40px;
+  height: 40px;
+  color: var(--gold);
+}
+.online-save-state {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.offline-return {
+  display: block;
+  padding: 12px 0;
+  font-size: 13px;
+}
+.online-shell .sidebar nav {
+  gap: 6px;
+}
+.online-shell .nav-item {
+  min-height: 48px;
+}
+.online-shell .sidebar-club {
+  padding: 22px 0 18px;
+  margin-bottom: 16px;
+}
+.online-shell .notice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.online-shell .notice button {
+  margin-left: auto;
+  font-size: 12px;
+}
+.online-shell .topbar .text-button {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.pvp-room-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 20px;
+  flex-wrap: wrap;
+  border: 1px dashed var(--line);
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+.pvp-room-bar b {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin-left: 8px;
+}
+.pvp-versus {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  text-align: center;
+  margin: 24px 0;
+}
+.pvp-versus .club-badge {
+  display: block;
+  width: 80px;
+  height: 94px;
+  margin: 0 auto 12px;
+}
+.pvp-versus small {
+  display: block;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+.pvp-lobby > .action-row {
+  justify-content: center;
+}
+.pvp-lobby > p {
+  text-align: center;
+  color: var(--text-muted);
+  max-width: 640px;
+  margin: 0 auto;
+}
+.pvp-history {
+  display: grid;
+  gap: 10px;
+}
+.pvp-history button {
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+  gap: 20px;
+}
+.pvp-history small {
+  display: block;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+.online-connection {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+.online-shell .result-box .reward-metrics {
+  flex-wrap: wrap;
+}
+@media (max-width: 950px) {
+  .online-account-layout {
+    grid-template-columns: 1fr;
+  }
+  .online-intro {
+    padding: 0;
+  }
+  .online-intro .campus-art {
+    display: none;
+  }
+  .online-intro h1 {
+    font-size: 32px;
+  }
+  .account-panel {
+    max-width: none;
+  }
+  .online-save-state {
+    display: none;
+  }
+  .online-shell .topbar {
+    gap: 8px;
+  }
+  .online-shell .topbar > .resources {
+    gap: 8px;
+  }
+  .online-shell .topbar .wallet {
+    padding: 0 6px;
+  }
+  .online-pvp-cta {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 700px) {
+  .online-shell .sidebar nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2px;
+  }
+  .online-shell .sidebar .nav-item {
+    font-size: 10px;
+    min-width: 0;
+    min-height: 58px;
+    padding: 4px 2px;
+  }
+  .online-shell .sidebar-club {
+    display: none;
+  }
+  .online-shell .sidebar nav {
+    margin-top: 0;
+  }
+  .online-shell .topbar > div:first-child {
+    max-width: 105px;
+  }
+  .online-shell .resources > button {
+    font-size: 11px;
+    padding: 8px;
+  }
+  .online-shell .resources .wallet {
+    font-size: 12px;
+  }
+  .online-shell .resources > .text-button {
+    font-size: 10px;
+    padding: 0;
+    min-width: 0;
+  }
+  .online-shell .topbar strong {
+    font-size: 13px;
+  }
+  .online-shell .topbar .eyebrow {
+    font-size: 9px;
+    max-width: 100px;
+  }
+  .online-entry {
+    font-size: 10px;
+    padding: 6px;
+    min-height: 38px;
+  }
+  .online-account-layout {
+    gap: 20px;
+  }
+  .online-intro h1 {
+    font-size: 30px;
+  }
+  .account-panel {
+    padding: 18px;
+  }
+  .online-pvp-cta {
+    padding: 16px;
+    gap: 12px;
+  }
+  .online-pvp-cta > div {
+    flex-basis: 75%;
+  }
+  .online-pvp-cta p {
+    font-size: 13px;
+  }
+  .online-pvp-cta > .primary {
+    width: 100%;
+  }
+  .pvp-versus {
+    gap: 12px;
+  }
+  .pvp-versus h2 {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+  }
+  .pvp-room-bar {
+    gap: 10px;
+  }
+  .pvp-room-bar b {
+    font-size: 16px;
+  }
+  .pvp-room-bar > .muted {
+    font-size: 12px;
+  }
+  .pvp-history button {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .pvp-history button > span:last-child {
+    font-size: 10px;
+  }
+  .pvp-history small {
+    font-size: 10px;
+  }
+  .online-shell .notice {
+    font-size: 13px;
+  }
+  .online-shell .notice button {
+    margin: 0;
+  }
+}
+@media (max-width: 700px) {
+  .app-shell:not(.online-shell) .topbar > div:first-child {
+    display: none;
+  }
+  .app-shell:not(.online-shell) .topbar > .resources {
+    flex: 1;
+    justify-content: space-between;
+  }
+  .app-shell:not(.online-shell) .online-entry {
+    font-size: 11px;
+  }
+  .app-shell:not(.online-shell) .topbar .training-resource {
+    display: none;
+  }
+}

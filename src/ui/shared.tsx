@@ -46,6 +46,7 @@ export function TacticsEditor({
         Tấn công
         <select
           disabled={disabled}
+          aria-label="Tấn công"
           value={value.attack}
           onChange={(e) =>
             onChange({ ...value, attack: e.target.value as Tactics["attack"] })
@@ -62,6 +63,7 @@ export function TacticsEditor({
         Phòng ngự
         <select
           disabled={disabled}
+          aria-label="Phòng ngự"
           value={value.defense}
           onChange={(e) =>
             onChange({
@@ -81,6 +83,7 @@ export function TacticsEditor({
         Chủ động
         <select
           disabled={disabled}
+          aria-label="Chủ động"
           value={value.mentality}
           onChange={(e) =>
             onChange({

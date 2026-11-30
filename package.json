@@ -1,13 +1,13 @@
 {
   "name": "cau-truong-ruc-lua",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=18.19"
+    "node": ">=22.12"
   },
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
+    "dev": "tsx tools/dev.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "build": "tsc --noEmit && vite build",
@@ -18,21 +18,31 @@
     "validate": "tsx tools/validate.ts",
     "progression": "tsx tools/progression.ts",
     "report": "tsx tools/report.ts",
-    "content": "tsx tools/content.ts"
+    "content": "tsx tools/content.ts",
+    "dev:solo": "vite --host 127.0.0.1",
+    "server": "tsx server/main.ts",
+    "db:up": "tsx tools/db-up.ts",
+    "online:load": "tsx tools/online-load.ts",
+    "test:solo": "vitest run --exclude tests/online.test.ts",
+    "online:restart": "tsx tools/online-restart.ts"
   },
   "dependencies": {
+    "nodemailer": "10.6.2",
+    "pg": "8.23.1",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
   "devDependencies": {
     "@playwright/test": "1.56.1",
     "@types/node": "22.10.2",
+    "@types/nodemailer": "8.0.2",
+    "@types/pg": "8.23.1",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
     "fake-indexeddb": "6.2.4",
     "tsx": "4.20.6",
     "typescript": "5.7.3",
     "vite": "6.4.6",
-    "vitest": "3.2.7"
+    "vitest": "5.1.2"
   }
 }

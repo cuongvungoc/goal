@@ -1,0 +1,126 @@
+{
+  "applicationVersion": "0.5.0",
+  "date": "2026-11-30",
+  "branch": "feature/accounts-pvp",
+  "baseCommit": "cb35e521a4c96750cd315aadaaaf280b02036325",
+  "node": "22.23.5",
+  "postgres": "17 (local Docker, pinned digest in compose.yaml)",
+  "gameplayCoreChanged": false,
+  "deployed": false,
+  "checks": [
+    {
+      "command": "npm run typecheck",
+      "result": "pass"
+    },
+    {
+      "command": "npm test",
+      "result": "pass",
+      "tests": 57,
+      "files": 7,
+      "onlineTests": 14
+    },
+    {
+      "command": "npm run test:solo",
+      "result": "pass",
+      "tests": 43,
+      "files": 6
+    },
+    {
+      "command": "npm run validate",
+      "result": "pass",
+      "templates": 500,
+      "legacyTemplates": 60,
+      "campaignOpponents": 20,
+      "leagueNpcs": 21
+    },
+    {
+      "command": "npm run build",
+      "result": "pass",
+      "modules": 74,
+      "assetsKb": {
+        "mainJs": 480.91,
+        "onlineJs": 24.89,
+        "css": 85.89
+      }
+    },
+    {
+      "command": "npm run test:e2e",
+      "result": "pass",
+      "tests": 14,
+      "browser": "Chromium",
+      "durationMinutes": 2.7,
+      "coverage": [
+        "12 existing singleplayer flows",
+        "Account, verification, server purchase/training, rewarded NPC match, reload, second device and reset revocation",
+        "Two browser contexts, real PvP clock, disconnect/reconnect, private halftime plans, substitution, mobile, canonical replay and unchanged career"
+      ]
+    },
+    {
+      "command": "npm run online:load",
+      "result": "pass",
+      "report": "online-load.json",
+      "note": "10 rooms / 20 clients; accelerated 50ms clock; local single-process only"
+    },
+    {
+      "command": "npm run online:restart",
+      "result": "pass",
+      "report": "online-restart.json",
+      "note": "Two separate API processes, PostgreSQL persistence, real 750ms clock"
+    },
+    {
+      "command": "npm audit",
+      "result": "pass",
+      "vulnerabilities": 0
+    },
+    {
+      "command": "npm audit --omit=dev",
+      "result": "pass",
+      "vulnerabilities": 0
+    },
+    {
+      "command": "npm run db:up",
+      "result": "pass",
+      "note": "Existing Docker container started and readiness checked without Compose plugin"
+    },
+    {
+      "command": "npm ls --depth=0",
+      "result": "pass"
+    },
+    {
+      "command": "Local built static + API smoke on port 3134",
+      "result": "pass",
+      "note": "HTML, built JavaScript asset, health and me API; temporary API stopped"
+    },
+    {
+      "command": "git diff --exit-code cb35e52 -- src/domain src/engine src/application src/storage src/content",
+      "result": "pass"
+    },
+    {
+      "command": "git diff --check",
+      "result": "pass"
+    },
+    {
+      "command": "npm run test:e2e -- tests/e2e/online.spec.ts",
+      "result": "pass",
+      "tests": 2,
+      "durationMinutes": 1.6,
+      "note": "Rerun with pageerror and console.error assertions on all online pages; deliberate net::ERR_INTERNET_DISCONNECTED excluded. Final PvP return-button wording adjusted afterward and production build rerun."
+    }
+  ],
+  "historicalBulkRerun": false,
+  "historicalReportsRetained": [
+    "balance.json",
+    "career.json",
+    "progression.json"
+  ],
+  "limitations": [
+    "No production deployment or capacity claim",
+    "SMTP provider untested; real TCP SMTP tested on localhost",
+    "Local development mailbox does not establish real email ownership",
+    "No rank, matchmaking, friends or chat",
+    "Single advisory gameplay lock; multiple simultaneous API processes and database failover untested",
+    "No auth retention cleanup or account deletion UI yet",
+    "Safari/Firefox and user playtests outstanding",
+    "No offline app-shell cache"
+  ]
+}

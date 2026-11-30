@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30T10:35:06.226Z",
+  "node": "v22.23.5",
+  "rooms": 10,
+  "players": 20,
+  "ticks": 90,
+  "totalSimulatedTicks": 900,
+  "tickMs": 50,
+  "halftimeMs": 3000,
+  "setupMs": 3947,
+  "runMs": 5518,
+  "httpRequests": 810,
+  "httpP50Ms": 44.38,
+  "httpP95Ms": 97.05,
+  "sseSnapshots": 220,
+  "historyRecords": 20,
+  "failures": 0,
+  "careerUnchanged": true,
+  "bothSidesIdentical": true,
+  "scope": "Single API process + local PostgreSQL Docker, accelerated clock 50ms; not a production capacity claim."
+}

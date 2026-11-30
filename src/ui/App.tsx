@@ -541,6 +541,9 @@ export default function App() {
                 </span>
               </>
             )}
+            <a className="online-entry" href="#online" aria-label="Online · Tài khoản">
+              Online · Tài khoản
+            </a>
             <button className="save-status" onClick={() => navigate("saves")}>
               <Icon name="save" />
               <span>

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30T10:38:43.390Z",
+  "node": "v22.23.5",
+  "processRestarts": 1,
+  "tickBeforeStop": 4,
+  "tickAfterRestart": 8,
+  "sameMatch": true,
+  "sameSeed": true,
+  "sameInitialSnapshot": true,
+  "eventPrefixPreserved": true,
+  "sessionsSurvived": true,
+  "scope": "Two separate Node API processes; same isolated PostgreSQL schema; real 750ms clock. Halftime/deadline recovery covered separately in integration tests."
+}

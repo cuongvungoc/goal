@@ -38,6 +38,7 @@ export function MatchView({
   settlement,
   onLeave,
   readonly = false,
+  external,
 }: {
   session: MatchSession;
   send: (c: Command) => Promise<void>;
@@ -47,6 +48,7 @@ export function MatchView({
   settlement?: { walletDelta: number; xpDelta: number };
   onLeave: () => void;
   readonly?: boolean;
+  external?: { pvp: boolean; submitted?: boolean; plan?: HalfPlan };
 }) {
   const [audioEnabled, setAudioEnabled] = useState(false),
     [audioError, setAudioError] = useState(""),
@@ -73,10 +75,29 @@ export function MatchView({
     }
   }, [session.state, session.matchId]);
   useEffect(() => {
-    if (!playing || busy || readonly || session.state !== "STARTED") return;
+    if (
+      external?.pvp ||
+      !playing ||
+      busy ||
+      readonly ||
+      session.state !== "STARTED"
+    )
+      return;
     const timer = setTimeout(() => void send({ type: "TICK" }), 750 / speed);
     return () => clearTimeout(timer);
-  }, [playing, busy, readonly, session.tick, session.state, speed, send]);
+  }, [
+    playing,
+    busy,
+    readonly,
+    session.tick,
+    session.state,
+    speed,
+    send,
+    external?.pvp,
+  ]);
+  useEffect(() => {
+    if (external?.submitted && external.plan) setPlan(external.plan);
+  }, [external?.submitted, external?.plan]);
   useEffect(() => {
     if (!lastGoal || seenGoal.current === lastGoal.eventId) return;
     seenGoal.current = lastGoal.eventId;
@@ -214,7 +235,11 @@ export function MatchView({
           </h1>
         </div>
         <span className="match-clock">
-          <span className={!done && !isHalf && playing ? "status-dot" : ""} />
+          <span
+            className={
+              !done && !isHalf && (external?.pvp || playing) ? "status-dot" : ""
+            }
+          />
           {isHalf
             ? "Giờ nghỉ"
             : done
@@ -240,7 +265,7 @@ export function MatchView({
               ? outcome
               : isHalf
                 ? "HẾT HIỆP 1"
-                : playing
+                : external?.pvp || playing
                   ? "ĐANG THI ĐẤU"
                   : "SẴN SÀNG KHI BẠN MUỐN"}
           </span>
@@ -394,7 +419,12 @@ export function MatchView({
                     void send({ type: "RESUME", plan });
                   }}
                 >
-                  Xác nhận & bắt đầu hiệp 2 <Icon name="arrow" />
+                  {external?.pvp
+                    ? external.submitted
+                      ? "Đã gửi — chờ đối thủ"
+                      : "Xác nhận kế hoạch PvP"
+                    : "Xác nhận & bắt đầu hiệp 2"}{" "}
+                  <Icon name="arrow" />
                 </button>
               </div>
             </div>
@@ -471,7 +501,7 @@ export function MatchView({
             </>
           ) : session.type === "friendly" ? (
             <button className="primary" onClick={onLeave}>
-              Về CLB <Icon name="arrow" />
+              {external?.pvp ? "Về sảnh PvP" : "Về CLB"} <Icon name="arrow" />
             </button>
           ) : (
             <button
@@ -531,7 +561,7 @@ export function MatchView({
               )}
             </div>
           </div>
-          {!done && !isHalf && (
+          {!external?.pvp && !done && !isHalf && (
             <div className="match-controls" aria-label="Điều khiển trận đấu">
               <button
                 className="primary"
@@ -565,7 +595,7 @@ export function MatchView({
               </button>
             </div>
           )}
-          {isHalf && (
+          {isHalf && !external?.pvp && (
             <div className="segmented" aria-label="Tốc độ trận">
               {[1, 2, 4].map((s) => (
                 <button
@@ -726,14 +756,16 @@ export function MatchView({
           )}
         </section>
       </div>
-      <details>
-        <summary>Thông tin bản mô phỏng</summary>
-        <p>
-          Seed {session.seed} · RNG {session.rngState} · Engine{" "}
-          {session.versions.engine} · Balance {session.versions.balance} ·
-          Content {session.versions.content}
-        </p>
-      </details>
+      {!external && (
+        <details>
+          <summary>Thông tin bản mô phỏng</summary>
+          <p>
+            Seed {session.seed} · RNG {session.rngState} · Engine{" "}
+            {session.versions.engine} · Balance {session.versions.balance} ·
+            Content {session.versions.content}
+          </p>
+        </details>
+      )}
     </div>
   );
 }

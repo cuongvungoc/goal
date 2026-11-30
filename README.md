@@ -1,30 +1,47 @@
 # Cầu Trường · Football Club Manager
 
-Webgame quản lý bóng đá chơi đơn, giao diện tiếng Việt, dựa trên `docs/Thiet_ke_game_quan_ly_bong_da_v1.docx`. Có vòng chơi tạo CLB → xếp đội → tuyển/tập → thi đấu → nhận thưởng → lưu → tiếp tục; không cần tài khoản, API key hay backend gameplay. Không deploy hoặc công khai.
+Webgame quản lý bóng đá, giao diện tiếng Việt, dựa trên `docs/Thiet_ke_game_quan_ly_bong_da_v1.docx`. Có vòng chơi tạo CLB → xếp đội → tuyển/tập → thi đấu → nhận thưởng → lưu → tiếp tục; chế độ chơi đơn không cần tài khoản hoặc backend. Bản online có tài khoản, CLB lưu trên PostgreSQL và giao hữu PvP do máy chủ mô phỏng. Không deploy hoặc công khai.
 
-Bản phát triển **0.4.0 — phương án B, Bóng đá hoạt hình**: nền kem/xanh sân cỏ, khuôn viên CLB, trợ lý và nhân vật ghép lớp có ngoại hình cố định; sân trận 2D minh họa chuyền/sút/cứu thua/ăn mừng từ event thật. Đội hình, tuyển dụng, tập luyện, chiến dịch và sau trận dùng cùng bộ hình ảnh. Giữ **500 cầu thủ thật**, OVR, chỉ số game và tương thích bản lưu cũ. Chân dung là minh họa, không mô phỏng chính xác người thật. Tình trạng nghiệm thu và giới hạn xem [IMPLEMENTATION_STATUS](docs/IMPLEMENTATION_STATUS.md).
+Bản phát triển **0.5.0 — tài khoản và PvP, trên UI B hoạt hình**: nền kem/xanh sân cỏ, khuôn viên CLB, trợ lý và nhân vật ghép lớp có ngoại hình cố định; sân trận 2D minh họa chuyền/sút/cứu thua/ăn mừng từ event thật. Đội hình, tuyển dụng, tập luyện, chiến dịch và sau trận dùng cùng bộ hình ảnh. Giữ **500 cầu thủ thật**, OVR, chỉ số game và tương thích bản lưu cũ. Chân dung là minh họa, không mô phỏng chính xác người thật. Tình trạng nghiệm thu và giới hạn xem [IMPLEMENTATION_STATUS](docs/IMPLEMENTATION_STATUS.md).
 
 Phương án A đã commit ở nhánh `feature/ui-a-night-stadium` (`830c1cf`). Phương án B ở `feature/ui-b-cartoon`, được tạo trực tiếp từ `master` tại `f9f9607`. Master giữ nguyên. [Thiết kế và kiểm chứng B](docs/UI_REDESIGN.md).
 
 ## Chạy trên máy
 
-Yêu cầu Node.js **18.19 trở lên**, npm 9+, trình duyệt hiện đại có IndexedDB (đã kiểm tra Chromium bằng Playwright). Khuyến nghị Node LTS còn được bảo trì cho sử dụng lâu dài. Không mở trực tiếp `index.html` qua `file://`.
+Yêu cầu Node.js **22.12 trở lên** (đã kiểm tra **22.23.5**, xem `.nvmrc`), npm và trình duyệt hiện đại có IndexedDB. Bản online và integration test cần PostgreSQL 17; `npm run db:up` cần Docker daemon, không cần Docker Compose plugin. Node 18 không còn được hỗ trợ bởi bộ công cụ hiện tại. Nếu dùng nvm: chạy `nvm install` rồi `nvm use` theo `.nvmrc`. Không mở trực tiếp `index.html` qua `file://`.
 
 ```sh
 npm ci
+npm run db:up
 npm run dev
 ```
 
-Mở **http://127.0.0.1:5173/**. Server chỉ bind localhost. Nếu Vite báo cổng khác vì 5173 đang được sử dụng, mở đúng địa chỉ trong terminal. Bản lưu gắn với origin, nên đổi host/cổng sẽ thấy kho lưu khác.
+Mở **http://127.0.0.1:5173/**; bấm **Online · Tài khoản**, hoặc vào **http://127.0.0.1:5173/#online**. Dev chạy Vite 5173 và API 3131, chỉ bind localhost. Giữ cổng 5173 trống để khớp APP_ORIGIN. Nếu đổi cổng phải đổi APP_ORIGIN và cấu hình Vite tương ứng. Bản lưu gắn với origin, nên đổi host/cổng sẽ thấy kho lưu khác.
+
+Chỉ chơi đơn, không cần PostgreSQL: `npm run dev:solo`.
+
+### Thử tài khoản và PvP
+
+1. Tạo tài khoản với mật khẩu ít nhất 10 ký tự. Trong chế độ local mặc định, bấm **Mở thư thử nghiệm** → **Xác nhận email** → xác nhận, rồi tạo CLB online.
+2. Mở cửa sổ ẩn danh hoặc trình duyệt khác, tạo tài khoản thứ hai và CLB khác.
+3. Vào **PvP**, tạo phòng, gửi mã cho tài khoản thứ hai nhập. Cả hai bấm sẵn sàng để bắt đầu.
+4. Máy chủ chạy 90 tick, mỗi tick 750 ms. Nghỉ sau tick 45; mỗi HLV có tối đa 60 giây gửi kế hoạch riêng, tối đa 3 thay người. Cả hai gửi thì tiếp tục ngay; hết giờ dùng kế hoạch đã gửi hoặc giữ nguyên đội. Đóng tab/mất mạng không dừng trận.
+5. Mở lại Online để vào trận đang dở; kết thúc có lịch sử và tải replay. Giao hữu PvP không cấp tiền/XP, không hao thể lực career. Chiến dịch và giải NPC online vẫn phát triển CLB qua máy chủ.
+
+CLB online tách khỏi ba ô IndexedDB chơi đơn, không nhận JSON career chỉnh sửa từ máy. PostgreSQL giữ trong volume `goal_online_pg`; đóng dev server hoặc `docker stop goal-online-postgres` không xóa dữ liệu. Sao lưu bằng công cụ PostgreSQL; không xóa volume nếu muốn giữ tài khoản.
+
+Mặc định dùng xác thực email/mật khẩu tự quản, không cần Supabase/API key. Hộp thư thử nghiệm chỉ dùng local, **không chứng minh sở hữu email thực**. Muốn gửi email thật, sao chép `.env.example` thành `.env`, đặt MAIL_MODE=smtp, SMTP_URL và MAIL_FROM. Đã kiểm tra SMTP qua máy chủ thử nghiệm localhost; chưa kiểm tra nhà cung cấp email bên ngoài. Xem [kiến trúc và vận hành online](docs/ONLINE.md).
 
 ```sh
 npm run build
-npm run preview
+npm run preview   # xem bản tĩnh chơi đơn; không proxy API online
 ```
+
+Để thử gói build cùng API tại localhost: `APP_ORIGIN=http://127.0.0.1:3131 npm run server`, mở http://127.0.0.1:3131/#online. Khi chuyển origin, các link email mới lấy origin mới. Chưa deploy. Cấu hình production bắt buộc HTTPS/SMTP và cookie Secure, cần reverse proxy và hạ tầng do người vận hành chuẩn bị.
 
 Preview thường ở **http://127.0.0.1:4173/**; đây là origin khác với dev. Xuất/nhập JSON để chuyển career. `dist/` là gói production tĩnh. Chưa có service worker/cache: không cam kết mở lại trang mới khi mất mạng.
 
-## Cách chơi
+## Cách chơi đơn
 
 1. Thành lập CLB với 40.000 tiền, 16 cầu thủ, 3 lượt tập. Bấm trạng thái lưu trên thanh trên để mở **Quản lý bản lưu** và chọn một trong ba ô.
 2. Có 4 nhóm chính: **CLB**, **Đội bóng**, **Tuyển dụng**, **Thi đấu**. Tab phụ dẫn tới đội hình/huấn luyện hoặc chiến dịch/giải/trận đang dở. Trên điện thoại, 4 nhóm nằm ở thanh dưới.
@@ -37,7 +54,7 @@ Preview thường ở **http://127.0.0.1:4173/**; đây là origin khác với d
 9. Fulltime: **Nhận thưởng & tiếp tục** ghi thưởng và tiến trình. Chỉ hiển thị “Đã nhận thưởng & lưu” sau khi ghi thành công. Reload ở fulltime tự thử quyết toán; receipt theo matchId ngăn thưởng lặp. Kết thúc 14 vòng nhận thưởng mùa một lần; chủ động bắt đầu mùa mới. Top 3 mở mức giải tiếp theo, đến tối đa mức 3.
 10. Dải hướng dẫn hiện theo màn đang chơi. Có thể bỏ qua và mở lại bằng nút **?** mà không xóa bước đã làm. Trong trận, mở **Tùy chọn theo dõi** để giảm chuyển động hoặc bật âm thanh; **Chỉ nhật ký** thay sân bằng nội dung chữ.
 
-Không có thẻ, chấn thương, việt vị, phạt góc, bù giờ, PvP hay điều khiển trực tiếp cầu thủ. Tỷ số đến từ cơ hội và GOAL, không từ OVR hoặc animation. Âm thanh tổng hợp ngắn mặc định tắt, có nút bật/tắt trong trận; có giảm chuyển động và chỉ đọc nhật ký.
+Không có thẻ, chấn thương, việt vị, phạt góc, bù giờ hoặc điều khiển trực tiếp cầu thủ. PvP hiện là giao hữu qua mã phòng; chưa có xếp hạng hoặc ghép trận tự động. Tỷ số đến từ cơ hội và GOAL, không từ OVR hoặc animation. Âm thanh tổng hợp ngắn mặc định tắt, có nút bật/tắt trong trận; có giảm chuyển động và chỉ đọc nhật ký.
 
 ## Lưu và xử lý lỗi
 
@@ -56,7 +73,10 @@ Không có thẻ, chấn thương, việt vị, phạt góc, bù giờ, PvP hay 
 ```sh
 npm run validate       # toàn bộ content, cấu hình, đội NPC và career đầu
 npm run typecheck
-npm test               # Vitest domain, engine, giao dịch fake-indexeddb
+npm test               # 57 test; cần PostgreSQL, dùng schema tạm rồi dọn
+npm run test:solo      # 43 test chơi đơn, không cần PostgreSQL
+npm run online:load    # 10 phòng / 20 client, đồng hồ tăng tốc, báo cáo JSON
+npm run online:restart # dừng và khởi động lại process API thật, kiểm tra phục hồi
 npx playwright install chromium
 npm run test:e2e        # browser thật; tự mở/reuse localhost:5173
 npm run balance        # 10.000 seed/kịch bản × 2 bên; vài phút CPU
@@ -66,15 +86,16 @@ npm run progression    # tối đa 500 trận, kiểm tra mở mức giải cu�
 npm run build
 ```
 
-Linux có thể cần `npx playwright install-deps chromium` nếu máy thiếu thư viện trình duyệt; xem lỗi cụ thể trước khi cài. Không cần backend cho các test. `BALANCE_SEEDS=100 npm run balance` chạy nhanh để debug, **không đạt tiêu chí nghiệm thu 10.000** và sẽ thay file báo cáo; chạy lại lệnh mặc định trước khi dùng báo cáo nghiệm thu.
+Linux có thể cần `npx playwright install-deps chromium` nếu máy thiếu thư viện trình duyệt; xem lỗi cụ thể trước khi cài. Các test online cần PostgreSQL đang chạy; E2E dùng API do `npm run dev` mở. Test đơn vị và công cụ online tạo schema riêng, không xóa dữ liệu dev. E2E tạo tài khoản thử trong database dev; không trỏ vào database sản phẩm. `BALANCE_SEEDS=100 npm run balance` chạy nhanh để debug, **không đạt tiêu chí nghiệm thu 10.000** và sẽ thay file báo cáo; chạy lại lệnh mặc định trước khi dùng báo cáo nghiệm thu.
 
 Kết quả thực lưu trong [docs/reports](docs/reports), với seed/version/snapshot. [Báo cáo cân bằng](docs/BALANCE_REPORT.md) giải thích CI ghép cặp và giới hạn. Screenshot desktop/mobile nằm trong reports; Playwright trace/report được tạo khi chạy và không đưa vào mã nguồn.
 
-`npm audit --omit=dev` đã chạy không có advisory runtime. Trên Node 18, nhánh Vitest 3 còn advisory ở dev dependencies `tinypool` và `@vitest/mocker`; bản sửa hiện có đòi Node 20+. Không chạy Vitest UI server hoặc mở cổng tool ra mạng. Đây là hạn chế công cụ cần xử lý khi nâng môi trường, không phải tuyên bố đã sạch toàn bộ `npm audit`.
+`npm audit` và `npm audit --omit=dev` đã chạy với lockfile 0.5.0: 0 advisory tại thời điểm kiểm tra. Nâng Node 22 và Vitest 5 để dùng bản vá; không dùng kết quả này như cam kết an toàn lâu dài.
 
 ## Tài liệu
 
 - [Giao diện B 0.4 và kiểm chứng](docs/UI_REDESIGN.md)
+- [Tài khoản, PvP và vận hành server](docs/ONLINE.md)
 - [Kiến trúc](docs/ARCHITECTURE.md)
 - [Schema và phục hồi](docs/SAVE_SCHEMA.md)
 - [Thêm cầu thủ/màn](docs/CONTENT_GUIDE.md)

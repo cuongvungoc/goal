@@ -46,3 +46,12 @@ Pool thị trường mới chỉ gồm 500 template thật; đợt cũ có thể
 Giữ nguyên schema 1 và mọi version mô phỏng/content. Lobby trước trận, bản xem trước đội hình, kế hoạch giờ nghỉ chưa xác nhận và bộ lọc không ghi vào career. Tốc độ và giảm chuyển động được giữ trong sessionStorage của tab. Mua/bán/khôi phục chỉ gọi service sau xác nhận; cách ghi nguyên tử và checkpoint không đổi. Bản lưu đang dở mở với diễn biến tạm dừng để người chơi chọn khi nào tiếp tục; không chạy lại seed hoặc log.
 
 Ngoại hình hoạt hình được suy từ templateId trong UI khi render, không thêm avatar/skin/tóc vào save. Đổi/giảm chuyển động hoặc chế độ chỉ nhật ký không ghi gameplay.
+
+
+## Online 0.5 — kho PostgreSQL riêng
+
+Không đổi IndexedDB schema 1. Không lưu mật khẩu/session vào save chơi đơn, không nhập career client sang online. PostgreSQL giữ online_schema version1, user/session/token/mail, club career JSONB + revision, command UUID/fingerprint, room payload/snapshot/log/deadline, unique seat và history. [Database DDL](../server/database.ts), [chi tiết](ONLINE.md).
+
+Ghi game dùng transaction + advisory lock. Fulltime PvP ghi room COMPLETED, hai history rows và xóa seats cùng transaction; lỗi bất kỳ rollback mọi phần, retry không sinh lịch sử trùng. Snapshot/seed lưu trước kickoff; mỗi tick giữ RNG/log/nextTickAt. API restart tiếp tục từ record đã commit. Không có import online career, checkpoint UI hoặc checksum giả dùng để chống gian lận; quyền và validation thuộc máy chủ. Backup/restore server cần công cụ PostgreSQL, chưa có giao diện quản trị. Migration từ chối version khác1; chưa có phiên schema online cũ để migrate.
+
+Replay PvP tải JSON format goal-pvp-replay/version1 chứa session canonical, độc lập envelope import career. UI online xem lại từ phòng/lịch sử, không quyết toán lại hoặc ghi dữ liệu vào IndexedDB.
