@@ -1,0 +1,108 @@
+{
+  "applicationVersion": "0.4.0",
+  "direction": "B - cartoon football",
+  "date": "2026-11-30",
+  "baseBranch": "master",
+  "baseCommit": "f9f96079931418a0dc63d4c53cf9463ba12a7c37",
+  "preservedOptionA": {
+    "branch": "feature/ui-a-night-stadium",
+    "commit": "830c1cf"
+  },
+  "coreChanged": false,
+  "dependenciesAdded": false,
+  "checks": [
+    {
+      "command": "npm run typecheck",
+      "result": "pass"
+    },
+    {
+      "command": "npm test",
+      "result": "pass",
+      "tests": 43,
+      "files": 6
+    },
+    {
+      "command": "npm run validate",
+      "result": "pass",
+      "templates": 500,
+      "legacyTemplates": 60,
+      "campaign": 20,
+      "leagueNpcs": 21
+    },
+    {
+      "command": "npm run test:e2e",
+      "result": "pass",
+      "browser": "Chromium",
+      "tests": 12
+    },
+    {
+      "command": "npm run test:e2e -- --grep 'hoạt hình|giảm chuyển động|xem trước, gán'",
+      "result": "pass",
+      "tests": 3,
+      "note": "Rerun affected flows after final heading focus and screenshot capture changes."
+    },
+    {
+      "command": "npm run build",
+      "result": "pass",
+      "modules": 68,
+      "assets": [
+        {
+          "file": "index-PK-9qB4r.css",
+          "bytes": 81297,
+          "gzipBytes": 16052
+        },
+        {
+          "file": "index-diYXloVR.js",
+          "bytes": 478534,
+          "gzipBytes": 124165
+        }
+      ]
+    },
+    {
+      "command": "git diff --check",
+      "result": "pass"
+    }
+  ],
+  "screenSizes": [
+    [
+      1440,
+      1000
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1280,
+      900
+    ],
+    [
+      768,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "historicalReportsRetained": [
+    "balance.json",
+    "career.json",
+    "progression.json"
+  ],
+  "historicalBulkRerun": false,
+  "limitations": [
+    "No user playtest",
+    "Safari and Firefox untested",
+    "No offline app-shell cache",
+    "Layered illustrative portraits, not real-world likenesses"
+  ]
+}

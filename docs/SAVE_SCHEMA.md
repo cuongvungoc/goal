@@ -31,7 +31,7 @@ Không chỉnh JSON để vượt validator khi save bị lỗi. Dùng bản xu�
 
 `SaveDatabase.commit` có hook test `failAfterPut` để chứng minh abort rollback toàn bộ aggregate. Test quota mô phỏng DOMException tại IDB put; không cần làm đầy ổ đĩa người dùng.
 
-Chế độ **Đọc replay JSON** tách khỏi import: đọc schema 1 và checksum/log hợp lệ, hiển thị cả engine cũ theo văn bản. Không cần template cũ để hiển thị actorId; không ghi career hoặc settlement.
+Chế độ **Xem lại trận từ tệp JSON** tách khỏi import: đọc schema 1 và checksum/log hợp lệ, hiển thị cả engine cũ theo văn bản. Không cần template cũ để hiển thị actorId; không ghi career hoặc settlement.
 
 Khi BEGIN trận league, seed cho cả bốn fixture của vòng được ghi cùng snapshot trước tick đầu. Trận NPC lấy seed đã lưu; công thức suy ra từ seed vòng và fixtureIndex được giữ như fallback tương thích field tùy chọn.
 
@@ -40,3 +40,9 @@ Khi BEGIN trận league, seed cho cả bốn fixture của vòng được ghi c�
 Schema vẫn là 1; không thêm field OVR vào save. OVR suy ra từ attrs hiện tại và config có version. Giữ 60 template ID cũ bất biến để career, market và trận đang dở của bản 0.1 vẫn có cap/vị trí/giá cũ. Không viết lại record khi đọc. Snapshot content 1.0.1 chỉ được chạy với engine/balance/PRNG đã hỗ trợ và roster ID cũ; snapshot mới mang content 2.0.0. Phiên bản không biết bị từ chối. Không có migration schema giả hoặc xóa save.
 
 Pool thị trường mới chỉ gồm 500 template thật; đợt cũ có thể tiếp tục đến mốc làm mới bình thường. Mùa đang chơi giữ NPC cũ; mùa mới tạo NPC mới. Fixture test tương thích được tạo từ commit đầu `afad88b`, kiểm tra hash giờ nghỉ/kết thúc/quyết toán và rollback import.
+
+## UI B 0.4.0
+
+Giữ nguyên schema 1 và mọi version mô phỏng/content. Lobby trước trận, bản xem trước đội hình, kế hoạch giờ nghỉ chưa xác nhận và bộ lọc không ghi vào career. Tốc độ và giảm chuyển động được giữ trong sessionStorage của tab. Mua/bán/khôi phục chỉ gọi service sau xác nhận; cách ghi nguyên tử và checkpoint không đổi. Bản lưu đang dở mở với diễn biến tạm dừng để người chơi chọn khi nào tiếp tục; không chạy lại seed hoặc log.
+
+Ngoại hình hoạt hình được suy từ templateId trong UI khi render, không thêm avatar/skin/tóc vào save. Đổi/giảm chuyển động hoặc chế độ chỉ nhật ký không ghi gameplay.
