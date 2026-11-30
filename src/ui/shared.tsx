@@ -1,20 +1,301 @@
-import { useState } from 'react';
-import { overall, effectiveOverall } from '../domain/overall';
-import { CONFIG, FORMATIONS, LABELS, MENTALITY } from '../content/config';
-import { TEMPLATE_BY_ID } from '../content/players';
-import { ATTRS, type Player, type Tactics, type Team } from '../domain/types';
-import { teamRatings } from '../domain/team';
-export const money=(n:number)=>n.toLocaleString('vi-VN');
-export function Rating({team}:{team:Team}){const r=teamRatings(team);return <div className="rating"><span>Công <b>{r.attack.toFixed(1)}</b></span><span>Thủ <b>{r.defense.toFixed(1)}</b></span><span>Thể lực <b>{Math.round(team.roster.filter(p=>team.lineup.includes(p.playerId)).reduce((s,p)=>s+p.stamina,0)/11)}%</b></span></div>;}
-export function TacticsEditor({value,onChange,disabled=false}:{value:Tactics;onChange:(t:Tactics)=>void;disabled?:boolean}){
- return <div className="tactics"><label>Tấn công<select disabled={disabled} value={value.attack} onChange={e=>onChange({...value,attack:e.target.value as Tactics['attack']})}>{Object.entries(LABELS.attack).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label><label>Phòng ngự<select disabled={disabled} value={value.defense} onChange={e=>onChange({...value,defense:e.target.value as Tactics['defense']})}>{Object.entries(LABELS.defense).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label><label>Chủ động<select disabled={disabled} value={value.mentality} onChange={e=>onChange({...value,mentality:e.target.value as Tactics['mentality']})}>{Object.entries(LABELS.mentality).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label><small>Đá đủ trận hao {MENTALITY[value.mentality].drain} thể lực. Hai cánh có 55% cú đánh đầu; kiểm soát 15%; trực diện 20%. Mức chủ động tác động nhịp của cả hai đội.</small></div>;
+import { Icon, Shirt } from "./Icon";
+import { useState } from "react";
+import { overall, effectiveOverall } from "../domain/overall";
+import { CONFIG, LABELS, MENTALITY, HEADER_RATE } from "../content/config";
+import { TEMPLATE_BY_ID } from "../content/players";
+import { ATTRS, type Player, type Tactics, type Team } from "../domain/types";
+import { teamRatings } from "../domain/team";
+export const money = (n: number) => n.toLocaleString("vi-VN");
+export function Rating({ team }: { team: Team }) {
+  const r = teamRatings(team);
+  return (
+    <div className="rating">
+      <span>
+        Công <b>{r.attack.toFixed(1)}</b>
+      </span>
+      <span>
+        Thủ <b>{r.defense.toFixed(1)}</b>
+      </span>
+      <span>
+        Thể lực{" "}
+        <b>
+          {Math.round(
+            team.roster
+              .filter((p) => team.lineup.includes(p.playerId))
+              .reduce((s, p) => s + p.stamina, 0) / 11,
+          )}
+          %
+        </b>
+      </span>
+    </div>
+  );
 }
-export function Profile({player,compare,onClose}:{player:Player;compare?:Player;onClose:()=>void}){
- const template=TEMPLATE_BY_ID[player.templateId],other=compare&&TEMPLATE_BY_ID[compare.templateId];
- return <div className="modal-backdrop" onClick={onClose}><section className="modal" role="dialog" aria-modal="true" aria-label="Hồ sơ cầu thủ" onClick={e=>e.stopPropagation()}><button className="close" onClick={onClose}>Đóng ✕</button><p className="eyebrow">HỒ SƠ CẦU THỦ · {template.positions.join(' / ')}</p><h2>{template.name} <span className="ovr-badge">OVR {overall(player)}</span></h2><p>OVR hiệu dụng tại {template.positions[0]}: <b>{effectiveOverall(player,template.positions[0])}</b> · tính theo thể lực hiện tại.</p>{template.provenance?<p className="muted">{template.provenance.country} · CLB trên nguồn: {template.provenance.sourceClub} · <a href={template.provenance.sourceUrl} target="_blank" rel="noreferrer">Nguồn danh tính UEFA</a> ({template.provenance.observedAt})</p>:<p className="muted">Cầu thủ giả lập được giữ từ bản lưu cũ.</p>}<p>{template.style} · Thể lực {Math.round(player.stamina)}% · {player.trainingPoints} TP</p><p>Giá tuyển {money(template.buyPrice)} · Giá bán {money(Math.floor(template.buyPrice*CONFIG.sellRatio))} · Mở cấp {template.unlockLevel}</p>{other&&<p className="notice">So sánh với <strong>{other.name}</strong> ({other.positions.join(' / ')}) · OVR <b>{overall(compare!)}</b> ({overall(player)-overall(compare!)>=0?'+':''}{overall(player)-overall(compare!)}) · {Math.round(compare!.stamina)}% thể lực</p>}<table className="attrs"><thead><tr><th scope="col">Thuộc tính</th><th scope="col">Hiện tại / Trần</th><th scope="col">Tiến trình</th>{other&&<th scope="col">{other.name}</th>}</tr></thead><tbody>{ATTRS.map(a=><tr key={a}><td>{LABELS.attrs[a]}</td><td><b>{player.attrs[a]}</b> / {template.caps[a]}</td><td><div className="attr-bar"><i style={{width:`${player.attrs[a]}%`}}/><em style={{left:`${template.caps[a]}%`}}/></div></td>{compare&&<td>{compare.attrs[a]} <small className={player.attrs[a]>=compare.attrs[a]?'positive':'negative'}>({player.attrs[a]-compare.attrs[a]>=0?'+':''}{player.attrs[a]-compare.attrs[a]})</small></td>}</tr>)}</tbody></table><p className="muted">Vạch đứng là trần của từng thuộc tính. OVR 1–100 tính từ thuộc tính hiện tại theo vị trí tự nhiên, làm tròn một lần; tăng khi thuộc tính liên quan được tập. OVR hiệu dụng áp hệ số vị trí và thể lực. Chỉ số do game thiết kế, không phải điểm UEFA/EA; engine xử lý cơ hội từ từng thuộc tính.</p></section></div>;
+export function TacticsEditor({
+  value,
+  onChange,
+  disabled = false,
+}: {
+  value: Tactics;
+  onChange: (t: Tactics) => void;
+  disabled?: boolean;
+}) {
+  return (
+    <div className="tactics">
+      <label>
+        Tấn công
+        <select
+          disabled={disabled}
+          value={value.attack}
+          onChange={(e) =>
+            onChange({ ...value, attack: e.target.value as Tactics["attack"] })
+          }
+        >
+          {Object.entries(LABELS.attack).map(([k, v]) => (
+            <option key={k} value={k}>
+              {v}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Phòng ngự
+        <select
+          disabled={disabled}
+          value={value.defense}
+          onChange={(e) =>
+            onChange({
+              ...value,
+              defense: e.target.value as Tactics["defense"],
+            })
+          }
+        >
+          {Object.entries(LABELS.defense).map(([k, v]) => (
+            <option key={k} value={k}>
+              {v}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Chủ động
+        <select
+          disabled={disabled}
+          value={value.mentality}
+          onChange={(e) =>
+            onChange({
+              ...value,
+              mentality: e.target.value as Tactics["mentality"],
+            })
+          }
+        >
+          {Object.entries(LABELS.mentality).map(([k, v]) => (
+            <option key={k} value={k}>
+              {v}
+            </option>
+          ))}
+        </select>
+      </label>
+      <div className="tactic-explanation">
+        <b>
+          {value.attack === "wings"
+            ? "Tạo cơ hội từ hai cánh"
+            : value.attack === "possession"
+              ? "Kiên nhẫn giữ và luân chuyển bóng"
+              : "Đưa bóng nhanh lên phía trước"}
+        </b>
+        <p>
+          {Math.round(HEADER_RATE[value.attack] * 100)}% cú dứt điểm là đánh
+          đầu. Đá đủ trận hao {MENTALITY[value.mentality].drain} thể lực.
+        </p>
+        <small>
+          Chủ động hơn làm trận đấu có nhiều nhịp tấn công cho cả hai đội.
+        </small>
+      </div>
+    </div>
+  );
 }
-export function PlayerTable({team,selected,onSelect,onProfile,disabled=false}:{team:Team;selected?:string;onSelect:(id:string)=>void;onProfile:(p:Player)=>void;disabled?:boolean}){
- const [sort,setSort]=useState('roster');
- const players=[...team.roster].sort((a,b)=>sort==='ovr'?overall(b)-overall(a)||a.playerId.localeCompare(b.playerId):sort==='stamina'?b.stamina-a.stamina:sort==='name'?TEMPLATE_BY_ID[a.templateId].name.localeCompare(TEMPLATE_BY_ID[b.templateId].name):0);
- return <><label className="inline-control">Sắp xếp đội hình<select aria-label="Sắp xếp đội hình" value={sort} onChange={e=>setSort(e.target.value)}><option value="roster">Thứ tự ban đầu</option><option value="ovr">OVR giảm dần</option><option value="stamina">Thể lực giảm dần</option><option value="name">Tên A–Z</option></select></label><p className="muted">OVR: năng lực tại vị trí tự nhiên. Hiệu dụng: theo vị trí đang xếp và thể lực; dự bị dùng vị trí tự nhiên.</p><div className="table-scroll"><table><thead><tr><th scope="col">Chọn</th><th scope="col">Cầu thủ</th><th scope="col">Vị trí</th><th scope="col">OVR</th><th scope="col">Hiệu dụng</th><th scope="col">Thể lực</th><th scope="col">TP</th><th scope="col">Hồ sơ</th></tr></thead><tbody>{players.map(p=>{const t=TEMPLATE_BY_ID[p.templateId],slot=team.lineup.indexOf(p.playerId),pos=slot<0?t.positions[0]:FORMATIONS[team.formation][slot];return <tr key={p.playerId} className={selected===p.playerId?'selected-row':''}><td><input disabled={disabled} type="radio" name="player" aria-label={`Chọn ${t.name}`} checked={selected===p.playerId} onChange={()=>onSelect(p.playerId)}/></td><td><b>{t.name}</b><small>{team.lineup.includes(p.playerId)?'Đá chính':team.bench.includes(p.playerId)?'Dự bị':'Ngoài danh sách'}</small></td><td>{t.positions.join(' / ')}</td><td><b className="ovr-badge">{overall(p)}</b></td><td title={`Vị trí ${pos}`}><b>{effectiveOverall(p,pos)}</b><small>{pos}</small></td><td><span className={p.stamina<50?'negative':''}>{Math.round(p.stamina)}%</span><progress max="100" value={p.stamina}/></td><td>{p.trainingPoints}</td><td><button className="text-button" onClick={()=>onProfile(p)}>Chi tiết</button></td></tr>;})}</tbody></table></div></>;
+export function Profile({
+  player,
+  compare,
+  roster = [],
+  onClose,
+}: {
+  player: Player;
+  compare?: Player;
+  roster?: Player[];
+  onClose: () => void;
+}) {
+  const [compareId, setCompareId] = useState(compare?.playerId ?? "");
+  const chosen =
+    roster.find((p) => p.playerId === compareId) ??
+    (compareId === compare?.playerId ? compare : undefined);
+  const template = TEMPLATE_BY_ID[player.templateId],
+    other = chosen && TEMPLATE_BY_ID[chosen.templateId];
+  const highlights = [...ATTRS]
+    .sort((a, b) => player.attrs[b] - player.attrs[a])
+    .slice(0, 3);
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <section
+        className="modal player-profile"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Hồ sơ cầu thủ"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <button className="close" onClick={onClose} aria-label="Đóng hồ sơ">
+          <Icon name="close" /> Đóng
+        </button>
+        <header className="profile-identity">
+          <Shirt number={template.positions[0]} />
+          <div>
+            <p className="eyebrow">
+              HỒ SƠ CẦU THỦ · {template.positions.join(" / ")}
+            </p>
+            <h2>{template.name}</h2>
+            <p>
+              {template.style} ·{" "}
+              {template.provenance?.country ?? "Cầu thủ từ bản lưu cũ"}
+            </p>
+            <div className="profile-tags">
+              <span className="pill">
+                Thể lực {Math.round(player.stamina)}%
+              </span>
+              <span className="pill">{player.trainingPoints} TP</span>
+              <span className="pill">Mở cấp {template.unlockLevel}</span>
+            </div>
+          </div>
+          <div className="profile-ovr">
+            <b>{overall(player)}</b>
+            <span>OVR năng lực</span>
+            <small>
+              OVR hiệu dụng tại {template.positions[0]}:{" "}
+              <strong>{effectiveOverall(player, template.positions[0])}</strong>
+            </small>
+          </div>
+        </header>
+        <div className="profile-highlights">
+          {highlights.map((a) => (
+            <div key={a}>
+              <span>{LABELS.attrs[a]}</span>
+              <b>{player.attrs[a]}</b>
+              <small>Trần {template.caps[a]}</small>
+            </div>
+          ))}
+        </div>
+        <div className="profile-comparison">
+          <label>
+            So sánh với
+            <select
+              aria-label="Chọn cầu thủ so sánh"
+              value={compareId}
+              onChange={(e) => setCompareId(e.target.value)}
+            >
+              <option value="">Chọn trong đội của bạn</option>
+              {compare &&
+                !roster.some((p) => p.playerId === compare.playerId) && (
+                  <option value={compare.playerId}>
+                    {TEMPLATE_BY_ID[compare.templateId].name}
+                  </option>
+                )}
+              {roster
+                .filter((p) => p.playerId !== player.playerId)
+                .map((p) => (
+                  <option value={p.playerId} key={p.playerId}>
+                    {TEMPLATE_BY_ID[p.templateId].name} · OVR {overall(p)}
+                  </option>
+                ))}
+            </select>
+          </label>
+          {other && (
+            <p>
+              So sánh với <b>{other.name}</b> · OVR {overall(chosen!)}
+              <small>
+                Chênh OVR: {overall(player) - overall(chosen!) >= 0 ? "+" : ""}
+                {overall(player) - overall(chosen!)} (cầu thủ đang xem so với
+                người được chọn)
+              </small>
+            </p>
+          )}
+        </div>
+        <div className="table-scroll">
+          <table className="attrs">
+            <thead>
+              <tr>
+                <th scope="col">Thuộc tính</th>
+                <th scope="col">Hiện tại / Trần</th>
+                <th scope="col">Phát triển</th>
+                {other && <th scope="col">{other.name}</th>}
+              </tr>
+            </thead>
+            <tbody>
+              {ATTRS.map((a) => (
+                <tr key={a}>
+                  <th scope="row">{LABELS.attrs[a]}</th>
+                  <td>
+                    <b>{player.attrs[a]}</b>
+                    <span className="muted"> / {template.caps[a]}</span>
+                  </td>
+                  <td>
+                    <div className="attr-bar" aria-hidden="true">
+                      <i style={{ width: `${player.attrs[a]}%` }} />
+                      <em style={{ left: `${template.caps[a]}%` }} />
+                    </div>
+                  </td>
+                  {chosen && (
+                    <td>
+                      {chosen.attrs[a]}{" "}
+                      <span
+                        className={
+                          player.attrs[a] >= chosen.attrs[a]
+                            ? "positive"
+                            : "negative"
+                        }
+                      >
+                        ({player.attrs[a] - chosen.attrs[a] >= 0 ? "+" : ""}
+                        {player.attrs[a] - chosen.attrs[a]})
+                      </span>
+                    </td>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="profile-value">
+          <span>
+            Giá tuyển <b>{money(template.buyPrice)}</b>
+          </span>
+          <span>
+            Giá bán{" "}
+            <b>{money(Math.floor(template.buyPrice * CONFIG.sellRatio))}</b>
+          </span>
+        </div>
+        <details>
+          <summary>Cách đọc chỉ số và nguồn cầu thủ</summary>
+          <p className="muted">
+            Vạch vàng là trần của từng thuộc tính. OVR tính từ thuộc tính hiện
+            tại theo vị trí tự nhiên; hiệu dụng áp dụng vị trí và thể lực. Tập
+            luyện tăng nhỏ có thể chưa thay đổi OVR sau làm tròn. Chỉ số do game
+            thiết kế, không phải điểm UEFA/EA.
+          </p>
+          {template.provenance ? (
+            <p>
+              CLB trên nguồn: {template.provenance.sourceClub} ·{" "}
+              <a
+                href={template.provenance.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Danh tính trên UEFA
+              </a>{" "}
+              ({template.provenance.observedAt})
+            </p>
+          ) : (
+            <p>Cầu thủ giả lập được giữ nguyên từ bản lưu cũ.</p>
+          )}
+        </details>
+      </section>
+    </div>
+  );
 }
